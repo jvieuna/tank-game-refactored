@@ -40,6 +40,9 @@ Thumbs.db
 # ---- 模型资产走 HuggingFace，不进 git（见 MODELS-HF.md）----
 models/*.onnx
 
+# ---- HF 上传暂存区（临时副本，上传后删；绝不进 git）----
+migration/_hf_stage/
+
 # ---- 可重建的大中间产物（结论已固化进 facts/ 与 reports/）----
 work/**/*.tsv
 work/**/*.jsonl

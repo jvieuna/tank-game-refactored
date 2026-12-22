@@ -192,6 +192,11 @@
 <SERVER>:20002（教学服务器，共享算力；`~/tankgo/` 是工作区，collector.db 只读）
 - **GitHub**：`jvieuna/tank-game-refactored`（public，**已推**）；App 凭据在 `~/secrets/github-app/jvieuna-jiya-agent.env`；推送需现签 installation token（见 skill `github-app-token-push`）
 - **模型资产**：140 个 ONNX（86.9 MB）**在 HuggingFace Hub，不在 git** —— 见 `MODELS-HF.md`（取模型的方法、清单校验、分类表）
+  - 仓库：`https://huggingface.co/jvieuna/tank-game-models`（public，140/140 已传齐，含 `README.md` + `models_manifest.json`）
+  - **上传踩过的坑**：HF 对**仓库 commit 创建**限流 128 次/小时 —— 逐文件上传必然触顶（实测传到第 129 个 429）。**必须用 `upload_folder` 一次 commit 传整个目录**（实测 5 秒传完 87MB）
+  - **本机直连 HuggingFace 不通**（20s 超时）—— 必须显式 `HTTP_PROXY/HTTPS_PROXY=http://127.0.0.1:7897`
+  - 上传脚本：`migration/scripts/upload_models_to_hf_v2.py`（只补缺失 + 清远端垃圾 + 自动代理）
+  - token 在桌面 `C:/Users/mengzhe/Desktop/jiya-hf-token.txt`（**不在仓库内**，HF 账号 `jvieuna`）
 
 ---
 
