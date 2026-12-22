@@ -1,0 +1,17 @@
+{
+  "a": "ab3f_distill_bc",
+  "b": "yolo__best__912164",
+  "a_sha12": "69597231b61e",
+  "b_sha12": "912164dd210b",
+  "wins_a": 18,
+  "wins_b": 1,
+  "draws": 1,
+  "n": 20,
+  "wr_a": 0.9,
+  "wilson_lo": 0.6989617935882066,
+  "wilson_hi": 0.9721341060158468,
+  "distinct_maps": 20,
+  "seed": 1,
+  "max_ticks": 120,
+  "wall_sec": 0.791
+}

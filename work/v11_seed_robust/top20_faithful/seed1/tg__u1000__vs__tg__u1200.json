@@ -1,0 +1,17 @@
+{
+  "a": "tg__u1000",
+  "b": "tg__u1200",
+  "a_sha12": "709275625281",
+  "b_sha12": "376afd7cebec",
+  "wins_a": 0,
+  "wins_b": 14,
+  "draws": 6,
+  "n": 20,
+  "wr_a": 0.0,
+  "wilson_lo": 0.0,
+  "wilson_hi": 0.16113012549493322,
+  "distinct_maps": 20,
+  "seed": 1,
+  "max_ticks": 120,
+  "wall_sec": 0.676
+}

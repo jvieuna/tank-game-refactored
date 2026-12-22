@@ -1,0 +1,17 @@
+{
+  "a": "tg__u1400",
+  "b": "yolo__latest__fd9433",
+  "a_sha12": "92b8d4bc8c45",
+  "b_sha12": "fd94333b9726",
+  "wins_a": 6,
+  "wins_b": 14,
+  "draws": 0,
+  "n": 20,
+  "wr_a": 0.3,
+  "wilson_lo": 0.14547527396899385,
+  "wilson_hi": 0.5189767762289793,
+  "distinct_maps": 20,
+  "seed": 2,
+  "max_ticks": 120,
+  "wall_sec": 0.775
+}

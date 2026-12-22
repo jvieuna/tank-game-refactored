@@ -1,0 +1,17 @@
+{
+  "a": "tg__u1500",
+  "b": "yolo__best__cf15f9",
+  "a_sha12": "c815ba37d19c",
+  "b_sha12": "cf15f91b4ef9",
+  "wins_a": 8,
+  "wins_b": 12,
+  "draws": 0,
+  "n": 20,
+  "wr_a": 0.4,
+  "wilson_lo": 0.21880396741419272,
+  "wilson_hi": 0.613422057684794,
+  "distinct_maps": 20,
+  "seed": 2,
+  "max_ticks": 120,
+  "wall_sec": 0.702
+}

@@ -1,0 +1,119 @@
+总对 94；mixed_bc 克 81；被克 1；无判定 12
+mixed_bc 总战绩 1569胜/246负/65平（共 1880 场）
+
+[口径敏感性] 锁定判据 vs '按 mixed_bc 自己 CI' 判：94 对中不一致 4 对
+  ab3f_distill_bc                  13/4/3 锁定=mixed_bc 克 self-CI=无判定 (self CI[0.433,0.819])
+  tg__bc_best__01b3e0              14/5/1 锁定=mixed_bc 克 self-CI=无判定 (self CI[0.481,0.855])
+  tg__bc_best__3235c9              14/5/1 锁定=mixed_bc 克 self-CI=无判定 (self CI[0.481,0.855])
+  tg__bc_best__36cbf8              13/5/2 锁定=mixed_bc 克 self-CI=无判定 (self CI[0.433,0.819])
+  → 有平局时两侧 Wilson CI 互非镜像，故两种口径可分歧；本报告一律以锁定判据为准（与 stage2 同一实现）。
+
+[mixed_bc 克掉的对手]（出处 = out_stage2b/<a>__vs__<b>.json）
+  tg__bc_best__2de87c                20/0/0 n=20 mixed_bc CI[0.839,1.000] 胜率 100%
+  tg__bc_best__d1f269                20/0/0 n=20 mixed_bc CI[0.839,1.000] 胜率 100%
+  tg__iso_sniper_only_assault        20/0/0 n=20 mixed_bc CI[0.839,1.000] 胜率 100%
+  tg__koth_probe_gr3                 20/0/0 n=20 mixed_bc CI[0.839,1.000] 胜率 100%
+  tg__koth_probe_o5l3                20/0/0 n=20 mixed_bc CI[0.839,1.000] 胜率 100%
+  tg__teacher_home_camp              20/0/0 n=20 mixed_bc CI[0.839,1.000] 胜率 100%
+  tg__v8l3-1_trinity_merge           20/0/0 n=20 mixed_bc CI[0.839,1.000] 胜率 100%
+  yolo__latest__fd9433               20/0/0 n=20 mixed_bc CI[0.839,1.000] 胜率 100%
+  tg__bc_best__1f1ee1                19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__bc_best__5088a5                19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__bc_best__8422ab                19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__bc_best__d22d8f                19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__engagement_align_strong        19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__koth_probe_fragile             19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__koth_probe_gr5                 19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__koth_probe_orbit5              19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__latest__01fd0e                 19/0/1 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__t8_D_w260                      19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__tc_D_valuegate_w260            19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__u1000                          19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__v8l3-2_distill_sniperhold      19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  yolo__best                         19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  yolo__best__01bf48                 19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  yolo__best__f4f675                 19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  yolo__latest__afa8c7               19/1/0 n=20 mixed_bc CI[0.764,0.991] 胜率 95%
+  tg__bc_best__76dea2                18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__bc_best__c02271                18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__bc_best__c20e4b                18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__bc_best__e79ef4                18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__best__28cc37                   18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__koth_probe_lock3               18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__t4_A_prod                      18/1/1 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__t4_B_ag_off                    18/1/1 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__t4_C_ag_off_sg_on              18/1/1 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__t4_F_ag_off_noband             18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__t6_C_assault_only              18/1/1 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__t7_E_threat_bothstrict         18/1/1 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__t7_F_assault_bothstrict        18/1/1 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__u1500                          18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  tg__u800                           18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  yolo__best__912164                 18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  yolo__best__b7ea3e                 18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  yolo__best__f54124                 18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  yolo__latest__5085fe               18/2/0 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  yolo__latest__86368c               18/1/1 n=20 mixed_bc CI[0.699,0.972] 胜率 90%
+  SOTA                               17/2/1 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  residual_fusion_ppo                17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__bc_best__42fc25                17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__bc_best__71c832                17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__bc_best__b398dc                17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__t5_E_both_noband               17/2/1 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__t_0d6bcb26_conformer_u200_ppo  17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__u1300                          17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__u1400                          17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__u300                           17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__u400                           17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__u900                           17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__v8l3-3_distill_koth_fill_dead  17/2/1 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__v9l1-1_puct_ppo                17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  v8_c_distill_u200                  17/2/1 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  yolo2__best__680d48                17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  yolo__best__cf15f9                 17/2/1 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  yolo__latest                       17/2/1 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  yolo__latest__147448               17/3/0 n=20 mixed_bc CI[0.640,0.948] 胜率 85%
+  tg__bc_best__2276e7                16/2/2 n=20 mixed_bc CI[0.584,0.919] 胜率 80%
+  tg__bc_best__6315a7                16/4/0 n=20 mixed_bc CI[0.584,0.919] 胜率 80%
+  tg__bc_best__ce6704                16/4/0 n=20 mixed_bc CI[0.584,0.919] 胜率 80%
+  tg__bc_best__e7252c                16/4/0 n=20 mixed_bc CI[0.584,0.919] 胜率 80%
+  tg__bc_best__f65bc9                16/3/1 n=20 mixed_bc CI[0.584,0.919] 胜率 80%
+  tg__u1100                          16/4/0 n=20 mixed_bc CI[0.584,0.919] 胜率 80%
+  tg__u500                           16/4/0 n=20 mixed_bc CI[0.584,0.919] 胜率 80%
+  tg__u600                           16/4/0 n=20 mixed_bc CI[0.584,0.919] 胜率 80%
+  tg__bc_best                        15/5/0 n=20 mixed_bc CI[0.531,0.888] 胜率 75%
+  tg__bc_best__c3a146                15/5/0 n=20 mixed_bc CI[0.531,0.888] 胜率 75%
+  tg__u1200                          15/5/0 n=20 mixed_bc CI[0.531,0.888] 胜率 75%
+  tg__u700                           15/5/0 n=20 mixed_bc CI[0.531,0.888] 胜率 75%
+  yolo2__best                        15/5/0 n=20 mixed_bc CI[0.531,0.888] 胜率 75%
+  tg__bc_best__01b3e0                14/5/1 n=20 mixed_bc CI[0.481,0.855] 胜率 70%
+  tg__bc_best__3235c9                14/5/1 n=20 mixed_bc CI[0.481,0.855] 胜率 70%
+  ab3f_distill_bc                    13/4/3 n=20 mixed_bc CI[0.433,0.819] 胜率 65%
+  tg__bc_best__36cbf8                13/5/2 n=20 mixed_bc CI[0.433,0.819] 胜率 65%
+
+[mixed_bc 被克的对手]
+  tg__bc_best__68af96                0/0/20 n=20 mixed_bc CI[0.000,0.161] 对手胜率 0%
+
+[无判定对（CI 跨 0.5）]
+  tg__bc_best__1be674                14/6/0 n=20 mixed_bc CI[0.481,0.855]
+  tg__best                           14/4/2 n=20 mixed_bc CI[0.481,0.855]
+  yolo__bc_best                      14/4/2 n=20 mixed_bc CI[0.481,0.855]
+  tg__bc_best__dca1f2                13/6/1 n=20 mixed_bc CI[0.433,0.819]
+  tg__bc_best__f50099                13/5/2 n=20 mixed_bc CI[0.433,0.819]
+  tg__cand_e3                        13/6/1 n=20 mixed_bc CI[0.433,0.819]
+  tg__bc_best__299285                12/8/0 n=20 mixed_bc CI[0.387,0.781]
+  tg__bc_best__f31180                12/6/2 n=20 mixed_bc CI[0.387,0.781]
+  tg__bc_best__f37ccb                12/7/1 n=20 mixed_bc CI[0.387,0.781]
+  tg__cand_e9                        11/6/3 n=20 mixed_bc CI[0.342,0.742]
+  ab3f_distill_bc__d00d1c            9/7/4 n=20 mixed_bc CI[0.258,0.658]
+  tg__cand_best                      9/8/3 n=20 mixed_bc CI[0.258,0.658]
+
+[mixed_bc vs ab3f_distill_bc 直接对局]
+  ab3f_distill_bc vs mixed_bc → mixed_bc 视角 13/4/3 n=20 胜率 65.0% mixed_bc CI[0.433,0.819] → mixed_bc 克（self-CI 口径：无判定）
+
+[mixed_bc vs 别名 tg__bc_best__68af96 自打对]
+  mixed_bc vs tg__bc_best__68af96 → 0/0/20 n=20 CI[0.000,0.161] → mixed_bc 被克（同权重自打，全平）
+
+[对照] ab3f_distill_bc 在 94 人矩阵里被谁克
+  被 tg__bc_best__68af96 克：ab3f 4/13/3 n=20 ab3f CI[0.081,0.416]（ab3f 胜率 20%）
+--- EXIT 0 ---

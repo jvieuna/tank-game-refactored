@@ -1,0 +1,160 @@
+{
+  "rows": [
+    {
+      "model": "mixed_bc",
+      "in_ring": false,
+      "tier_pool_avg_occ_rank": 1,
+      "tier_pool_avg_cop_rank": 1,
+      "tier_exploit_best_br": "无显著BR",
+      "tier_exploit_n_sig_br": 0,
+      "tier_exploit_PE_sig": 0.0,
+      "tier_longterm_pi_rank": 1,
+      "tier_longterm_pi_pct": 1.9884,
+      "in_top_cycle": true
+    },
+    {
+      "model": "ab3f_distill_bc",
+      "in_ring": false,
+      "tier_pool_avg_occ_rank": 4,
+      "tier_pool_avg_cop_rank": 4,
+      "tier_exploit_best_br": "mixed_bc (76.5%, n=20)",
+      "tier_exploit_n_sig_br": 2,
+      "tier_exploit_PE_sig": 26.47,
+      "tier_longterm_pi_rank": 5,
+      "tier_longterm_pi_pct": 1.8723,
+      "in_top_cycle": false
+    },
+    {
+      "model": "yolo__best__912164",
+      "in_ring": true,
+      "tier_pool_avg_occ_rank": 18,
+      "tier_pool_avg_cop_rank": 21,
+      "tier_exploit_best_br": "ab3f_distill_bc__d00d1c (95.0%, n=20)",
+      "tier_exploit_n_sig_br": 22,
+      "tier_exploit_PE_sig": 45.0,
+      "tier_longterm_pi_rank": 36,
+      "tier_longterm_pi_pct": 1.0731,
+      "in_top_cycle": false
+    },
+    {
+      "model": "v8_c_distill_u200",
+      "in_ring": true,
+      "tier_pool_avg_occ_rank": 17,
+      "tier_pool_avg_cop_rank": 18,
+      "tier_exploit_best_br": "ab3f_distill_bc (95.0%, n=20)",
+      "tier_exploit_n_sig_br": 14,
+      "tier_exploit_PE_sig": 45.0,
+      "tier_longterm_pi_rank": 32,
+      "tier_longterm_pi_pct": 1.0948,
+      "in_top_cycle": false
+    },
+    {
+      "model": "yolo__latest__afa8c7",
+      "in_ring": true,
+      "tier_pool_avg_occ_rank": 22,
+      "tier_pool_avg_cop_rank": 30,
+      "tier_exploit_best_br": "ab3f_distill_bc__d00d1c (95.0%, n=20)",
+      "tier_exploit_n_sig_br": 34,
+      "tier_exploit_PE_sig": 45.0,
+      "tier_longterm_pi_rank": 60,
+      "tier_longterm_pi_pct": 0.8748,
+      "in_top_cycle": false
+    },
+    {
+      "model": "tg__u1400",
+      "in_ring": true,
+      "tier_pool_avg_occ_rank": 23,
+      "tier_pool_avg_cop_rank": 31,
+      "tier_exploit_best_br": "tg__u1500 (100.0%, n=20)",
+      "tier_exploit_n_sig_br": 23,
+      "tier_exploit_PE_sig": 50.0,
+      "tier_longterm_pi_rank": 42,
+      "tier_longterm_pi_pct": 1.0219,
+      "in_top_cycle": false
+    },
+    {
+      "model": "tg__u1500",
+      "in_ring": true,
+      "tier_pool_avg_occ_rank": 24,
+      "tier_pool_avg_cop_rank": 34,
+      "tier_exploit_best_br": "ab3f_distill_bc (90.0%, n=20)",
+      "tier_exploit_n_sig_br": 26,
+      "tier_exploit_PE_sig": 40.0,
+      "tier_longterm_pi_rank": 45,
+      "tier_longterm_pi_pct": 1.012,
+      "in_top_cycle": false
+    },
+    {
+      "model": "tg__bc_best__68af96",
+      "in_ring": false,
+      "tier_pool_avg_occ_rank": 2,
+      "tier_pool_avg_cop_rank": 2,
+      "tier_exploit_best_br": "无显著BR",
+      "tier_exploit_n_sig_br": 0,
+      "tier_exploit_PE_sig": 0.0,
+      "tier_longterm_pi_rank": 2,
+      "tier_longterm_pi_pct": 1.9884,
+      "in_top_cycle": true
+    },
+    {
+      "model": "tg__cand_best",
+      "in_ring": false,
+      "tier_pool_avg_occ_rank": 3,
+      "tier_pool_avg_cop_rank": 3,
+      "tier_exploit_best_br": "无显著BR",
+      "tier_exploit_n_sig_br": 0,
+      "tier_exploit_PE_sig": 0.0,
+      "tier_longterm_pi_rank": 3,
+      "tier_longterm_pi_pct": 1.9643,
+      "in_top_cycle": true
+    },
+    {
+      "model": "tg__cand_e9",
+      "in_ring": false,
+      "tier_pool_avg_occ_rank": 5,
+      "tier_pool_avg_cop_rank": 5,
+      "tier_exploit_best_br": "无显著BR",
+      "tier_exploit_n_sig_br": 0,
+      "tier_exploit_PE_sig": 0.0,
+      "tier_longterm_pi_rank": 4,
+      "tier_longterm_pi_pct": 1.8862,
+      "in_top_cycle": true
+    },
+    {
+      "model": "tg__cand_e3",
+      "in_ring": false,
+      "tier_pool_avg_occ_rank": 8,
+      "tier_pool_avg_cop_rank": 7,
+      "tier_exploit_best_br": "tg__cand_best (80.0%, n=20)",
+      "tier_exploit_n_sig_br": 1,
+      "tier_exploit_PE_sig": 30.0,
+      "tier_longterm_pi_rank": 8,
+      "tier_longterm_pi_pct": 1.7253,
+      "in_top_cycle": false
+    },
+    {
+      "model": "ab3f_distill_bc__d00d1c",
+      "in_ring": false,
+      "tier_pool_avg_occ_rank": 6,
+      "tier_pool_avg_cop_rank": 8,
+      "tier_exploit_best_br": "无显著BR",
+      "tier_exploit_n_sig_br": 0,
+      "tier_exploit_PE_sig": 0.0,
+      "tier_longterm_pi_rank": 6,
+      "tier_longterm_pi_pct": 1.8172,
+      "in_top_cycle": true
+    },
+    {
+      "model": "tg__bc_best__299285",
+      "in_ring": false,
+      "tier_pool_avg_occ_rank": 7,
+      "tier_pool_avg_cop_rank": 6,
+      "tier_exploit_best_br": "tg__bc_best__dca1f2 (73.7%, n=20)",
+      "tier_exploit_n_sig_br": 1,
+      "tier_exploit_PE_sig": 23.68,
+      "tier_longterm_pi_rank": 7,
+      "tier_longterm_pi_pct": 1.7409,
+      "in_top_cycle": false
+    }
+  ]
+}

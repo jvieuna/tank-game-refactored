@@ -1,0 +1,55 @@
+=== criteria === n>=20, wilson z=1.96 decided, edge lo>0.5; graph/cell mismatch= 0
+=== ring_top5 === ['yolo__best__912164', 'v8_c_distill_u200', 'yolo__latest__afa8c7', 'tg__u1400', 'tg__u1500']
+=== targets === ['mixed_bc', 'ab3f_distill_bc', 'yolo__best__912164', 'v8_c_distill_u200', 'yolo__latest__afa8c7', 'tg__u1400', 'tg__u1500']
+EXP mixed_bc                           occ# 1 sigBR= 0 best=NONE
+EXP ab3f_distill_bc                    occ# 4 sigBR= 2 best=mixed_bc 76.5% n=20 CI[52.7,90.4] ring=False src=v10ln2_stage2b/all.jsonl
+    nonsig_max ab3f_distill_bc__d00d1c 53.3% n=20 CI[30.1,75.2]
+EXP yolo__best__912164                 occ#18 sigBR=22 best=ab3f_distill_bc__d00d1c 95.0% n=20 CI[76.4,99.1] ring=False src=v10ln2_stage2/all.jsonl
+    nonsig_max tg__bc_best__e7252c 70.0% n=20 CI[48.1,85.5]
+EXP v8_c_distill_u200                  occ#17 sigBR=14 best=ab3f_distill_bc 95.0% n=20 CI[76.4,99.1] ring=False src=v10ln2_stage2/all.jsonl
+    nonsig_max tg__bc_best__01b3e0 72.2% n=20 CI[49.1,87.5]
+EXP yolo__latest__afa8c7               occ#22 sigBR=34 best=ab3f_distill_bc__d00d1c 95.0% n=20 CI[76.4,99.1] ring=False src=v10ln2_stage2/all.jsonl
+    nonsig_max tg__v8l3-2_distill_sniperhold 72.2% n=20 CI[49.1,87.5]
+EXP tg__u1400                          occ#23 sigBR=23 best=tg__u1500 100.0% n=20 CI[67.6,100.0] ring=True src=v10ln2_stage2/all.jsonl
+    nonsig_max tg__u1300 80.0% n=20 CI[37.6,96.4]
+EXP tg__u1500                          occ#24 sigBR=26 best=ab3f_distill_bc 90.0% n=20 CI[69.9,97.2] ring=False src=v10ln2_stage2/all.jsonl
+    nonsig_max SOTA 70.0% n=20 CI[48.1,85.5]
+EXP tg__bc_best__68af96                occ# 2 sigBR= 0 best=NONE
+EXP tg__cand_best                      occ# 3 sigBR= 0 best=NONE
+    nonsig_max tg__bc_best__e7252c 66.7% n=20 CI[43.7,83.7]
+EXP tg__cand_e9                        occ# 5 sigBR= 0 best=NONE
+    nonsig_max mixed_bc 64.7% n=20 CI[41.3,82.7]
+EXP tg__cand_e3                        occ# 8 sigBR= 1 best=tg__cand_best 80.0% n=20 CI[54.8,93.0] ring=False src=v10ln2_stage2/all.jsonl
+    nonsig_max ab3f_distill_bc 68.8% n=20 CI[44.4,85.8]
+EXP ab3f_distill_bc__d00d1c            occ# 6 sigBR= 0 best=NONE
+    nonsig_max tg__cand_e9 77.8% n=20 CI[45.3,93.7]
+EXP tg__bc_best__299285                occ# 7 sigBR= 1 best=tg__bc_best__dca1f2 73.7% n=20 CI[51.2,88.2] ring=False src=v10ln2_stage2/all.jsonl
+    nonsig_max tg__cand_best 73.3% n=20 CI[48.0,89.1]
+=== longterm === eps= 0.05 iters= 14
+PI# 1 mixed_bc                           1.9884% occ#1 cop#1
+PI# 2 tg__bc_best__68af96                1.9884% occ#2 cop#2
+PI# 3 tg__cand_best                      1.9643% occ#3 cop#3
+PI# 4 tg__cand_e9                        1.8862% occ#5 cop#5
+PI# 5 ab3f_distill_bc                    1.8723% occ#4 cop#4
+PI# 6 ab3f_distill_bc__d00d1c            1.8172% occ#6 cop#8
+PI# 7 tg__bc_best__299285                1.7409% occ#7 cop#6
+PI# 8 tg__cand_e3                        1.7253% occ#8 cop#7
+PI# 9 tg__bc_best__01b3e0                1.7110% occ#9 cop#11
+PI#10 tg__bc_best__dca1f2                1.7019% occ#13 cop#13
+TOP_CYCLE n= 7 sources= [1, 1, 1, 1, 1, 1, 1] members= ['ab3f_distill_bc__d00d1c', 'mixed_bc', 'tg__bc_best__68af96', 'tg__bc_best__dca1f2', 'tg__bc_best__f31180', 'tg__cand_best', 'tg__cand_e9']
+BOTTOM n= 1
+rho pi~occ 0.8313 rho pi~cop 0.8729 rho pi~bincop 0.9452 rho selfloop~occ 0.8313 rho wr2~occ 0.8282 rho sig~occ 0.9589
+TIER mixed_bc                           occ#1 br= 0 pi# 1 (1.9884%) topcycle=True
+TIER ab3f_distill_bc                    occ#4 br= 2 pi# 5 (1.8723%) topcycle=False
+TIER yolo__best__912164                 occ#18 br=22 pi#36 (1.0731%) topcycle=False
+TIER v8_c_distill_u200                  occ#17 br=14 pi#32 (1.0948%) topcycle=False
+TIER yolo__latest__afa8c7               occ#22 br=34 pi#60 (0.8748%) topcycle=False
+TIER tg__u1400                          occ#23 br=23 pi#42 (1.0219%) topcycle=False
+TIER tg__u1500                          occ#24 br=26 pi#45 (1.0120%) topcycle=False
+TIER tg__bc_best__68af96                occ#2 br= 0 pi# 2 (1.9884%) topcycle=True
+TIER tg__cand_best                      occ#3 br= 0 pi# 3 (1.9643%) topcycle=True
+TIER tg__cand_e9                        occ#5 br= 0 pi# 4 (1.8862%) topcycle=True
+TIER tg__cand_e3                        occ#8 br= 1 pi# 8 (1.7253%) topcycle=False
+TIER ab3f_distill_bc__d00d1c            occ#6 br= 0 pi# 6 (1.8172%) topcycle=True
+TIER tg__bc_best__299285                occ#7 br= 1 pi# 7 (1.7409%) topcycle=False
+WROTE work\v11_three_tiers\exploitability.json work\v11_three_tiers\longterm.json work\v11_three_tiers\tiers.json

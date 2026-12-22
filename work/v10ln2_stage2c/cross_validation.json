@@ -1,0 +1,5305 @@
+{
+  "v94_n": {
+    "binary_source": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v10ln2_stage2\\cycle_analysis.json",
+    "binary_edge_set_rebuilt_from_stored_wilson": 2035,
+    "weighted_edges": 2014,
+    "edges_in_binary_doc": 2035,
+    "edge_count_matches_doc": true,
+    "edge_set_identical_unordered": false,
+    "edges_only_in_binary": [
+      [
+        "tg__iso_sniper_only_assault",
+        "tg__teacher_home_camp"
+      ],
+      [
+        "tg__koth_probe_gr3",
+        "tg__koth_probe_gr5"
+      ],
+      [
+        "tg__koth_probe_gr3",
+        "tg__koth_probe_orbit5"
+      ],
+      [
+        "tg__koth_probe_gr5",
+        "tg__koth_probe_orbit5"
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_o5l3"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t4_B_ag_off"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t4_C_ag_off_sg_on"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t6_C_assault_only"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t7_E_threat_bothstrict"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__t4_C_ag_off_sg_on"
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__t6_C_assault_only"
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__t7_E_threat_bothstrict"
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t4_C_ag_off_sg_on",
+        "tg__t6_C_assault_only"
+      ],
+      [
+        "tg__t4_C_ag_off_sg_on",
+        "tg__t7_E_threat_bothstrict"
+      ],
+      [
+        "tg__t4_C_ag_off_sg_on",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t6_C_assault_only",
+        "tg__t7_E_threat_bothstrict"
+      ],
+      [
+        "tg__t6_C_assault_only",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t7_E_threat_bothstrict",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t8_D_w260",
+        "tg__tc_D_valuegate_w260"
+      ]
+    ],
+    "edges_only_in_weighted": [],
+    "n_field_mismatches": [],
+    "all_draw_pairs_excluded_from_weighted": [
+      {
+        "a": "tg__iso_sniper_only_assault",
+        "b": "tg__teacher_home_camp",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__koth_probe_gr3",
+        "b": "tg__koth_probe_gr5",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__koth_probe_gr3",
+        "b": "tg__koth_probe_orbit5",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__koth_probe_gr5",
+        "b": "tg__koth_probe_orbit5",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__koth_probe_lock3",
+        "b": "tg__koth_probe_o5l3",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t4_B_ag_off",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t4_C_ag_off_sg_on",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t6_C_assault_only",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t7_E_threat_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_B_ag_off",
+        "b": "tg__t4_C_ag_off_sg_on",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_B_ag_off",
+        "b": "tg__t6_C_assault_only",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_B_ag_off",
+        "b": "tg__t7_E_threat_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_B_ag_off",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_C_ag_off_sg_on",
+        "b": "tg__t6_C_assault_only",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_C_ag_off_sg_on",
+        "b": "tg__t7_E_threat_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_C_ag_off_sg_on",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t6_C_assault_only",
+        "b": "tg__t7_E_threat_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t6_C_assault_only",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t7_E_threat_bothstrict",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t8_D_w260",
+        "b": "tg__tc_D_valuegate_w260",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      }
+    ],
+    "n_all_draw": 21,
+    "only_in_binary_fully_explained_by_all_draw": true,
+    "explanation": "二值图（stage2 用含平局的 n 算 Wilson CI）把 decided=0 的全平局对（0胜0负20平）也算成一条支配边；加权图的 weight = W/decided 对这些对无定义，故剔除。除此之外两版边集逐条完全一致。",
+    "triangles_recomputed": 151,
+    "triangles_binary": 153,
+    "scc_sizes_recomputed": [
+      65,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "scc_sizes_binary": [
+      65,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "max_cycle_recomputed": 65,
+    "max_cycle_binary": 65,
+    "top10_outd_ind_mismatches": []
+  },
+  "v95_n": {
+    "binary_source": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v10ln2_stage2b\\cycle_analysis_stage2b.json",
+    "binary_edge_set_rebuilt_from_stored_wilson": 2117,
+    "weighted_edges": 2095,
+    "edges_in_binary_doc": 2117,
+    "edge_count_matches_doc": true,
+    "edge_set_identical_unordered": false,
+    "edges_only_in_binary": [
+      [
+        "mixed_bc",
+        "tg__bc_best__68af96"
+      ],
+      [
+        "tg__iso_sniper_only_assault",
+        "tg__teacher_home_camp"
+      ],
+      [
+        "tg__koth_probe_gr3",
+        "tg__koth_probe_gr5"
+      ],
+      [
+        "tg__koth_probe_gr3",
+        "tg__koth_probe_orbit5"
+      ],
+      [
+        "tg__koth_probe_gr5",
+        "tg__koth_probe_orbit5"
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_o5l3"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t4_B_ag_off"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t4_C_ag_off_sg_on"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t6_C_assault_only"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t7_E_threat_bothstrict"
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__t4_C_ag_off_sg_on"
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__t6_C_assault_only"
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__t7_E_threat_bothstrict"
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t4_C_ag_off_sg_on",
+        "tg__t6_C_assault_only"
+      ],
+      [
+        "tg__t4_C_ag_off_sg_on",
+        "tg__t7_E_threat_bothstrict"
+      ],
+      [
+        "tg__t4_C_ag_off_sg_on",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t6_C_assault_only",
+        "tg__t7_E_threat_bothstrict"
+      ],
+      [
+        "tg__t6_C_assault_only",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t7_E_threat_bothstrict",
+        "tg__t7_F_assault_bothstrict"
+      ],
+      [
+        "tg__t8_D_w260",
+        "tg__tc_D_valuegate_w260"
+      ]
+    ],
+    "edges_only_in_weighted": [],
+    "n_field_mismatches": [],
+    "all_draw_pairs_excluded_from_weighted": [
+      {
+        "a": "tg__iso_sniper_only_assault",
+        "b": "tg__teacher_home_camp",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__koth_probe_gr3",
+        "b": "tg__koth_probe_gr5",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__koth_probe_gr3",
+        "b": "tg__koth_probe_orbit5",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__koth_probe_gr5",
+        "b": "tg__koth_probe_orbit5",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__koth_probe_lock3",
+        "b": "tg__koth_probe_o5l3",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t4_B_ag_off",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t4_C_ag_off_sg_on",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t6_C_assault_only",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t7_E_threat_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_A_prod",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_B_ag_off",
+        "b": "tg__t4_C_ag_off_sg_on",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_B_ag_off",
+        "b": "tg__t6_C_assault_only",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_B_ag_off",
+        "b": "tg__t7_E_threat_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_B_ag_off",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_C_ag_off_sg_on",
+        "b": "tg__t6_C_assault_only",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_C_ag_off_sg_on",
+        "b": "tg__t7_E_threat_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t4_C_ag_off_sg_on",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t6_C_assault_only",
+        "b": "tg__t7_E_threat_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t6_C_assault_only",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t7_E_threat_bothstrict",
+        "b": "tg__t7_F_assault_bothstrict",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "tg__t8_D_w260",
+        "b": "tg__tc_D_valuegate_w260",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      },
+      {
+        "a": "mixed_bc",
+        "b": "tg__bc_best__68af96",
+        "n": 20,
+        "draws": 20,
+        "wilson_lo_stored": 0.0,
+        "wilson_hi_stored": 0.16113012549493322
+      }
+    ],
+    "n_all_draw": 22,
+    "only_in_binary_fully_explained_by_all_draw": true,
+    "explanation": "二值图（stage2 用含平局的 n 算 Wilson CI）把 decided=0 的全平局对（0胜0负20平）也算成一条支配边；加权图的 weight = W/decided 对这些对无定义，故剔除。除此之外两版边集逐条完全一致。",
+    "triangles_recomputed": 151,
+    "triangles_binary": 153,
+    "scc_sizes_recomputed": [
+      65,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "scc_sizes_binary": [
+      65,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "max_cycle_recomputed": 65,
+    "max_cycle_binary": 65,
+    "outd_mismatches": {
+      "tg__bc_best__68af96": [
+        81,
+        82
+      ],
+      "tg__koth_probe_gr5": [
+        15,
+        16
+      ],
+      "tg__koth_probe_o5l3": [
+        8,
+        9
+      ],
+      "tg__koth_probe_orbit5": [
+        16,
+        18
+      ],
+      "tg__t4_B_ag_off": [
+        3,
+        4
+      ],
+      "tg__t4_C_ag_off_sg_on": [
+        3,
+        5
+      ],
+      "tg__t6_C_assault_only": [
+        4,
+        7
+      ],
+      "tg__t7_E_threat_bothstrict": [
+        3,
+        7
+      ],
+      "tg__t7_F_assault_bothstrict": [
+        4,
+        9
+      ],
+      "tg__tc_D_valuegate_w260": [
+        4,
+        5
+      ],
+      "tg__teacher_home_camp": [
+        2,
+        3
+      ]
+    },
+    "ind_mismatches": {
+      "mixed_bc": [
+        0,
+        1
+      ],
+      "tg__iso_sniper_only_assault": [
+        64,
+        65
+      ],
+      "tg__koth_probe_gr3": [
+        36,
+        38
+      ],
+      "tg__koth_probe_gr5": [
+        38,
+        39
+      ],
+      "tg__koth_probe_lock3": [
+        44,
+        45
+      ],
+      "tg__t4_A_prod": [
+        45,
+        50
+      ],
+      "tg__t4_B_ag_off": [
+        45,
+        49
+      ],
+      "tg__t4_C_ag_off_sg_on": [
+        45,
+        48
+      ],
+      "tg__t6_C_assault_only": [
+        43,
+        45
+      ],
+      "tg__t7_E_threat_bothstrict": [
+        25,
+        26
+      ],
+      "tg__t8_D_w260": [
+        23,
+        24
+      ]
+    },
+    "copeland_match": false
+  },
+  "denominator_diff_95": {
+    "only_in_v95_n": [
+      [
+        "mixed_bc",
+        "tg__bc_best__36cbf8",
+        0.7222222222222222
+      ],
+      [
+        "tg__bc_best__299285",
+        "ab3f_distill_bc__d00d1c",
+        0.4444444444444444
+      ],
+      [
+        "tg__bc_best__68af96",
+        "tg__bc_best__36cbf8",
+        0.7222222222222222
+      ],
+      [
+        "tg__bc_best__dca1f2",
+        "tg__bc_best__42fc25",
+        0.7058823529411765
+      ],
+      [
+        "tg__bc_best__f50099",
+        "tg__bc_best__76dea2",
+        0.7222222222222222
+      ],
+      [
+        "tg__best",
+        "tg__bc_best",
+        0.7058823529411765
+      ],
+      [
+        "tg__cand_best",
+        "ab3f_distill_bc__d00d1c",
+        0.6666666666666666
+      ],
+      [
+        "tg__cand_best",
+        "tg__bc_best__299285",
+        0.7333333333333333
+      ],
+      [
+        "tg__cand_e3",
+        "tg__bc_best__299285",
+        0.6666666666666666
+      ],
+      [
+        "tg__cand_e3",
+        "tg__bc_best__f50099",
+        0.6875
+      ],
+      [
+        "tg__cand_e9",
+        "ab3f_distill_bc__d00d1c",
+        0.7777777777777778
+      ],
+      [
+        "tg__cand_e9",
+        "tg__bc_best__299285",
+        0.5833333333333334
+      ],
+      [
+        "tg__cand_e9",
+        "tg__cand_best",
+        0.5
+      ],
+      [
+        "tg__koth_probe_gr3",
+        "tg__koth_probe_fragile",
+        0.0
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_fragile",
+        0.0
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_gr3",
+        0.0
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_gr5",
+        0.0
+      ],
+      [
+        "tg__koth_probe_o5l3",
+        "tg__koth_probe_fragile",
+        0.0
+      ],
+      [
+        "tg__koth_probe_o5l3",
+        "tg__koth_probe_gr3",
+        0.0
+      ],
+      [
+        "tg__koth_probe_o5l3",
+        "tg__koth_probe_gr5",
+        0.0
+      ],
+      [
+        "tg__koth_probe_orbit5",
+        "tg__koth_probe_lock3",
+        1.0
+      ],
+      [
+        "tg__koth_probe_orbit5",
+        "tg__koth_probe_o5l3",
+        1.0
+      ],
+      [
+        "tg__t8_D_w260",
+        "tg__engagement_align_strong",
+        1.0
+      ],
+      [
+        "tg__tc_D_valuegate_w260",
+        "tg__engagement_align_strong",
+        1.0
+      ],
+      [
+        "tg__u1100",
+        "tg__u1000",
+        0.5714285714285714
+      ],
+      [
+        "tg__u1400",
+        "tg__u1300",
+        0.2
+      ],
+      [
+        "tg__u1500",
+        "tg__u1300",
+        0.8571428571428571
+      ],
+      [
+        "tg__u300",
+        "tg__u1100",
+        0.2857142857142857
+      ],
+      [
+        "tg__u500",
+        "tg__u1500",
+        0.2857142857142857
+      ],
+      [
+        "tg__u500",
+        "tg__u300",
+        0.75
+      ],
+      [
+        "tg__u500",
+        "tg__u400",
+        0.5
+      ],
+      [
+        "tg__u600",
+        "tg__u300",
+        0.7777777777777778
+      ],
+      [
+        "tg__u600",
+        "tg__u400",
+        0.5
+      ],
+      [
+        "tg__u700",
+        "tg__u400",
+        0.75
+      ],
+      [
+        "tg__u700",
+        "tg__u500",
+        0.4
+      ],
+      [
+        "tg__u700",
+        "tg__u600",
+        0.8571428571428571
+      ],
+      [
+        "tg__u800",
+        "tg__u300",
+        0.5555555555555556
+      ],
+      [
+        "tg__u800",
+        "tg__u500",
+        0.2
+      ],
+      [
+        "tg__u800",
+        "tg__u700",
+        0.375
+      ],
+      [
+        "tg__u900",
+        "tg__u300",
+        0.6153846153846154
+      ],
+      [
+        "tg__u900",
+        "tg__u500",
+        0.6363636363636364
+      ],
+      [
+        "tg__u900",
+        "tg__u600",
+        0.6923076923076923
+      ],
+      [
+        "tg__u900",
+        "tg__u700",
+        0.6153846153846154
+      ],
+      [
+        "tg__u900",
+        "tg__u800",
+        0.6
+      ],
+      [
+        "tg__v8l3-1_trinity_merge",
+        "tg__koth_probe_orbit5",
+        0.6875
+      ],
+      [
+        "tg__v8l3-2_distill_sniperhold",
+        "tg__bc_best__c02271",
+        0.7222222222222222
+      ],
+      [
+        "tg__v8l3-3_distill_koth_fill_dead",
+        "SOTA",
+        0.375
+      ],
+      [
+        "v8_c_distill_u200",
+        "SOTA",
+        0.3333333333333333
+      ],
+      [
+        "v8_c_distill_u200",
+        "tg__u1100",
+        0.7222222222222222
+      ],
+      [
+        "v8_c_distill_u200",
+        "tg__v8l3-3_distill_koth_fill_dead",
+        0.6
+      ],
+      [
+        "yolo2__best",
+        "tg__u1100",
+        0.7222222222222222
+      ],
+      [
+        "yolo2__best",
+        "tg__u1200",
+        0.7222222222222222
+      ],
+      [
+        "yolo2__best",
+        "tg__u1400",
+        0.7058823529411765
+      ],
+      [
+        "yolo2__best",
+        "tg__u600",
+        0.7222222222222222
+      ],
+      [
+        "yolo2__best",
+        "tg__v9l1-1_puct_ppo",
+        0.75
+      ],
+      [
+        "yolo__best",
+        "tg__u1000",
+        0.7222222222222222
+      ],
+      [
+        "yolo__best__01bf48",
+        "tg__bc_best__c3a146",
+        0.7058823529411765
+      ],
+      [
+        "yolo__best__cf15f9",
+        "tg__v9l1-1_puct_ppo",
+        0.7222222222222222
+      ],
+      [
+        "yolo__best__f4f675",
+        "tg__u600",
+        0.7222222222222222
+      ],
+      [
+        "yolo__best__f54124",
+        "tg__t4_F_ag_off_noband",
+        0.7222222222222222
+      ],
+      [
+        "yolo__best__f54124",
+        "tg__v9l1-1_puct_ppo",
+        0.6153846153846154
+      ],
+      [
+        "yolo__latest__147448",
+        "tg__iso_sniper_only_assault",
+        0.7222222222222222
+      ],
+      [
+        "yolo__latest__147448",
+        "tg__u1100",
+        0.7222222222222222
+      ],
+      [
+        "yolo__latest__147448",
+        "tg__v9l1-1_puct_ppo",
+        0.7222222222222222
+      ]
+    ],
+    "only_in_v95_decided": [
+      [
+        "SOTA",
+        "residual_fusion_ppo",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__koth_probe_fragile",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__t4_A_prod",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__t4_B_ag_off",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__t4_C_ag_off_sg_on",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__t5_E_both_noband",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "yolo__best__f54124",
+        0.7368421052631579
+      ],
+      [
+        "ab3f_distill_bc",
+        "tg__bc_best__36cbf8",
+        0.8235294117647058
+      ],
+      [
+        "ab3f_distill_bc",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "ab3f_distill_bc__d00d1c",
+        "yolo__best__cf15f9",
+        0.7647058823529411
+      ],
+      [
+        "mixed_bc",
+        "tg__best",
+        0.7777777777777778
+      ],
+      [
+        "mixed_bc",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best",
+        "tg__bc_best__76dea2",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best",
+        "tg__bc_best__c02271",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best",
+        "yolo2__best__680d48",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "tg__bc_best__e7252c",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__best__01bf48",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__best__b7ea3e",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__latest__147448",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__1be674",
+        "tg__koth_probe_orbit5",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__1f1ee1",
+        "tg__bc_best__42fc25",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__1f1ee1",
+        "tg__bc_best__5088a5",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__1f1ee1",
+        "tg__koth_probe_fragile",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__1f1ee1",
+        "tg__u900",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "tg__koth_probe_o5l3",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "yolo__best__b7ea3e",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "yolo__latest",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "yolo__latest__147448",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "yolo__latest__86368c",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__299285",
+        "tg__t4_F_ag_off_noband",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__3235c9",
+        "tg__bc_best__e79ef4",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__36cbf8",
+        "yolo__best__cf15f9",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__36cbf8",
+        "yolo__latest__fd9433",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__42fc25",
+        "tg__bc_best__76dea2",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__42fc25",
+        "tg__koth_probe_fragile",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__42fc25",
+        "tg__koth_probe_gr3",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__42fc25",
+        "yolo__best__912164",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__5088a5",
+        "tg__bc_best__d1f269",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__5088a5",
+        "tg__v8l3-2_distill_sniperhold",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__bc_best__71c832",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__t4_A_prod",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__t4_B_ag_off",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__t4_C_ag_off_sg_on",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__t5_E_both_noband",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "yolo__bc_best",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "yolo__latest",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "yolo__latest__86368c",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__68af96",
+        "tg__best",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__68af96",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__71c832",
+        "tg__koth_probe_fragile",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__71c832",
+        "tg__koth_probe_orbit5",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__71c832",
+        "tg__u400",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__76dea2",
+        "tg__t4_C_ag_off_sg_on",
+        0.8235294117647058
+      ],
+      [
+        "tg__bc_best__76dea2",
+        "tg__u1200",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__76dea2",
+        "tg__u400",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__76dea2",
+        "yolo__best__f4f675",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__8422ab",
+        "tg__koth_probe_lock3",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__c02271",
+        "tg__koth_probe_orbit5",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__c3a146",
+        "tg__u1200",
+        0.7647058823529411
+      ],
+      [
+        "tg__bc_best__c3a146",
+        "tg__u700",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__ce6704",
+        "tg__best__28cc37",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__ce6704",
+        "yolo__best__912164",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__d22d8f",
+        "tg__u1200",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__d22d8f",
+        "tg__u300",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__d22d8f",
+        "tg__u500",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__d22d8f",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__dca1f2",
+        "v8_c_distill_u200",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__dca1f2",
+        "yolo__latest",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__dca1f2",
+        "yolo__latest__fd9433",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__e7252c",
+        "yolo__latest__5085fe",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f31180",
+        "tg__u700",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f31180",
+        "tg__u900",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f31180",
+        "yolo__latest__86368c",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f37ccb",
+        "yolo__latest__afa8c7",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__f50099",
+        "tg__engagement_align_strong",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f50099",
+        "tg__u1000",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f50099",
+        "yolo__best__f4f675",
+        0.7368421052631579
+      ],
+      [
+        "tg__best",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "tg__best",
+        "yolo__latest__86368c",
+        0.7777777777777778
+      ],
+      [
+        "tg__best__28cc37",
+        "tg__koth_probe_orbit5",
+        0.7368421052631579
+      ],
+      [
+        "tg__cand_best",
+        "tg__cand_e3",
+        0.8
+      ],
+      [
+        "tg__cand_best",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "tg__cand_e3",
+        "tg__u600",
+        0.7368421052631579
+      ],
+      [
+        "tg__cand_e3",
+        "yolo__best__cf15f9",
+        0.7647058823529411
+      ],
+      [
+        "tg__koth_probe_gr5",
+        "tg__u400",
+        0.7368421052631579
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__u800",
+        0.7368421052631579
+      ],
+      [
+        "tg__koth_probe_o5l3",
+        "tg__u800",
+        0.7368421052631579
+      ],
+      [
+        "tg__koth_probe_orbit5",
+        "tg__u400",
+        0.7368421052631579
+      ],
+      [
+        "tg__koth_probe_orbit5",
+        "tg__u700",
+        0.7368421052631579
+      ],
+      [
+        "tg__latest__01fd0e",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t4_C_ag_off_sg_on",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t4_F_ag_off_noband",
+        "tg__t5_E_both_noband",
+        1.0
+      ],
+      [
+        "tg__t4_F_ag_off_noband",
+        "tg__t6_C_assault_only",
+        1.0
+      ],
+      [
+        "tg__t4_F_ag_off_noband",
+        "tg__t7_E_threat_bothstrict",
+        1.0
+      ],
+      [
+        "tg__t4_F_ag_off_noband",
+        "tg__t7_F_assault_bothstrict",
+        1.0
+      ],
+      [
+        "tg__t5_E_both_noband",
+        "tg__t6_C_assault_only",
+        1.0
+      ],
+      [
+        "tg__t5_E_both_noband",
+        "tg__t7_E_threat_bothstrict",
+        1.0
+      ],
+      [
+        "tg__t5_E_both_noband",
+        "tg__t7_F_assault_bothstrict",
+        1.0
+      ],
+      [
+        "tg__t6_C_assault_only",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t7_E_threat_bothstrict",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t7_F_assault_bothstrict",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t8_D_w260",
+        "tg__u400",
+        0.75
+      ],
+      [
+        "tg__tc_D_valuegate_w260",
+        "tg__u400",
+        0.75
+      ],
+      [
+        "tg__teacher_home_camp",
+        "tg__v8l3-2_distill_sniperhold",
+        0.7368421052631579
+      ],
+      [
+        "tg__u1000",
+        "tg__u300",
+        0.8181818181818182
+      ],
+      [
+        "tg__u1000",
+        "tg__u400",
+        0.9333333333333333
+      ],
+      [
+        "tg__u1000",
+        "tg__u500",
+        0.8181818181818182
+      ],
+      [
+        "tg__u1000",
+        "tg__u800",
+        0.8333333333333334
+      ],
+      [
+        "tg__u1000",
+        "tg__u900",
+        0.8181818181818182
+      ],
+      [
+        "tg__u1100",
+        "tg__u400",
+        0.7857142857142857
+      ],
+      [
+        "tg__u1200",
+        "tg__u400",
+        0.9285714285714286
+      ],
+      [
+        "tg__u1200",
+        "tg__u500",
+        1.0
+      ],
+      [
+        "tg__u1300",
+        "tg__u500",
+        0.9285714285714286
+      ],
+      [
+        "tg__u1300",
+        "tg__u700",
+        0.8125
+      ],
+      [
+        "tg__u1300",
+        "tg__u800",
+        0.8666666666666667
+      ],
+      [
+        "tg__u1300",
+        "tg__u900",
+        0.9333333333333333
+      ],
+      [
+        "tg__u1300",
+        "yolo2__best__680d48",
+        0.7368421052631579
+      ],
+      [
+        "tg__u1400",
+        "tg__u400",
+        0.9166666666666666
+      ],
+      [
+        "tg__u1400",
+        "tg__u500",
+        1.0
+      ],
+      [
+        "tg__u1400",
+        "tg__u600",
+        0.875
+      ],
+      [
+        "tg__u1400",
+        "yolo2__best__680d48",
+        0.7368421052631579
+      ],
+      [
+        "tg__u1500",
+        "tg__u300",
+        0.8888888888888888
+      ],
+      [
+        "tg__u1500",
+        "tg__u400",
+        0.875
+      ],
+      [
+        "tg__u1500",
+        "tg__u600",
+        0.7647058823529411
+      ],
+      [
+        "tg__u1500",
+        "tg__u700",
+        0.8461538461538461
+      ],
+      [
+        "tg__v8l3-1_trinity_merge",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "yolo__best__912164",
+        "yolo__best__f54124",
+        0.7368421052631579
+      ]
+    ],
+    "n_only_a": 64,
+    "n_only_b": 132,
+    "shared": 2031,
+    "shared_same_win_rate": 2031,
+    "shared_diff_win_rate": 0
+  },
+  "denominator_diff_94": {
+    "only_in_v94_n": [
+      [
+        "tg__bc_best__299285",
+        "ab3f_distill_bc__d00d1c",
+        0.4444444444444444
+      ],
+      [
+        "tg__bc_best__68af96",
+        "tg__bc_best__36cbf8",
+        0.7222222222222222
+      ],
+      [
+        "tg__bc_best__dca1f2",
+        "tg__bc_best__42fc25",
+        0.7058823529411765
+      ],
+      [
+        "tg__bc_best__f50099",
+        "tg__bc_best__76dea2",
+        0.7222222222222222
+      ],
+      [
+        "tg__best",
+        "tg__bc_best",
+        0.7058823529411765
+      ],
+      [
+        "tg__cand_best",
+        "ab3f_distill_bc__d00d1c",
+        0.6666666666666666
+      ],
+      [
+        "tg__cand_best",
+        "tg__bc_best__299285",
+        0.7333333333333333
+      ],
+      [
+        "tg__cand_e3",
+        "tg__bc_best__299285",
+        0.6666666666666666
+      ],
+      [
+        "tg__cand_e3",
+        "tg__bc_best__f50099",
+        0.6875
+      ],
+      [
+        "tg__cand_e9",
+        "ab3f_distill_bc__d00d1c",
+        0.7777777777777778
+      ],
+      [
+        "tg__cand_e9",
+        "tg__bc_best__299285",
+        0.5833333333333334
+      ],
+      [
+        "tg__cand_e9",
+        "tg__cand_best",
+        0.5
+      ],
+      [
+        "tg__koth_probe_gr3",
+        "tg__koth_probe_fragile",
+        0.0
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_fragile",
+        0.0
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_gr3",
+        0.0
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_gr5",
+        0.0
+      ],
+      [
+        "tg__koth_probe_o5l3",
+        "tg__koth_probe_fragile",
+        0.0
+      ],
+      [
+        "tg__koth_probe_o5l3",
+        "tg__koth_probe_gr3",
+        0.0
+      ],
+      [
+        "tg__koth_probe_o5l3",
+        "tg__koth_probe_gr5",
+        0.0
+      ],
+      [
+        "tg__koth_probe_orbit5",
+        "tg__koth_probe_lock3",
+        1.0
+      ],
+      [
+        "tg__koth_probe_orbit5",
+        "tg__koth_probe_o5l3",
+        1.0
+      ],
+      [
+        "tg__t8_D_w260",
+        "tg__engagement_align_strong",
+        1.0
+      ],
+      [
+        "tg__tc_D_valuegate_w260",
+        "tg__engagement_align_strong",
+        1.0
+      ],
+      [
+        "tg__u1100",
+        "tg__u1000",
+        0.5714285714285714
+      ],
+      [
+        "tg__u1400",
+        "tg__u1300",
+        0.2
+      ],
+      [
+        "tg__u1500",
+        "tg__u1300",
+        0.8571428571428571
+      ],
+      [
+        "tg__u300",
+        "tg__u1100",
+        0.2857142857142857
+      ],
+      [
+        "tg__u500",
+        "tg__u1500",
+        0.2857142857142857
+      ],
+      [
+        "tg__u500",
+        "tg__u300",
+        0.75
+      ],
+      [
+        "tg__u500",
+        "tg__u400",
+        0.5
+      ],
+      [
+        "tg__u600",
+        "tg__u300",
+        0.7777777777777778
+      ],
+      [
+        "tg__u600",
+        "tg__u400",
+        0.5
+      ],
+      [
+        "tg__u700",
+        "tg__u400",
+        0.75
+      ],
+      [
+        "tg__u700",
+        "tg__u500",
+        0.4
+      ],
+      [
+        "tg__u700",
+        "tg__u600",
+        0.8571428571428571
+      ],
+      [
+        "tg__u800",
+        "tg__u300",
+        0.5555555555555556
+      ],
+      [
+        "tg__u800",
+        "tg__u500",
+        0.2
+      ],
+      [
+        "tg__u800",
+        "tg__u700",
+        0.375
+      ],
+      [
+        "tg__u900",
+        "tg__u300",
+        0.6153846153846154
+      ],
+      [
+        "tg__u900",
+        "tg__u500",
+        0.6363636363636364
+      ],
+      [
+        "tg__u900",
+        "tg__u600",
+        0.6923076923076923
+      ],
+      [
+        "tg__u900",
+        "tg__u700",
+        0.6153846153846154
+      ],
+      [
+        "tg__u900",
+        "tg__u800",
+        0.6
+      ],
+      [
+        "tg__v8l3-1_trinity_merge",
+        "tg__koth_probe_orbit5",
+        0.6875
+      ],
+      [
+        "tg__v8l3-2_distill_sniperhold",
+        "tg__bc_best__c02271",
+        0.7222222222222222
+      ],
+      [
+        "tg__v8l3-3_distill_koth_fill_dead",
+        "SOTA",
+        0.375
+      ],
+      [
+        "v8_c_distill_u200",
+        "SOTA",
+        0.3333333333333333
+      ],
+      [
+        "v8_c_distill_u200",
+        "tg__u1100",
+        0.7222222222222222
+      ],
+      [
+        "v8_c_distill_u200",
+        "tg__v8l3-3_distill_koth_fill_dead",
+        0.6
+      ],
+      [
+        "yolo2__best",
+        "tg__u1100",
+        0.7222222222222222
+      ],
+      [
+        "yolo2__best",
+        "tg__u1200",
+        0.7222222222222222
+      ],
+      [
+        "yolo2__best",
+        "tg__u1400",
+        0.7058823529411765
+      ],
+      [
+        "yolo2__best",
+        "tg__u600",
+        0.7222222222222222
+      ],
+      [
+        "yolo2__best",
+        "tg__v9l1-1_puct_ppo",
+        0.75
+      ],
+      [
+        "yolo__best",
+        "tg__u1000",
+        0.7222222222222222
+      ],
+      [
+        "yolo__best__01bf48",
+        "tg__bc_best__c3a146",
+        0.7058823529411765
+      ],
+      [
+        "yolo__best__cf15f9",
+        "tg__v9l1-1_puct_ppo",
+        0.7222222222222222
+      ],
+      [
+        "yolo__best__f4f675",
+        "tg__u600",
+        0.7222222222222222
+      ],
+      [
+        "yolo__best__f54124",
+        "tg__t4_F_ag_off_noband",
+        0.7222222222222222
+      ],
+      [
+        "yolo__best__f54124",
+        "tg__v9l1-1_puct_ppo",
+        0.6153846153846154
+      ],
+      [
+        "yolo__latest__147448",
+        "tg__iso_sniper_only_assault",
+        0.7222222222222222
+      ],
+      [
+        "yolo__latest__147448",
+        "tg__u1100",
+        0.7222222222222222
+      ],
+      [
+        "yolo__latest__147448",
+        "tg__v9l1-1_puct_ppo",
+        0.7222222222222222
+      ]
+    ],
+    "only_in_v94_decided": [
+      [
+        "SOTA",
+        "residual_fusion_ppo",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__koth_probe_fragile",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__t4_A_prod",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__t4_B_ag_off",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__t4_C_ag_off_sg_on",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "tg__t5_E_both_noband",
+        0.7368421052631579
+      ],
+      [
+        "SOTA",
+        "yolo__best__f54124",
+        0.7368421052631579
+      ],
+      [
+        "ab3f_distill_bc",
+        "tg__bc_best__36cbf8",
+        0.8235294117647058
+      ],
+      [
+        "ab3f_distill_bc",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "ab3f_distill_bc__d00d1c",
+        "yolo__best__cf15f9",
+        0.7647058823529411
+      ],
+      [
+        "tg__bc_best",
+        "tg__bc_best__76dea2",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best",
+        "tg__bc_best__c02271",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best",
+        "yolo2__best__680d48",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "tg__bc_best__e7252c",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__best__01bf48",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__best__b7ea3e",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__latest__147448",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__01b3e0",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__1be674",
+        "tg__koth_probe_orbit5",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__1f1ee1",
+        "tg__bc_best__42fc25",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__1f1ee1",
+        "tg__bc_best__5088a5",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__1f1ee1",
+        "tg__koth_probe_fragile",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__1f1ee1",
+        "tg__u900",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "tg__koth_probe_o5l3",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "yolo__best__b7ea3e",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "yolo__latest",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "yolo__latest__147448",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__2276e7",
+        "yolo__latest__86368c",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__299285",
+        "tg__t4_F_ag_off_noband",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__3235c9",
+        "tg__bc_best__e79ef4",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__36cbf8",
+        "yolo__best__cf15f9",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__36cbf8",
+        "yolo__latest__fd9433",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__42fc25",
+        "tg__bc_best__76dea2",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__42fc25",
+        "tg__koth_probe_fragile",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__42fc25",
+        "tg__koth_probe_gr3",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__42fc25",
+        "yolo__best__912164",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__5088a5",
+        "tg__bc_best__d1f269",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__5088a5",
+        "tg__v8l3-2_distill_sniperhold",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__bc_best__71c832",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__t4_A_prod",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__t4_B_ag_off",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__t4_C_ag_off_sg_on",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "tg__t5_E_both_noband",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "yolo__bc_best",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "yolo__latest",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "yolo__latest__86368c",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__6315a7",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__68af96",
+        "tg__best",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__68af96",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__71c832",
+        "tg__koth_probe_fragile",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__71c832",
+        "tg__koth_probe_orbit5",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__71c832",
+        "tg__u400",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__76dea2",
+        "tg__t4_C_ag_off_sg_on",
+        0.8235294117647058
+      ],
+      [
+        "tg__bc_best__76dea2",
+        "tg__u1200",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__76dea2",
+        "tg__u400",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__76dea2",
+        "yolo__best__f4f675",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__8422ab",
+        "tg__koth_probe_lock3",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__c02271",
+        "tg__koth_probe_orbit5",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__c3a146",
+        "tg__u1200",
+        0.7647058823529411
+      ],
+      [
+        "tg__bc_best__c3a146",
+        "tg__u700",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__ce6704",
+        "tg__best__28cc37",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__ce6704",
+        "yolo__best__912164",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__d22d8f",
+        "tg__u1200",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__d22d8f",
+        "tg__u300",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__d22d8f",
+        "tg__u500",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__d22d8f",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__dca1f2",
+        "v8_c_distill_u200",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__dca1f2",
+        "yolo__latest",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__dca1f2",
+        "yolo__latest__fd9433",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__e7252c",
+        "yolo__latest__5085fe",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f31180",
+        "tg__u700",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f31180",
+        "tg__u900",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f31180",
+        "yolo__latest__86368c",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f37ccb",
+        "yolo__latest__afa8c7",
+        0.7777777777777778
+      ],
+      [
+        "tg__bc_best__f50099",
+        "tg__engagement_align_strong",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f50099",
+        "tg__u1000",
+        0.7368421052631579
+      ],
+      [
+        "tg__bc_best__f50099",
+        "yolo__best__f4f675",
+        0.7368421052631579
+      ],
+      [
+        "tg__best",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "tg__best",
+        "yolo__latest__86368c",
+        0.7777777777777778
+      ],
+      [
+        "tg__best__28cc37",
+        "tg__koth_probe_orbit5",
+        0.7368421052631579
+      ],
+      [
+        "tg__cand_best",
+        "tg__cand_e3",
+        0.8
+      ],
+      [
+        "tg__cand_best",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "tg__cand_e3",
+        "tg__u600",
+        0.7368421052631579
+      ],
+      [
+        "tg__cand_e3",
+        "yolo__best__cf15f9",
+        0.7647058823529411
+      ],
+      [
+        "tg__koth_probe_gr5",
+        "tg__u400",
+        0.7368421052631579
+      ],
+      [
+        "tg__koth_probe_lock3",
+        "tg__u800",
+        0.7368421052631579
+      ],
+      [
+        "tg__koth_probe_o5l3",
+        "tg__u800",
+        0.7368421052631579
+      ],
+      [
+        "tg__koth_probe_orbit5",
+        "tg__u400",
+        0.7368421052631579
+      ],
+      [
+        "tg__koth_probe_orbit5",
+        "tg__u700",
+        0.7368421052631579
+      ],
+      [
+        "tg__latest__01fd0e",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "tg__t4_A_prod",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t4_B_ag_off",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t4_C_ag_off_sg_on",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t4_F_ag_off_noband",
+        "tg__t5_E_both_noband",
+        1.0
+      ],
+      [
+        "tg__t4_F_ag_off_noband",
+        "tg__t6_C_assault_only",
+        1.0
+      ],
+      [
+        "tg__t4_F_ag_off_noband",
+        "tg__t7_E_threat_bothstrict",
+        1.0
+      ],
+      [
+        "tg__t4_F_ag_off_noband",
+        "tg__t7_F_assault_bothstrict",
+        1.0
+      ],
+      [
+        "tg__t5_E_both_noband",
+        "tg__t6_C_assault_only",
+        1.0
+      ],
+      [
+        "tg__t5_E_both_noband",
+        "tg__t7_E_threat_bothstrict",
+        1.0
+      ],
+      [
+        "tg__t5_E_both_noband",
+        "tg__t7_F_assault_bothstrict",
+        1.0
+      ],
+      [
+        "tg__t6_C_assault_only",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t7_E_threat_bothstrict",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t7_F_assault_bothstrict",
+        "tg__teacher_home_camp",
+        0.7368421052631579
+      ],
+      [
+        "tg__t8_D_w260",
+        "tg__u400",
+        0.75
+      ],
+      [
+        "tg__tc_D_valuegate_w260",
+        "tg__u400",
+        0.75
+      ],
+      [
+        "tg__teacher_home_camp",
+        "tg__v8l3-2_distill_sniperhold",
+        0.7368421052631579
+      ],
+      [
+        "tg__u1000",
+        "tg__u300",
+        0.8181818181818182
+      ],
+      [
+        "tg__u1000",
+        "tg__u400",
+        0.9333333333333333
+      ],
+      [
+        "tg__u1000",
+        "tg__u500",
+        0.8181818181818182
+      ],
+      [
+        "tg__u1000",
+        "tg__u800",
+        0.8333333333333334
+      ],
+      [
+        "tg__u1000",
+        "tg__u900",
+        0.8181818181818182
+      ],
+      [
+        "tg__u1100",
+        "tg__u400",
+        0.7857142857142857
+      ],
+      [
+        "tg__u1200",
+        "tg__u400",
+        0.9285714285714286
+      ],
+      [
+        "tg__u1200",
+        "tg__u500",
+        1.0
+      ],
+      [
+        "tg__u1300",
+        "tg__u500",
+        0.9285714285714286
+      ],
+      [
+        "tg__u1300",
+        "tg__u700",
+        0.8125
+      ],
+      [
+        "tg__u1300",
+        "tg__u800",
+        0.8666666666666667
+      ],
+      [
+        "tg__u1300",
+        "tg__u900",
+        0.9333333333333333
+      ],
+      [
+        "tg__u1300",
+        "yolo2__best__680d48",
+        0.7368421052631579
+      ],
+      [
+        "tg__u1400",
+        "tg__u400",
+        0.9166666666666666
+      ],
+      [
+        "tg__u1400",
+        "tg__u500",
+        1.0
+      ],
+      [
+        "tg__u1400",
+        "tg__u600",
+        0.875
+      ],
+      [
+        "tg__u1400",
+        "yolo2__best__680d48",
+        0.7368421052631579
+      ],
+      [
+        "tg__u1500",
+        "tg__u300",
+        0.8888888888888888
+      ],
+      [
+        "tg__u1500",
+        "tg__u400",
+        0.875
+      ],
+      [
+        "tg__u1500",
+        "tg__u600",
+        0.7647058823529411
+      ],
+      [
+        "tg__u1500",
+        "tg__u700",
+        0.8461538461538461
+      ],
+      [
+        "tg__v8l3-1_trinity_merge",
+        "yolo__latest__afa8c7",
+        0.7368421052631579
+      ],
+      [
+        "yolo__best__912164",
+        "yolo__best__f54124",
+        0.7368421052631579
+      ]
+    ],
+    "n_only_a": 63,
+    "n_only_b": 130,
+    "shared": 1951,
+    "shared_same_win_rate": 1951,
+    "shared_diff_win_rate": 0
+  },
+  "version_diff_94_vs_95_decided": {
+    "only_in_v94_decided": [],
+    "only_in_v95_decided": [
+      [
+        "mixed_bc",
+        "SOTA",
+        0.8947368421052632
+      ],
+      [
+        "mixed_bc",
+        "ab3f_distill_bc",
+        0.7647058823529411
+      ],
+      [
+        "mixed_bc",
+        "residual_fusion_ppo",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best",
+        0.75
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__01b3e0",
+        0.7368421052631579
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__1f1ee1",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__2276e7",
+        0.8888888888888888
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__2de87c",
+        1.0
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__3235c9",
+        0.7368421052631579
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__42fc25",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__5088a5",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__6315a7",
+        0.8
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__71c832",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__76dea2",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__8422ab",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__b398dc",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__c02271",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__c20e4b",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__c3a146",
+        0.75
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__ce6704",
+        0.8
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__d1f269",
+        1.0
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__d22d8f",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__e7252c",
+        0.8
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__e79ef4",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "tg__bc_best__f65bc9",
+        0.8421052631578947
+      ],
+      [
+        "mixed_bc",
+        "tg__best",
+        0.7777777777777778
+      ],
+      [
+        "mixed_bc",
+        "tg__best__28cc37",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "tg__engagement_align_strong",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__iso_sniper_only_assault",
+        1.0
+      ],
+      [
+        "mixed_bc",
+        "tg__koth_probe_fragile",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__koth_probe_gr3",
+        1.0
+      ],
+      [
+        "mixed_bc",
+        "tg__koth_probe_gr5",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__koth_probe_lock3",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "tg__koth_probe_o5l3",
+        1.0
+      ],
+      [
+        "mixed_bc",
+        "tg__koth_probe_orbit5",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__latest__01fd0e",
+        1.0
+      ],
+      [
+        "mixed_bc",
+        "tg__t4_A_prod",
+        0.9473684210526315
+      ],
+      [
+        "mixed_bc",
+        "tg__t4_B_ag_off",
+        0.9473684210526315
+      ],
+      [
+        "mixed_bc",
+        "tg__t4_C_ag_off_sg_on",
+        0.9473684210526315
+      ],
+      [
+        "mixed_bc",
+        "tg__t4_F_ag_off_noband",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "tg__t5_E_both_noband",
+        0.8947368421052632
+      ],
+      [
+        "mixed_bc",
+        "tg__t6_C_assault_only",
+        0.9473684210526315
+      ],
+      [
+        "mixed_bc",
+        "tg__t7_E_threat_bothstrict",
+        0.9473684210526315
+      ],
+      [
+        "mixed_bc",
+        "tg__t7_F_assault_bothstrict",
+        0.9473684210526315
+      ],
+      [
+        "mixed_bc",
+        "tg__t8_D_w260",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__t_0d6bcb26_conformer_u200_ppo",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__tc_D_valuegate_w260",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__teacher_home_camp",
+        1.0
+      ],
+      [
+        "mixed_bc",
+        "tg__u1000",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__u1100",
+        0.8
+      ],
+      [
+        "mixed_bc",
+        "tg__u1200",
+        0.75
+      ],
+      [
+        "mixed_bc",
+        "tg__u1300",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__u1400",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__u1500",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "tg__u300",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__u400",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__u500",
+        0.8
+      ],
+      [
+        "mixed_bc",
+        "tg__u600",
+        0.8
+      ],
+      [
+        "mixed_bc",
+        "tg__u700",
+        0.75
+      ],
+      [
+        "mixed_bc",
+        "tg__u800",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "tg__u900",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "tg__v8l3-1_trinity_merge",
+        1.0
+      ],
+      [
+        "mixed_bc",
+        "tg__v8l3-2_distill_sniperhold",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "tg__v8l3-3_distill_koth_fill_dead",
+        0.8947368421052632
+      ],
+      [
+        "mixed_bc",
+        "tg__v9l1-1_puct_ppo",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "v8_c_distill_u200",
+        0.8947368421052632
+      ],
+      [
+        "mixed_bc",
+        "yolo2__best",
+        0.75
+      ],
+      [
+        "mixed_bc",
+        "yolo2__best__680d48",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "yolo__bc_best",
+        0.7777777777777778
+      ],
+      [
+        "mixed_bc",
+        "yolo__best",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "yolo__best__01bf48",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "yolo__best__912164",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "yolo__best__b7ea3e",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "yolo__best__cf15f9",
+        0.8947368421052632
+      ],
+      [
+        "mixed_bc",
+        "yolo__best__f4f675",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "yolo__best__f54124",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "yolo__latest",
+        0.8947368421052632
+      ],
+      [
+        "mixed_bc",
+        "yolo__latest__147448",
+        0.85
+      ],
+      [
+        "mixed_bc",
+        "yolo__latest__5085fe",
+        0.9
+      ],
+      [
+        "mixed_bc",
+        "yolo__latest__86368c",
+        0.9473684210526315
+      ],
+      [
+        "mixed_bc",
+        "yolo__latest__afa8c7",
+        0.95
+      ],
+      [
+        "mixed_bc",
+        "yolo__latest__fd9433",
+        1.0
+      ]
+    ],
+    "n_only_a": 0,
+    "n_only_b": 82,
+    "shared": 2081,
+    "shared_same_win_rate": 2081,
+    "shared_diff_win_rate": 0
+  },
+  "mixed_alias_cells": [
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "SOTA",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "ab3f_distill_bc",
+      "n": 20,
+      "w": 13,
+      "d": 3,
+      "l": 4,
+      "decided": 17,
+      "win_rate": 0.7647058823529411,
+      "wilson_lo": 0.527377541108284,
+      "wilson_hi": 0.9044511092832406,
+      "weight": 0.7647058823529411
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "residual_fusion_ppo",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405042,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419364,
+      "wilson_hi": 0.8881399472105969,
+      "weight": 0.75
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__01b3e0",
+      "n": 20,
+      "w": 14,
+      "d": 1,
+      "l": 5,
+      "decided": 19,
+      "win_rate": 0.7368421052631579,
+      "wilson_lo": 0.5120803155892936,
+      "wilson_hi": 0.8819376166045984,
+      "weight": 0.7368421052631579
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__1f1ee1",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874332,
+      "wilson_hi": 0.9911187805671269,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__2276e7",
+      "n": 20,
+      "w": 16,
+      "d": 2,
+      "l": 2,
+      "decided": 18,
+      "win_rate": 0.8888888888888888,
+      "wilson_lo": 0.6719975513339579,
+      "wilson_hi": 0.9689811315464172,
+      "weight": 0.8888888888888888
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__2de87c",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050668,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__3235c9",
+      "n": 20,
+      "w": 14,
+      "d": 1,
+      "l": 5,
+      "decided": 19,
+      "win_rate": 0.7368421052631579,
+      "wilson_lo": 0.5120803155892936,
+      "wilson_hi": 0.8819376166045984,
+      "weight": 0.7368421052631579
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__42fc25",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405042,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__5088a5",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874332,
+      "wilson_hi": 0.9911187805671269,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__6315a7",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__71c832",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__76dea2",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__8422ab",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__b398dc",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__c02271",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__c20e4b",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__c3a146",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419365,
+      "wilson_hi": 0.888139947210597,
+      "weight": 0.75
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__ce6704",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__d1f269",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__d22d8f",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__e7252c",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__e79ef4",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__bc_best__f65bc9",
+      "n": 20,
+      "w": 16,
+      "d": 1,
+      "l": 3,
+      "decided": 19,
+      "win_rate": 0.8421052631578947,
+      "wilson_lo": 0.6243407235682331,
+      "wilson_hi": 0.9447962896007217,
+      "weight": 0.8421052631578947
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__best",
+      "n": 20,
+      "w": 14,
+      "d": 2,
+      "l": 4,
+      "decided": 18,
+      "win_rate": 0.7777777777777778,
+      "wilson_lo": 0.5478497354769452,
+      "wilson_hi": 0.90999218086618,
+      "weight": 0.7777777777777778
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__best__28cc37",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__engagement_align_strong",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__iso_sniper_only_assault",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__koth_probe_fragile",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__koth_probe_gr3",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__koth_probe_gr5",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__koth_probe_lock3",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__koth_probe_o5l3",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__koth_probe_orbit5",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__latest__01fd0e",
+      "n": 20,
+      "w": 19,
+      "d": 1,
+      "l": 0,
+      "decided": 19,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8318156346315496,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t4_A_prod",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t4_B_ag_off",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t4_C_ag_off_sg_on",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t4_F_ag_off_noband",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t5_E_both_noband",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t6_C_assault_only",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t7_E_threat_bothstrict",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t7_F_assault_bothstrict",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t8_D_w260",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__t_0d6bcb26_conformer_u200_ppo",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__tc_D_valuegate_w260",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__teacher_home_camp",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u1000",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u1100",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u1200",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419365,
+      "wilson_hi": 0.888139947210597,
+      "weight": 0.75
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u1300",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u1400",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u1500",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u300",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u400",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u500",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u600",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u700",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419365,
+      "wilson_hi": 0.888139947210597,
+      "weight": 0.75
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u800",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__u900",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__v8l3-1_trinity_merge",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__v8l3-2_distill_sniperhold",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__v8l3-3_distill_koth_fill_dead",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "tg__v9l1-1_puct_ppo",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "v8_c_distill_u200",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo2__best",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419365,
+      "wilson_hi": 0.888139947210597,
+      "weight": 0.75
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo2__best__680d48",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__bc_best",
+      "n": 20,
+      "w": 14,
+      "d": 2,
+      "l": 4,
+      "decided": 18,
+      "win_rate": 0.7777777777777778,
+      "wilson_lo": 0.5478497354769452,
+      "wilson_hi": 0.90999218086618,
+      "weight": 0.7777777777777778
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__best",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__best__01bf48",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__best__912164",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__best__b7ea3e",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__best__cf15f9",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__best__f4f675",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__best__f54124",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__latest",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__latest__147448",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__latest__5085fe",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__latest__86368c",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__latest__afa8c7",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "tg__bc_best__68af96",
+      "loser": "yolo__latest__fd9433",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "SOTA",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "ab3f_distill_bc",
+      "n": 20,
+      "w": 13,
+      "d": 3,
+      "l": 4,
+      "decided": 17,
+      "win_rate": 0.7647058823529411,
+      "wilson_lo": 0.527377541108284,
+      "wilson_hi": 0.9044511092832406,
+      "weight": 0.7647058823529411
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "residual_fusion_ppo",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405042,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419364,
+      "wilson_hi": 0.8881399472105969,
+      "weight": 0.75
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__01b3e0",
+      "n": 20,
+      "w": 14,
+      "d": 1,
+      "l": 5,
+      "decided": 19,
+      "win_rate": 0.7368421052631579,
+      "wilson_lo": 0.5120803155892936,
+      "wilson_hi": 0.8819376166045984,
+      "weight": 0.7368421052631579
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__1f1ee1",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874332,
+      "wilson_hi": 0.9911187805671269,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__2276e7",
+      "n": 20,
+      "w": 16,
+      "d": 2,
+      "l": 2,
+      "decided": 18,
+      "win_rate": 0.8888888888888888,
+      "wilson_lo": 0.6719975513339579,
+      "wilson_hi": 0.9689811315464172,
+      "weight": 0.8888888888888888
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__2de87c",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050668,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__3235c9",
+      "n": 20,
+      "w": 14,
+      "d": 1,
+      "l": 5,
+      "decided": 19,
+      "win_rate": 0.7368421052631579,
+      "wilson_lo": 0.5120803155892936,
+      "wilson_hi": 0.8819376166045984,
+      "weight": 0.7368421052631579
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__42fc25",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405042,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__5088a5",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874332,
+      "wilson_hi": 0.9911187805671269,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__6315a7",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__71c832",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__76dea2",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__8422ab",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__b398dc",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__c02271",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__c20e4b",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__c3a146",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419365,
+      "wilson_hi": 0.888139947210597,
+      "weight": 0.75
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__ce6704",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__d1f269",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__d22d8f",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__e7252c",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__e79ef4",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__bc_best__f65bc9",
+      "n": 20,
+      "w": 16,
+      "d": 1,
+      "l": 3,
+      "decided": 19,
+      "win_rate": 0.8421052631578947,
+      "wilson_lo": 0.6243407235682331,
+      "wilson_hi": 0.9447962896007217,
+      "weight": 0.8421052631578947
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__best",
+      "n": 20,
+      "w": 14,
+      "d": 2,
+      "l": 4,
+      "decided": 18,
+      "win_rate": 0.7777777777777778,
+      "wilson_lo": 0.5478497354769452,
+      "wilson_hi": 0.90999218086618,
+      "weight": 0.7777777777777778
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__best__28cc37",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__engagement_align_strong",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__iso_sniper_only_assault",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__koth_probe_fragile",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__koth_probe_gr3",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__koth_probe_gr5",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__koth_probe_lock3",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__koth_probe_o5l3",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__koth_probe_orbit5",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__latest__01fd0e",
+      "n": 20,
+      "w": 19,
+      "d": 1,
+      "l": 0,
+      "decided": 19,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8318156346315496,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t4_A_prod",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t4_B_ag_off",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t4_C_ag_off_sg_on",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t4_F_ag_off_noband",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t5_E_both_noband",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t6_C_assault_only",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t7_E_threat_bothstrict",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t7_F_assault_bothstrict",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t8_D_w260",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__t_0d6bcb26_conformer_u200_ppo",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__tc_D_valuegate_w260",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__teacher_home_camp",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u1000",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u1100",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u1200",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419365,
+      "wilson_hi": 0.888139947210597,
+      "weight": 0.75
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u1300",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u1400",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u1500",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u300",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u400",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u500",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u600",
+      "n": 20,
+      "w": 16,
+      "d": 0,
+      "l": 4,
+      "decided": 20,
+      "win_rate": 0.8,
+      "wilson_lo": 0.5839782779742401,
+      "wilson_hi": 0.9193436467288,
+      "weight": 0.8
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u700",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419365,
+      "wilson_hi": 0.888139947210597,
+      "weight": 0.75
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u800",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__u900",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__v8l3-1_trinity_merge",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__v8l3-2_distill_sniperhold",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__v8l3-3_distill_koth_fill_dead",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "tg__v9l1-1_puct_ppo",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "v8_c_distill_u200",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo2__best",
+      "n": 20,
+      "w": 15,
+      "d": 0,
+      "l": 5,
+      "decided": 20,
+      "win_rate": 0.75,
+      "wilson_lo": 0.5312949900419365,
+      "wilson_hi": 0.888139947210597,
+      "weight": 0.75
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo2__best__680d48",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__bc_best",
+      "n": 20,
+      "w": 14,
+      "d": 2,
+      "l": 4,
+      "decided": 18,
+      "win_rate": 0.7777777777777778,
+      "wilson_lo": 0.5478497354769452,
+      "wilson_hi": 0.90999218086618,
+      "weight": 0.7777777777777778
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__best",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__best__01bf48",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__best__912164",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__best__b7ea3e",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__best__cf15f9",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__best__f4f675",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__best__f54124",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__latest",
+      "n": 20,
+      "w": 17,
+      "d": 1,
+      "l": 2,
+      "decided": 19,
+      "win_rate": 0.8947368421052632,
+      "wilson_lo": 0.686054495051583,
+      "wilson_hi": 0.9706420586049034,
+      "weight": 0.8947368421052632
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__latest__147448",
+      "n": 20,
+      "w": 17,
+      "d": 0,
+      "l": 3,
+      "decided": 20,
+      "win_rate": 0.85,
+      "wilson_lo": 0.6395767041130426,
+      "wilson_hi": 0.9476322080405041,
+      "weight": 0.85
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__latest__5085fe",
+      "n": 20,
+      "w": 18,
+      "d": 0,
+      "l": 2,
+      "decided": 20,
+      "win_rate": 0.9,
+      "wilson_lo": 0.6989617935882066,
+      "wilson_hi": 0.9721341060158468,
+      "weight": 0.9
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__latest__86368c",
+      "n": 20,
+      "w": 18,
+      "d": 1,
+      "l": 1,
+      "decided": 19,
+      "win_rate": 0.9473684210526315,
+      "wilson_lo": 0.7536078466345479,
+      "wilson_hi": 0.99064824750947,
+      "weight": 0.9473684210526315
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__latest__afa8c7",
+      "n": 20,
+      "w": 19,
+      "d": 0,
+      "l": 1,
+      "decided": 20,
+      "win_rate": 0.95,
+      "wilson_lo": 0.7638641064874331,
+      "wilson_hi": 0.9911187805671268,
+      "weight": 0.95
+    },
+    {
+      "winner": "mixed_bc",
+      "loser": "yolo__latest__fd9433",
+      "n": 20,
+      "w": 20,
+      "d": 0,
+      "l": 0,
+      "decided": 20,
+      "win_rate": 1.0,
+      "wilson_lo": 0.8388698745050667,
+      "wilson_hi": 1.0,
+      "weight": 1.0
+    }
+  ]
+}

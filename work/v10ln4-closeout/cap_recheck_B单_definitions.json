@@ -1,0 +1,113 @@
+{
+  "card": "V10Ln4-B单",
+  "question": "Is the 30%-per-opponent cap executable under the literal team-id definition OR the SHA definition used by card A?",
+  "source_jsonl_sha256": "436051cb48e9e35f96d4e8618785ab8b7676a70606b1738c49b357eb8b5b9147",
+  "uncapped_baseline": {
+    "games": 2210,
+    "ticks": 73288,
+    "distinct_opponent_teams": 6,
+    "distinct_opponent_shas": 8,
+    "opponent_team_counts": {
+      "team-51e0e3a79c": 2190,
+      "team-8492d0dd8a": 13,
+      "team-faadbe60fd": 3,
+      "team-2c69d44762": 2,
+      "team-5981ce1fd4": 1,
+      "team-66dedfeca0": 1
+    },
+    "opponent_sha_counts": {
+      "ddcfc0990d7b": 1805,
+      "a0a4391602ff": 385,
+      "eac3207e51ab": 8,
+      "7421a7906e45": 5,
+      "9989a0f8bc42": 3,
+      "c098a0657605": 2,
+      "6a92e079965a": 1,
+      "27ef431dacb8": 1
+    },
+    "future_team_games": 2190
+  },
+  "variant_team_id_cap": {
+    "definition": "literal card definition: per opponent team_id <=30%",
+    "games_retained": 13,
+    "ticks_retained": 469,
+    "ticks_retained_pct": 0.6399,
+    "future_team_games_retained": 4,
+    "future_team_ticks_retained": 140,
+    "future_team_ticks_pct": 0.193,
+    "distinct_opponents_after_cap": 6,
+    "top_opponent_shares": {
+      "team-51e0e3a79c": [
+        140,
+        0.2985
+      ],
+      "team-8492d0dd8a": [
+        138,
+        0.2942
+      ],
+      "team-faadbe60fd": [
+        76,
+        0.162
+      ],
+      "team-66dedfeca0": [
+        40,
+        0.0853
+      ],
+      "team-5981ce1fd4": [
+        39,
+        0.0832
+      ],
+      "team-2c69d44762": [
+        36,
+        0.0768
+      ]
+    },
+    "est_samples_2x_ticks": 938
+  },
+  "variant_sha_cap": {
+    "definition": "card-A style: per opponent model sha12 <=30%",
+    "games_retained": 53,
+    "ticks_retained": 1839,
+    "ticks_retained_pct": 2.5093,
+    "future_team_games_retained": 33,
+    "future_team_ticks_retained": 1097,
+    "future_team_ticks_pct": 1.5121,
+    "distinct_opponents_after_cap": 8,
+    "top_opponent_shares": {
+      "ddcfc0990d7b": [
+        550,
+        0.2991
+      ],
+      "a0a4391602ff": [
+        547,
+        0.2974
+      ],
+      "eac3207e51ab": [
+        296,
+        0.161
+      ],
+      "7421a7906e45": [
+        255,
+        0.1387
+      ],
+      "9989a0f8bc42": [
+        76,
+        0.0413
+      ],
+      "27ef431dacb8": [
+        40,
+        0.0218
+      ],
+      "6a92e079965a": [
+        39,
+        0.0212
+      ],
+      "c098a0657605": [
+        36,
+        0.0196
+      ]
+    },
+    "est_samples_2x_ticks": 3678
+  },
+  "verdict": "NOT EXECUTABLE under either definition. Team-id cap keeps 13 games / 469 ticks (0.64% of ticks) and only 4 future-team games (0.19% of future-team ticks). SHA cap keeps 53 games / 1839 ticks (2.51%) and 33 future-team games (1.51% of future-team ticks). Both destroy the anti-future study set, so no retrain is done; no sample is deleted and no cap definition is altered."
+}

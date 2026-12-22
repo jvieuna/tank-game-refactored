@@ -1,0 +1,92 @@
+[
+ {
+  "i": 1,
+  "opp": "这一次我一定要提现",
+  "my": 16,
+  "opp_score": 92,
+  "result": "L",
+  "reason": "base_capture",
+  "delta": -113.9
+ },
+ {
+  "i": 2,
+  "opp": "歪比巴卜",
+  "my": 14,
+  "opp_score": 93,
+  "result": "L",
+  "reason": "base_capture",
+  "delta": -73.4
+ },
+ {
+  "i": 3,
+  "opp": "酱味大鸡",
+  "my": 11,
+  "opp_score": 111,
+  "result": "L",
+  "reason": "base_capture",
+  "delta": -52.7
+ },
+ {
+  "i": 4,
+  "opp": "RRR",
+  "my": 10,
+  "opp_score": 110,
+  "result": "L",
+  "reason": "base_capture",
+  "delta": -38.0
+ },
+ {
+  "i": 5,
+  "opp": "GAY",
+  "my": 18,
+  "opp_score": 96,
+  "result": "L",
+  "reason": "koth",
+  "delta": -32.1
+ },
+ {
+  "i": 6,
+  "opp": "这一次我一定要提现",
+  "my": 14,
+  "opp_score": 94,
+  "result": "L",
+  "reason": "base_capture",
+  "delta": -16.8
+ },
+ {
+  "i": 7,
+  "opp": "歪比巴卜",
+  "my": 40,
+  "opp_score": 86,
+  "result": "L",
+  "reason": "wipeout",
+  "delta": -15.2
+ },
+ {
+  "i": 8,
+  "opp": "酱味大鸡",
+  "my": 50,
+  "opp_score": 67,
+  "result": "L",
+  "reason": "base_capture",
+  "delta": -14.2
+ },
+ {
+  "i": 9,
+  "opp": "RRR",
+  "my": 32,
+  "opp_score": 131,
+  "result": "L",
+  "reason": "base_capture",
+  "delta": -15.5
+ },
+ {
+  "i": 10,
+  "opp": "GAY",
+  "my": 28,
+  "opp_score": 93,
+  "result": "L",
+  "reason": "wipeout",
+  "delta": -14.4
+ }
+]

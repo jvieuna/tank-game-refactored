@@ -1,0 +1,812 @@
+[
+  {
+    "file": "CONVENTIONS.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "CONVENTIONS.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]home[/\\\\][^/\\\\\\s\"\\']+[/",
+    "count": 1
+  },
+  {
+    "file": "CONVENTIONS.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 2
+  },
+  {
+    "file": "DEVLOG.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]home[/\\\\][^/\\\\\\s\"\\']+[/",
+    "count": 1
+  },
+  {
+    "file": "DEVLOG.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 7
+  },
+  {
+    "file": "DEVLOG.md",
+    "rule": "\\b39\\.106\\.67\\.154\\b",
+    "count": 1
+  },
+  {
+    "file": "PLAN.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "PLAN.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "RESEARCH.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 4
+  },
+  {
+    "file": "SCOREBOARD.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 3
+  },
+  {
+    "file": "TASK-V1a1.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "TASK-V1a1.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "TASK-bc-tether-plan.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "TASK-colab-bench.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "TASK-collector-filter.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "TASK-collector-filter.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "TASK-collector.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "TASK-collector.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 2
+  },
+  {
+    "file": "TASK-h6.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "TASK-h6.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "TASK-m2c.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 4
+  },
+  {
+    "file": "TASK-m2c.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "TASK-v1a-defense.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "TASK-v1a-defense.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "TASK-v1a4-eval.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "TASK-v1a4-eval.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "_pytest_tmp.txt",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "_pytest_tmp.txt",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "inbox_watchdog.py",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "sessions.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 3
+  },
+  {
+    "file": "timeline.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "V10Ln4-closeout-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "V10Ln4-closeout-task.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "V10Ln4-online-verify-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "V10Ln4-online-verify-task.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "V10Ln4-topup-task.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "V10Ln5b-weighted-graph-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "V13-manifest-A-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "V13-manifest-B-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "V13-manifest-C-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "V13-manifest-C-task.md",
+    "rule": "[Cc]:[/\\\\]Users[/\\\\][^/\\\\\\s\"\\']+[/\\\\]",
+    "count": 1
+  },
+  {
+    "file": "V13-manifest-C-task.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 2
+  },
+  {
+    "file": "V13-manifest-C-task.md",
+    "rule": "\\b39\\.106\\.67\\.154\\b",
+    "count": 1
+  },
+  {
+    "file": "V13-migration-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "V13-migration2-batch-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "V13-migration2-batch-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "V13-migration2-batch-task.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]home[/\\\\][^/\\\\\\s\"\\']+[/",
+    "count": 1
+  },
+  {
+    "file": "V13-migration2-batch-task.md",
+    "rule": "[Cc]:[/\\\\]Users[/\\\\][^/\\\\\\s\"\\']+[/\\\\]",
+    "count": 1
+  },
+  {
+    "file": "_scan1.json",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "manifest-A-tank-game.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "manifest-B-siblings.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "manifest-C-shared-and-privacy.md",
+    "rule": "acct-[0-9A-Za-z]{2}",
+    "count": 6
+  },
+  {
+    "file": "do_migration.py",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 3
+  },
+  {
+    "file": "make_entry_docs.py",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "upload_models_to_hf.py",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "dashboard.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 2
+  },
+  {
+    "file": "tasks.json",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 2
+  },
+  {
+    "file": "README.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-17-BC拴绳方案.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-17-BC拴绳方案.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 2
+  },
+  {
+    "file": "2026-12-17-H6-base-rusher.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-17-V1a1-base-rusher.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-17-πBC线上验真.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-17-实战持续变强调研.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-17-课程学习提案.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-17-课程学习提案.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-GooDd蒸馏BC.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-L3三点收口.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-L3三点收口.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-L4-离线上线落差根因.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-L4规则策略线上验真.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-L5-transformer合规冒烟.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-L5-transformer训练对比.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 4
+  },
+  {
+    "file": "2026-12-18-L5-transformer训练对比.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 4
+  },
+  {
+    "file": "2026-12-18-L6-规则bug本地查证.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-L7-tm_u200-教师L0验真.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-L7加预算重训.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-Step2标尺效度与V4L5-2重判.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 3
+  },
+  {
+    "file": "2026-12-18-V4L5-2-双坦协同.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-V4L5-2-双坦协同.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-V4L5-3-对手历史输入.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-V4L5-3-对手历史输入.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-shield退化根因.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-πBC-v3线上验真.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-同分段L0基线.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-四候选模型教师L0验真.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-四胜机制前瞻验证.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-换底子B-只去KL锚.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-换底子C-只解冻.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-换底子D-纯PPO从头.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-教师小队L0基线.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-教师小队对局复盘诊断.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-教师行为蒸馏与学习曲线.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-样本外确认50场.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-破镜像死锁离线验证.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-破镜像死锁离线验证.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-融合PPO多训400u.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-融合模型PPO阶段线上验真.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-补KOTH突进型对手.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-18-规则策略族批量实验.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-酱味大鸡10场验真.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-酱味大鸡短板诊断.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-18-顶尖架构与融合训练调研.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 2
+  },
+  {
+    "file": "2026-12-19-V8L1-1-组合卡.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V8L1-2-探索卡.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V8L1-3-L0验真.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V8L1-3-L0验真.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-19-V8L1-3-数据蒸馏合流卡.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V8L1-3-数据蒸馏合流卡.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 3
+  },
+  {
+    "file": "2026-12-19-V8L2-2-占点竞速.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V8L2-4-KOTH目标优先级.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V8L3-1-三碎片合流.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-19-V8L3-2-蒸馏加守家.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-19-V8L3-3-蒸馏加KOTH.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "2026-12-19-V8L3-3-蒸馏加KOTH.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V8L3-4-战术碎片不加蒸馏.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V9Ln1-2-混合源蒸馏.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V9Ln1-2-混合源蒸馏.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-19-V9Ln1-3-lv0真教师验真.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-20-V9Ln1-4-lv0真教师验真.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-21-V10Ln2-试跑.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-21-ab3f新教师50场.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-21-ab3f蒸馏L0验真.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-21-ab3f蒸馏L0验真100场.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-22-V10Ln4-线上验真.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-22-V10Ln4-补样本裁决.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "2026-12-22-V11Ln8-3-跨seed环稳健性.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]home[/\\\\][^/\\\\\\s\"\\']+[/",
+    "count": 1
+  },
+  {
+    "file": "V10Ln5-线上克制环.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "model_inventory.json",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 111
+  },
+  {
+    "file": "model_inventory.json",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 41
+  },
+  {
+    "file": "deep_out.txt",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "fetch_replays.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "remote.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "MAP-BIMODALITY-ANALYSIS.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "MAP-BIMODALITY-ANALYSIS.md",
+    "rule": "[Cc]:[/\\\\]Users[/\\\\][^/\\\\\\s\"\\']+[/\\\\]",
+    "count": 1
+  },
+  {
+    "file": "MAP-BIMODALITY-ANALYSIS.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "eval.sh",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "g3_check.py",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "pull_replays.py",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "pull_replays.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "export_report.json",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "restore_slot_sota.py",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "restore_slot_sota.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "check_src_match.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "eval.sh",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "g3_check.py",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "pull_pool_replays.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "pull_server_eval.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 2
+  },
+  {
+    "file": "push_script.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "upload_to_server.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 2
+  },
+  {
+    "file": "2026-12-22-V10Ln2-stage2-done.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-22-V10Ln2-stage2b-done.md",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "analyze_stdout.txt",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "加权克制环.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "remote.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "加权克制环.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "加权克制环.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  },
+  {
+    "file": "rsh.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "frozen_set.json",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "2026-12-22-V11Ln8-1-评测面板基线.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 2
+  },
+  {
+    "file": "pull_models.py",
+    "rule": "\\b(?:bupt|api)\\.ibyteai\\.com\\b",
+    "count": 1
+  },
+  {
+    "file": "shared/research/04-paradigm-bottlenecks.md",
+    "rule": "[Dd]:[/\\\\]fs[/\\\\]workspace[/\\\\]projects[",
+    "count": 1
+  }
+]

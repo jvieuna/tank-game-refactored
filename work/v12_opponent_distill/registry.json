@@ -1,0 +1,1024 @@
+{
+  "schema": "V12Ln1-1-opponent-registry-v1",
+  "task": "V12Ln1-1",
+  "created": "2026-12-22",
+  "naming_convention": "CONVENTIONS §3c <role>_<src_sha12>[_<variant>]",
+  "gate_standard": "work/distill_ab3f/scripts/gate.py:92 ws<1e-4 and mm==0 (tol=1e-4)",
+  "funnel_source": "work/v12_opponent_distill/funnel_report.json",
+  "disclaimer": "本表全部产物是陪练对手集，不是成品；val_acc=行为克隆保真度，不代表能打赢原身",
+  "n_models": 7,
+  "models": [
+    {
+      "canonical_name": "opponent_e8c466b27e36_bc",
+      "filename": "opponent_e8c466b27e36_bc.onnx",
+      "path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v12_opponent_distill\\models\\opponent_e8c466b27e36_bc.onnx",
+      "sha256": "5d04103168ec4a30c9bd39094bbcdacd3e2d5aac7ebcf93ba0d43a28c792dcd3",
+      "source_sha": "e8c466b27e369b4e75956c2b3046022de3de94c1a36da9afed8480341ee16811",
+      "source_sha12": "e8c466b27e36",
+      "role": "教师",
+      "aliases": [
+        "teacher-squad (教师小队)",
+        "teacher_current"
+      ],
+      "alias_sources": [
+        "work/v11_eval_panel/frozen_set.json:24-35",
+        "reports/2026-12-18-顶尖架构与融合训练调研.md:36"
+      ],
+      "note": null,
+      "funnel": {
+        "availability": "达标",
+        "raw_matches_with_replay": 9489,
+        "replay_matches_with_last_action": 9489,
+        "samples_with_last_action": 653238,
+        "time_span": {
+          "first": "2026-12-17T12:18:53+00:00",
+          "last": "2026-12-22T12:02:35+00:00"
+        },
+        "after_static_gates": 7700,
+        "static_rejections": {
+          "quality_no_objective": 1688,
+          "quality_guard_rate": 67,
+          "quality_shots": 34
+        },
+        "cap_decision": "应用≤30% cap",
+        "cap_decision_reason": "按 team_id 最大对手占比 0.1718、按 sha 最大对手占比 0.1003 均≤0.9；按 CONVENTIONS §3b 应用每对手≤30% ticks 定点收缩",
+        "training_set": "quality_gated_with_opponent_cap",
+        "after_opponent_cap": 7700,
+        "selected_matches": 883,
+        "selected_samples_est": 59988,
+        "selected_exact_samples": 59988,
+        "opponent_tick_share": {
+          "team-b67e7c0380": [
+            44135,
+            0.1675
+          ],
+          "team-5a03e05f83": [
+            40063,
+            0.152
+          ],
+          "team-149915c383": [
+            35736,
+            0.1356
+          ],
+          "team-485d0299e9": [
+            30697,
+            0.1165
+          ],
+          "team-8492d0dd8a": [
+            21941,
+            0.0833
+          ],
+          "team-71393058e7": [
+            15455,
+            0.0587
+          ],
+          "team-4942ab3872": [
+            14158,
+            0.0537
+          ],
+          "team-6521ad8774": [
+            11890,
+            0.0451
+          ],
+          "team-1d8a53b7fd": [
+            11711,
+            0.0444
+          ],
+          "team-faadbe60fd": [
+            8903,
+            0.0338
+          ],
+          "team-78e46d6037": [
+            7165,
+            0.0272
+          ],
+          "team-5981ce1fd4": [
+            4671,
+            0.0177
+          ]
+        },
+        "specialist_check": {
+          "top_team": "team-b67e7c0380",
+          "top_team_share": 0.1718,
+          "top_sha": "ab3f71d94118",
+          "top_sha_share": 0.1003,
+          "is_specialist": false
+        },
+        "export_illegal_labels": 0,
+        "export_guard_rate": 0.2963
+      },
+      "training": {
+        "seed": 42,
+        "device": "cpu",
+        "epochs_max": 12,
+        "split": "match-group 95/5",
+        "lr": 0.0003,
+        "n_train": 57054,
+        "n_val": 2934,
+        "n_matches": 883,
+        "best_epoch": 11,
+        "val_acc": 0.7627811860940695,
+        "best_val_loss": 0.7746613621711731,
+        "params": 275184
+      },
+      "gate": {
+        "G1": {
+          "pass": true,
+          "valid": true,
+          "opset": 17,
+          "input": [
+            "batch",
+            22,
+            15,
+            15
+          ],
+          "output": [
+            "batch",
+            7
+          ],
+          "nodes": 18,
+          "size_mb": 1.053,
+          "forbidden_ops": [],
+          "sha256": "5d04103168ec4a30c9bd39094bbcdacd3e2d5aac7ebcf93ba0d43a28c792dcd3"
+        },
+        "G2": {
+          "pass": true,
+          "structured_max_abs_diff": 2.384185791015625e-06,
+          "uniform_random_max_abs_diff": 5.340576171875e-05,
+          "argmax_mismatches": 0,
+          "argmax_total": 60,
+          "tolerance": 0.0001
+        },
+        "all_pass": true
+      },
+      "artifact_role": "sparring_opponent_not_finished_policy"
+    },
+    {
+      "canonical_name": "opponent_75d79f980cc2_bc",
+      "filename": "opponent_75d79f980cc2_bc.onnx",
+      "path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v12_opponent_distill\\models\\opponent_75d79f980cc2_bc.onnx",
+      "sha256": "152f20222395ebf1ca1c27716eb14a7e9cb535fa132a63c7e0d1fdf03be8d96d",
+      "source_sha": "75d79f980cc26c73f030c15791b30372f8ff22b1eca9e53836d53d26251c453a",
+      "source_sha12": "75d79f980cc2",
+      "role": "未来道具A",
+      "aliases": [
+        "未来道具研究所 (assault_v21.onnx / sniper_v21.onnx)",
+        "future_item_v21",
+        "未来道具A"
+      ],
+      "alias_sources": [
+        "work/v11_eval_panel/frozen_set.json:36-47"
+      ],
+      "note": null,
+      "funnel": {
+        "availability": "达标",
+        "raw_matches_with_replay": 2445,
+        "replay_matches_with_last_action": 2445,
+        "samples_with_last_action": 173544,
+        "time_span": {
+          "first": "2026-12-21T06:29:33+00:00",
+          "last": "2026-12-22T04:47:21+00:00"
+        },
+        "after_static_gates": 2283,
+        "static_rejections": {
+          "quality_no_objective": 69,
+          "quality_shots": 66,
+          "quality_guard_rate": 14,
+          "rating<1400": 13
+        },
+        "cap_decision": "应用≤30% cap",
+        "cap_decision_reason": "按 team_id 最大对手占比 0.3697、按 sha 最大对手占比 0.7297 均≤0.9；按 CONVENTIONS §3b 应用每对手≤30% ticks 定点收缩",
+        "training_set": "quality_gated_with_opponent_cap",
+        "after_opponent_cap": 1537,
+        "selected_matches": 829,
+        "selected_samples_est": 59988,
+        "selected_exact_samples": 59988,
+        "opponent_tick_share": {
+          "team-71393058e7": [
+            16513,
+            0.3
+          ],
+          "team-4942ab3872": [
+            16505,
+            0.2998
+          ],
+          "team-149915c383": [
+            15900,
+            0.2889
+          ],
+          "team-78e46d6037": [
+            2104,
+            0.0382
+          ],
+          "team-5b0efc98b5": [
+            1353,
+            0.0246
+          ],
+          "team-6521ad8774": [
+            726,
+            0.0132
+          ],
+          "team-ba8e991d4c": [
+            615,
+            0.0112
+          ],
+          "team-8ff0f4e838": [
+            475,
+            0.0086
+          ],
+          "team-5981ce1fd4": [
+            386,
+            0.007
+          ],
+          "team-2dd8cc5230": [
+            192,
+            0.0035
+          ],
+          "team-e282e67b60": [
+            161,
+            0.0029
+          ],
+          "teacher-squad": [
+            46,
+            0.0008
+          ]
+        },
+        "specialist_check": {
+          "top_team": "team-71393058e7",
+          "top_team_share": 0.3697,
+          "top_sha": "ab3f71d94118",
+          "top_sha_share": 0.7297,
+          "is_specialist": false
+        },
+        "export_illegal_labels": 0,
+        "export_guard_rate": 0.2643
+      },
+      "training": {
+        "seed": 42,
+        "device": "cpu",
+        "epochs_max": 12,
+        "split": "match-group 95/5",
+        "lr": 0.0003,
+        "n_train": 57072,
+        "n_val": 2916,
+        "n_matches": 829,
+        "best_epoch": 12,
+        "val_acc": 0.7544581618655692,
+        "best_val_loss": 0.7941640615463257,
+        "params": 275184
+      },
+      "gate": {
+        "G1": {
+          "pass": true,
+          "valid": true,
+          "opset": 17,
+          "input": [
+            "batch",
+            22,
+            15,
+            15
+          ],
+          "output": [
+            "batch",
+            7
+          ],
+          "nodes": 18,
+          "size_mb": 1.053,
+          "forbidden_ops": [],
+          "sha256": "152f20222395ebf1ca1c27716eb14a7e9cb535fa132a63c7e0d1fdf03be8d96d"
+        },
+        "G2": {
+          "pass": true,
+          "structured_max_abs_diff": 1.430511474609375e-06,
+          "uniform_random_max_abs_diff": 4.57763671875e-05,
+          "argmax_mismatches": 0,
+          "argmax_total": 60,
+          "tolerance": 0.0001
+        },
+        "all_pass": true
+      },
+      "artifact_role": "sparring_opponent_not_finished_policy"
+    },
+    {
+      "canonical_name": "opponent_ddcfc0990d7b_bc",
+      "filename": "opponent_ddcfc0990d7b_bc.onnx",
+      "path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v12_opponent_distill\\models\\opponent_ddcfc0990d7b_bc.onnx",
+      "sha256": "ae0a43b244174df387b1a9cbc4325f6939c46f226e55aa50670c27ae0f89e30c",
+      "source_sha": "ddcfc0990d7ba6b63d05bb263f73cb29d956fcd58edcbed91385f62b7ddb62d4",
+      "source_sha12": "ddcfc0990d7b",
+      "role": "未来道具B",
+      "aliases": [
+        "未来道具研究所 (旧 sha)",
+        "future_item_older",
+        "未来道具B"
+      ],
+      "alias_sources": [
+        "work/v11_eval_panel/frozen_set.json:48-60"
+      ],
+      "note": null,
+      "funnel": {
+        "availability": "达标",
+        "raw_matches_with_replay": 8888,
+        "replay_matches_with_last_action": 8888,
+        "samples_with_last_action": 618736,
+        "time_span": {
+          "first": "2026-12-19T07:38:05+00:00",
+          "last": "2026-12-20T12:17:24+00:00"
+        },
+        "after_static_gates": 8888,
+        "static_rejections": {},
+        "cap_decision": "应用≤30% cap",
+        "cap_decision_reason": "按 team_id 最大对手占比 0.5082、按 sha 最大对手占比 0.4839 均≤0.9；按 CONVENTIONS §3b 应用每对手≤30% ticks 定点收缩",
+        "training_set": "quality_gated_with_opponent_cap",
+        "after_opponent_cap": 138,
+        "selected_matches": 138,
+        "selected_samples_est": 9680,
+        "selected_exact_samples": 9680,
+        "opponent_tick_share": {
+          "team-1d8a53b7fd": [
+            1452,
+            0.3
+          ],
+          "team-149915c383": [
+            1445,
+            0.2986
+          ],
+          "team-ba8e991d4c": [
+            960,
+            0.1983
+          ],
+          "team-8492d0dd8a": [
+            279,
+            0.0576
+          ],
+          "team-eec72f1955": [
+            265,
+            0.0548
+          ],
+          "team-8ff0f4e838": [
+            137,
+            0.0283
+          ],
+          "team-2c69d44762": [
+            101,
+            0.0209
+          ],
+          "team-fe81316789": [
+            63,
+            0.013
+          ],
+          "team-fd14d5ce93": [
+            46,
+            0.0095
+          ],
+          "team-5981ce1fd4": [
+            32,
+            0.0066
+          ],
+          "team-66dedfeca0": [
+            30,
+            0.0062
+          ],
+          "team-2dd8cc5230": [
+            30,
+            0.0062
+          ]
+        },
+        "specialist_check": {
+          "top_team": "team-149915c383",
+          "top_team_share": 0.5082,
+          "top_sha": "969e53215969",
+          "top_sha_share": 0.4839,
+          "is_specialist": false
+        },
+        "export_illegal_labels": 0,
+        "export_guard_rate": 0.2529
+      },
+      "training": {
+        "seed": 42,
+        "device": "cpu",
+        "epochs_max": 12,
+        "split": "match-group 95/5",
+        "lr": 0.0003,
+        "n_train": 9152,
+        "n_val": 528,
+        "n_matches": 138,
+        "best_epoch": 6,
+        "val_acc": 0.5227272727272727,
+        "best_val_loss": 1.1833404302597046,
+        "params": 275184
+      },
+      "gate": {
+        "G1": {
+          "pass": true,
+          "valid": true,
+          "opset": 17,
+          "input": [
+            "batch",
+            22,
+            15,
+            15
+          ],
+          "output": [
+            "batch",
+            7
+          ],
+          "nodes": 18,
+          "size_mb": 1.053,
+          "forbidden_ops": [],
+          "sha256": "ae0a43b244174df387b1a9cbc4325f6939c46f226e55aa50670c27ae0f89e30c"
+        },
+        "G2": {
+          "pass": true,
+          "structured_max_abs_diff": 9.5367431640625e-07,
+          "uniform_random_max_abs_diff": 2.288818359375e-05,
+          "argmax_mismatches": 0,
+          "argmax_total": 60,
+          "tolerance": 0.0001
+        },
+        "all_pass": true
+      },
+      "artifact_role": "sparring_opponent_not_finished_policy"
+    },
+    {
+      "canonical_name": "opponent_dc75b2d2a362_bc",
+      "filename": "opponent_dc75b2d2a362_bc.onnx",
+      "path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v12_opponent_distill\\models\\opponent_dc75b2d2a362_bc.onnx",
+      "sha256": "c01d3ab8bfa165d8ac6ad2eec7a8e0fa06c7ac6cf86ca8fbb1e9a9d79f6520f6",
+      "source_sha": "dc75b2d2a3622cd6d95159c445af8a80aa6181cba1034edb902985848f95b3a6",
+      "source_sha12": "dc75b2d2a362",
+      "role": "顶层擂主",
+      "aliases": [
+        "打球不如跳舞 (TG-D582)",
+        "team-2dd8cc5230"
+      ],
+      "alias_sources": [
+        "reports/2026-12-18-顶尖架构与融合训练调研.md:34",
+        "data/sha_overall.json:95-118"
+      ],
+      "note": null,
+      "funnel": {
+        "availability": "达标",
+        "raw_matches_with_replay": 9026,
+        "replay_matches_with_last_action": 9026,
+        "samples_with_last_action": 614564,
+        "time_span": {
+          "first": "2026-12-17T12:45:14+00:00",
+          "last": "2026-12-22T12:02:02+00:00"
+        },
+        "after_static_gates": 8577,
+        "static_rejections": {
+          "quality_no_objective": 418,
+          "quality_shots": 28,
+          "quality_guard_rate": 3
+        },
+        "cap_decision": "应用≤30% cap",
+        "cap_decision_reason": "按 team_id 最大对手占比 0.4362、按 sha 最大对手占比 0.2520 均≤0.9；按 CONVENTIONS §3b 应用每对手≤30% ticks 定点收缩",
+        "training_set": "quality_gated_with_opponent_cap",
+        "after_opponent_cap": 5899,
+        "selected_matches": 881,
+        "selected_samples_est": 59990,
+        "selected_exact_samples": 59990,
+        "opponent_tick_share": {
+          "team-149915c383": [
+            60636,
+            0.3
+          ],
+          "team-1d8a53b7fd": [
+            60633,
+            0.3
+          ],
+          "team-4942ab3872": [
+            27639,
+            0.1367
+          ],
+          "team-71393058e7": [
+            27279,
+            0.135
+          ],
+          "team-6521ad8774": [
+            3677,
+            0.0182
+          ],
+          "team-ba8e991d4c": [
+            2283,
+            0.0113
+          ],
+          "team-78abaa9511": [
+            2180,
+            0.0108
+          ],
+          "team-520e28e42d": [
+            2134,
+            0.0106
+          ],
+          "team-13e33109c2": [
+            2079,
+            0.0103
+          ],
+          "team-4aa4321ec3": [
+            1903,
+            0.0094
+          ],
+          "team-7e9f720e38": [
+            1812,
+            0.009
+          ],
+          "team-9fef05ec66": [
+            1799,
+            0.0089
+          ]
+        },
+        "specialist_check": {
+          "top_team": "team-149915c383",
+          "top_team_share": 0.4362,
+          "top_sha": "4d0222401a96",
+          "top_sha_share": 0.252,
+          "is_specialist": false
+        },
+        "export_illegal_labels": 0,
+        "export_guard_rate": 0.2665
+      },
+      "training": {
+        "seed": 42,
+        "device": "cpu",
+        "epochs_max": 12,
+        "split": "match-group 95/5",
+        "lr": 0.0003,
+        "n_train": 56940,
+        "n_val": 3050,
+        "n_matches": 881,
+        "best_epoch": 9,
+        "val_acc": 0.7419672131147541,
+        "best_val_loss": 0.735747218132019,
+        "params": 275184
+      },
+      "gate": {
+        "G1": {
+          "pass": true,
+          "valid": true,
+          "opset": 17,
+          "input": [
+            "batch",
+            22,
+            15,
+            15
+          ],
+          "output": [
+            "batch",
+            7
+          ],
+          "nodes": 18,
+          "size_mb": 1.053,
+          "forbidden_ops": [],
+          "sha256": "c01d3ab8bfa165d8ac6ad2eec7a8e0fa06c7ac6cf86ca8fbb1e9a9d79f6520f6"
+        },
+        "G2": {
+          "pass": true,
+          "structured_max_abs_diff": 2.86102294921875e-06,
+          "uniform_random_max_abs_diff": 5.340576171875e-05,
+          "argmax_mismatches": 0,
+          "argmax_total": 60,
+          "tolerance": 0.0001
+        },
+        "all_pass": true
+      },
+      "artifact_role": "sparring_opponent_not_finished_policy"
+    },
+    {
+      "canonical_name": "opponent_5bb5669fb483_bc",
+      "filename": "opponent_5bb5669fb483_bc.onnx",
+      "path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v12_opponent_distill\\models\\opponent_5bb5669fb483_bc.onnx",
+      "sha256": "1042c0f685412908c568e372f53b9ceba0a334b0f8120eb37508b3b94f75aadd",
+      "source_sha": "5bb5669fb483ac343522637f0eb1b3ec2023bac25447939a19430a392cbd716d",
+      "source_sha12": "5bb5669fb483",
+      "role": "顶层擂主",
+      "aliases": [
+        "四天王-篮球 (TG-A03B)",
+        "team-e282e67b60"
+      ],
+      "alias_sources": [
+        "reports/2026-12-18-顶尖架构与融合训练调研.md:35",
+        "data/sha_overall.json:145-168"
+      ],
+      "note": null,
+      "funnel": {
+        "availability": "达标",
+        "raw_matches_with_replay": 8449,
+        "replay_matches_with_last_action": 8449,
+        "samples_with_last_action": 585394,
+        "time_span": {
+          "first": "2026-12-17T12:44:08+00:00",
+          "last": "2026-12-22T12:03:02+00:00"
+        },
+        "after_static_gates": 8074,
+        "static_rejections": {
+          "quality_no_objective": 333,
+          "quality_shots": 37,
+          "quality_guard_rate": 5
+        },
+        "cap_decision": "应用≤30% cap",
+        "cap_decision_reason": "按 team_id 最大对手占比 0.4430、按 sha 最大对手占比 0.2623 均≤0.9；按 CONVENTIONS §3b 应用每对手≤30% ticks 定点收缩",
+        "training_set": "quality_gated_with_opponent_cap",
+        "after_opponent_cap": 5466,
+        "selected_matches": 871,
+        "selected_samples_est": 59998,
+        "selected_exact_samples": 59998,
+        "opponent_tick_share": {
+          "team-1d8a53b7fd": [
+            56866,
+            0.3
+          ],
+          "team-149915c383": [
+            56864,
+            0.3
+          ],
+          "team-71393058e7": [
+            29920,
+            0.1578
+          ],
+          "team-4942ab3872": [
+            28107,
+            0.1483
+          ],
+          "team-4aa4321ec3": [
+            2105,
+            0.0111
+          ],
+          "team-520e28e42d": [
+            1710,
+            0.009
+          ],
+          "team-bb65aada8f": [
+            1656,
+            0.0087
+          ],
+          "team-78abaa9511": [
+            1630,
+            0.0086
+          ],
+          "team-7e9f720e38": [
+            1567,
+            0.0083
+          ],
+          "team-9fef05ec66": [
+            1362,
+            0.0072
+          ],
+          "team-8ff0f4e838": [
+            1339,
+            0.0071
+          ],
+          "team-13e33109c2": [
+            1237,
+            0.0065
+          ]
+        },
+        "specialist_check": {
+          "top_team": "team-149915c383",
+          "top_team_share": 0.443,
+          "top_sha": "44d815bc9a53",
+          "top_sha_share": 0.2623,
+          "is_specialist": false
+        },
+        "export_illegal_labels": 0,
+        "export_guard_rate": 0.2794
+      },
+      "training": {
+        "seed": 42,
+        "device": "cpu",
+        "epochs_max": 12,
+        "split": "match-group 95/5",
+        "lr": 0.0003,
+        "n_train": 57096,
+        "n_val": 2902,
+        "n_matches": 871,
+        "best_epoch": 10,
+        "val_acc": 0.7684355616815989,
+        "best_val_loss": 0.6833078265190125,
+        "params": 275184
+      },
+      "gate": {
+        "G1": {
+          "pass": true,
+          "valid": true,
+          "opset": 17,
+          "input": [
+            "batch",
+            22,
+            15,
+            15
+          ],
+          "output": [
+            "batch",
+            7
+          ],
+          "nodes": 18,
+          "size_mb": 1.053,
+          "forbidden_ops": [],
+          "sha256": "1042c0f685412908c568e372f53b9ceba0a334b0f8120eb37508b3b94f75aadd"
+        },
+        "G2": {
+          "pass": true,
+          "structured_max_abs_diff": 1.5348196029663086e-06,
+          "uniform_random_max_abs_diff": 5.340576171875e-05,
+          "argmax_mismatches": 0,
+          "argmax_total": 60,
+          "tolerance": 0.0001
+        },
+        "all_pass": true
+      },
+      "artifact_role": "sparring_opponent_not_finished_policy"
+    },
+    {
+      "canonical_name": "opponent_19ce75dc7ad2_bc",
+      "filename": "opponent_19ce75dc7ad2_bc.onnx",
+      "path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v12_opponent_distill\\models\\opponent_19ce75dc7ad2_bc.onnx",
+      "sha256": "fecaf4a66f2407da55d6c7b42a1785fadcfcedda2d7970fdf24352fe90f40960",
+      "source_sha": "19ce75dc7ad250ba6848dcfee1a35d92f9fb8815afd8ba101dd0d3201463fbac",
+      "source_sha12": "19ce75dc7ad2",
+      "role": "打老师冠军",
+      "aliases": [
+        "TankFormer / 小黑狐配了所有人 / 练习大肥鱼 (team-149915c383)"
+      ],
+      "alias_sources": [
+        "reports/V10Ln5-线上克制环.md:54",
+        "data/sha_overall.json:43-68"
+      ],
+      "note": null,
+      "funnel": {
+        "availability": "达标",
+        "raw_matches_with_replay": 9362,
+        "replay_matches_with_last_action": 9362,
+        "samples_with_last_action": 644318,
+        "time_span": {
+          "first": "2026-12-19T05:20:57+00:00",
+          "last": "2026-12-21T09:30:41+00:00"
+        },
+        "after_static_gates": 5025,
+        "static_rejections": {
+          "quality_no_objective": 4155,
+          "quality_shots": 103,
+          "quality_guard_rate": 52,
+          "rating<1400": 27
+        },
+        "cap_decision": "应用≤30% cap",
+        "cap_decision_reason": "按 team_id 最大对手占比 0.2973、按 sha 最大对手占比 0.2557 均≤0.9；按 CONVENTIONS §3b 应用每对手≤30% ticks 定点收缩",
+        "training_set": "quality_gated_with_opponent_cap",
+        "after_opponent_cap": 5025,
+        "selected_matches": 886,
+        "selected_samples_est": 59998,
+        "selected_exact_samples": 59998,
+        "opponent_tick_share": {
+          "team-51e0e3a79c": [
+            48886,
+            0.2865
+          ],
+          "team-e282e67b60": [
+            41204,
+            0.2414
+          ],
+          "team-2dd8cc5230": [
+            29909,
+            0.1753
+          ],
+          "teacher-squad": [
+            17221,
+            0.1009
+          ],
+          "team-798ef6387d": [
+            15977,
+            0.0936
+          ],
+          "team-eec72f1955": [
+            11728,
+            0.0687
+          ],
+          "team-8492d0dd8a": [
+            2713,
+            0.0159
+          ],
+          "team-149915c383": [
+            1544,
+            0.009
+          ],
+          "team-66dedfeca0": [
+            671,
+            0.0039
+          ],
+          "team-98168d4b47": [
+            332,
+            0.0019
+          ],
+          "team-1d8a53b7fd": [
+            243,
+            0.0014
+          ],
+          "team-faadbe60fd": [
+            230,
+            0.0013
+          ]
+        },
+        "specialist_check": {
+          "top_team": "team-51e0e3a79c",
+          "top_team_share": 0.2973,
+          "top_sha": "ddcfc0990d7b",
+          "top_sha_share": 0.2557,
+          "is_specialist": false
+        },
+        "export_illegal_labels": 0,
+        "export_guard_rate": 0.303
+      },
+      "training": {
+        "seed": 42,
+        "device": "cpu",
+        "epochs_max": 12,
+        "split": "match-group 95/5",
+        "lr": 0.0003,
+        "n_train": 57054,
+        "n_val": 2944,
+        "n_matches": 886,
+        "best_epoch": 5,
+        "val_acc": 0.7846467391304348,
+        "best_val_loss": 0.5735622644424438,
+        "params": 275184
+      },
+      "gate": {
+        "G1": {
+          "pass": true,
+          "valid": true,
+          "opset": 17,
+          "input": [
+            "batch",
+            22,
+            15,
+            15
+          ],
+          "output": [
+            "batch",
+            7
+          ],
+          "nodes": 18,
+          "size_mb": 1.053,
+          "forbidden_ops": [],
+          "sha256": "fecaf4a66f2407da55d6c7b42a1785fadcfcedda2d7970fdf24352fe90f40960"
+        },
+        "G2": {
+          "pass": true,
+          "structured_max_abs_diff": 1.0728836059570312e-06,
+          "uniform_random_max_abs_diff": 3.814697265625e-05,
+          "argmax_mismatches": 0,
+          "argmax_total": 60,
+          "tolerance": 0.0001
+        },
+        "all_pass": true
+      },
+      "artifact_role": "sparring_opponent_not_finished_policy"
+    },
+    {
+      "canonical_name": "opponent_ab3f71d94118_bc",
+      "filename": "opponent_ab3f71d94118_bc.onnx",
+      "path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v12_opponent_distill\\models\\opponent_ab3f71d94118_bc.onnx",
+      "sha256": "54eda3820183d20a0120f30320af0eab18988d36d7a0a2b62023c671b0d62b8c",
+      "source_sha": "ab3f71d94118c42351227d8d6b4e5ebbe1533c06540d42598733fbe6ad3a60bd",
+      "source_sha12": "ab3f71d94118",
+      "role": "打老师亚军的蒸馏源",
+      "aliases": [
+        "暴打老师 (team-1d8a53b7fd / team-4942ab3872 / team-71393058e7 / team-149915c383)"
+      ],
+      "alias_sources": [
+        "reports/2026-12-21-ab3f蒸馏L0验真.md:4",
+        "data/sha_overall.json:15-41"
+      ],
+      "note": "ab3f_distill_bc (sha12=69597231b61e) 是从本源蒸馏出的历史产物，不是本源权重别名；其规范名登记为 opponent_ab3f71d94118_bc（本卡产物），历史别名见 CONVENTIONS §3c / frozen_set.json:92-104。",
+      "funnel": {
+        "availability": "达标",
+        "raw_matches_with_replay": 14630,
+        "replay_matches_with_last_action": 14630,
+        "samples_with_last_action": 1025340,
+        "time_span": {
+          "first": "2026-12-20T01:46:16+00:00",
+          "last": "2026-12-22T12:03:02+00:00"
+        },
+        "after_static_gates": 9076,
+        "static_rejections": {
+          "quality_no_objective": 5312,
+          "quality_shots": 156,
+          "quality_guard_rate": 54,
+          "rating<1400": 32
+        },
+        "cap_decision": "应用≤30% cap",
+        "cap_decision_reason": "按 team_id 最大对手占比 0.1906、按 sha 最大对手占比 0.1600 均≤0.9；按 CONVENTIONS §3b 应用每对手≤30% ticks 定点收缩",
+        "training_set": "quality_gated_with_opponent_cap",
+        "after_opponent_cap": 9076,
+        "selected_matches": 861,
+        "selected_samples_est": 59994,
+        "selected_exact_samples": 59994,
+        "opponent_tick_share": {
+          "team-51e0e3a79c": [
+            58442,
+            0.1845
+          ],
+          "team-e282e67b60": [
+            50701,
+            0.1601
+          ],
+          "team-2dd8cc5230": [
+            43556,
+            0.1375
+          ],
+          "teacher-squad": [
+            41420,
+            0.1308
+          ],
+          "team-798ef6387d": [
+            38104,
+            0.1203
+          ],
+          "team-eec72f1955": [
+            37643,
+            0.1188
+          ],
+          "team-ba8e991d4c": [
+            35425,
+            0.1118
+          ],
+          "team-6521ad8774": [
+            8613,
+            0.0272
+          ],
+          "team-8ff0f4e838": [
+            834,
+            0.0026
+          ],
+          "team-8492d0dd8a": [
+            650,
+            0.0021
+          ],
+          "team-98168d4b47": [
+            361,
+            0.0011
+          ],
+          "team-149915c383": [
+            229,
+            0.0007
+          ]
+        },
+        "specialist_check": {
+          "top_team": "team-51e0e3a79c",
+          "top_team_share": 0.1906,
+          "top_sha": "5bb5669fb483",
+          "top_sha_share": 0.16,
+          "is_specialist": false
+        },
+        "export_illegal_labels": 0,
+        "export_guard_rate": 0.2957
+      },
+      "training": {
+        "seed": 42,
+        "device": "cpu",
+        "epochs_max": 12,
+        "split": "match-group 95/5",
+        "lr": 0.0003,
+        "n_train": 56980,
+        "n_val": 3014,
+        "n_matches": 861,
+        "best_epoch": 8,
+        "val_acc": 0.8301260783012607,
+        "best_val_loss": 0.47732242941856384,
+        "params": 275184
+      },
+      "gate": {
+        "G1": {
+          "pass": true,
+          "valid": true,
+          "opset": 17,
+          "input": [
+            "batch",
+            22,
+            15,
+            15
+          ],
+          "output": [
+            "batch",
+            7
+          ],
+          "nodes": 18,
+          "size_mb": 1.053,
+          "forbidden_ops": [],
+          "sha256": "54eda3820183d20a0120f30320af0eab18988d36d7a0a2b62023c671b0d62b8c"
+        },
+        "G2": {
+          "pass": true,
+          "structured_max_abs_diff": 1.430511474609375e-06,
+          "uniform_random_max_abs_diff": 4.57763671875e-05,
+          "argmax_mismatches": 0,
+          "argmax_total": 60,
+          "tolerance": 0.0001
+        },
+        "all_pass": true
+      },
+      "artifact_role": "sparring_opponent_not_finished_policy"
+    }
+  ]
+}

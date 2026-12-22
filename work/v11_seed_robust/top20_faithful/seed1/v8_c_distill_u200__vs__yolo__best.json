@@ -1,0 +1,17 @@
+{
+  "a": "v8_c_distill_u200",
+  "b": "yolo__best",
+  "a_sha12": "652e63f72cd3",
+  "b_sha12": "370dc0f07193",
+  "wins_a": 11,
+  "wins_b": 7,
+  "draws": 2,
+  "n": 20,
+  "wr_a": 0.55,
+  "wilson_lo": 0.3420820083075997,
+  "wilson_hi": 0.7418049791429071,
+  "distinct_maps": 20,
+  "seed": 1,
+  "max_ticks": 120,
+  "wall_sec": 0.737
+}

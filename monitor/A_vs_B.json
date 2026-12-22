@@ -1,0 +1,38 @@
+[
+ {
+  "my": 20,
+  "opp": 41,
+  "win": false,
+  "draw": false
+ },
+ {
+  "my": 20,
+  "opp": 41,
+  "win": false,
+  "draw": false
+ },
+ {
+  "my": 40,
+  "opp": 40,
+  "win": false,
+  "draw": true
+ },
+ {
+  "my": 42,
+  "opp": 20,
+  "win": true,
+  "draw": false
+ },
+ {
+  "my": 41,
+  "opp": 20,
+  "win": true,
+  "draw": false
+ },
+ {
+  "my": 40,
+  "opp": 40,
+  "win": false,
+  "draw": true
+ }
+]

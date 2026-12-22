@@ -1,0 +1,2171 @@
+{
+  "summary": {
+    "total_onnx_files": 152,
+    "unique_by_sha": 142,
+    "playable_gridv3": 140,
+    "strategy_playable": 130,
+    "rule_unique": 10,
+    "strategy_incompatible": 2,
+    "strategy_per_project": {
+      "tank-game": 96,
+      "tank-game-yolo": 22,
+      "tank-game-yolo2": 8,
+      "tank-game-yolo3": 4
+    }
+  },
+  "strategy": [
+    {
+      "project": "tank-game",
+      "path": "outputs/l3_scaling_u200.onnx",
+      "name": "l3_scaling_u200",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "4579ff09d05e941f8e22740cf9cd7295e86be251694448febacfdc21fd35e389",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/l3_scaling_u2000.onnx",
+      "name": "l3_scaling_u2000",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "32aa0da75c71de4ce7edebb38ae4561a685e79a23575b2c50b8536b8a6639b88",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/l3_scaling_u20000.onnx",
+      "name": "l3_scaling_u20000",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "80cf4e8b70c0f4abcd5e04b52a2ab9d9a6888ad74d66c27c63a8d6d3422bc5e3",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/pure_d_u200.onnx",
+      "name": "pure_d_u200",
+      "size": 1103677,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "32460f37a4b4610b5b5a371716ffc5176a8a494b50f93d73ab5f6afe02e5daf6",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/pure_d_u40.onnx",
+      "name": "pure_d_u40",
+      "size": 1103677,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "dd8bbd16eec0c93d17efc9d8fd63fe361d330d9399274233fbb775c721e7a8d6",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_fusion.onnx",
+      "name": "residual_fusion",
+      "size": 427497,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "576ad0f61557bb7ff95088a178d90b1a88e794c30bb099379983afb45b5df221",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_fusion_ppo.onnx",
+      "name": "residual_fusion_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "347f10230af32229e99953de0d5ebc5dd37ecc6c471ebead895924fbeba64025",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_fusion_ppo400.onnx",
+      "name": "residual_fusion_ppo400",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "2b42255b5dc2fc1dc1cc9be99f242476aa225815ffe148398356b494705ebb9d",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_fusion_unfreeze_ppo.onnx",
+      "name": "residual_fusion_unfreeze_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "b95a9c99cfe5c45a3c3705a94e3773bbe173396bfb76d1e6f2d1bdbec8f8a91a",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_transformer_coop_init.onnx",
+      "name": "residual_transformer_coop_init",
+      "size": 407038,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "1b62e4f3886661ebe4d26572ef5b45cb0ab0afbbb47703f20dbd9862acb0ec8e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_transformer_coop_ppo.onnx",
+      "name": "residual_transformer_coop_ppo",
+      "size": 409524,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "e8280e5488a30e14b12067c4b84477bdfce8525040001ade19d91853e79d3e92",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_transformer_init.onnx",
+      "name": "residual_transformer_init",
+      "size": 383936,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "e2e83f7c2ae3d35d6dd821b33d08f1b84aca4da5cf328a38189a71082bb30b66",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_transformer_ppo.onnx",
+      "name": "residual_transformer_ppo",
+      "size": 385554,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "f29d0a81fdfe3f4e854c9cb1164f77a6f10aeaaf16f83874580fd6bb035a6a8f",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_0d6bcb26_cnn_u200_ppo.onnx",
+      "name": "t_0d6bcb26_cnn_u200_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "44982da3e39b5591585e7d011dfdd284e7504a69dad63b0a239336b258e03712",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_0d6bcb26_cnn_u40_ppo.onnx",
+      "name": "t_0d6bcb26_cnn_u40_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "3d56cf54db416ab95058676f0ad518f888ccef8e5aaf0d836c3b58fd6061a589",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_0d6bcb26_conformer_u200_ppo.onnx",
+      "name": "t_0d6bcb26_conformer_u200_ppo",
+      "size": 748684,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "794fdd44d31da1165b84d87aebda62ec589f19894fae92e32eabd9a69b98f8be",
+      "is_rule": false,
+      "copies": [
+        "tank-game:outputs/v8l1-2_conformer100_u200_ppo.onnx"
+      ]
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_0d6bcb26_conformer_u40_ppo.onnx",
+      "name": "t_0d6bcb26_conformer_u40_ppo",
+      "size": 748684,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "9e10b929c6d7af4d62c3d84030beb275f297d8c6f9ff85704d2105dca1405b95",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_0d6bcb26_gmlp_u200_ppo.onnx",
+      "name": "t_0d6bcb26_gmlp_u200_ppo",
+      "size": 593898,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "20a7eca620a09130c768df5e51c91d7f64771b7a6c03713ca9d3d426e640b185",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_0d6bcb26_gmlp_u40_ppo.onnx",
+      "name": "t_0d6bcb26_gmlp_u40_ppo",
+      "size": 593898,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "358f655f5876384bdcc8e852138d133235959d451ad3749a96fcddcba7697140",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_b505_poolA_ppo.onnx",
+      "name": "t_b505_poolA_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "5ccaa33169d2aeac4d7cc7ece9557c46aba234119f357016276f00e7081bbdc7",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_b505_poolB_teacher_ppo.onnx",
+      "name": "t_b505_poolB_teacher_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "fc2adefc10a8bb0cad8c67d03ee72e8271b6f1a1f8448e112dace07f732cbe0b",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_b505_poolB_u40_ppo.onnx",
+      "name": "t_b505_poolB_u40_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "7c2893feb7649e9f2f350d06e588bce4d2b2908a4a2a7a24219eb88c184746c5",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_b505_poolB_u80_ppo.onnx",
+      "name": "t_b505_poolB_u80_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "1cca23166150c3cab6872759dbfc4117a174ee58d3fc41bdefdec46c29276253",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_h10_ladder_ppo.onnx",
+      "name": "t_h10_ladder_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "414ff9cebc66b4e6278f97f5f034106a65b82066f69473aca8f370c06496bba6",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_h10_mixed_ppo.onnx",
+      "name": "t_h10_mixed_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "9d9485070d0290a073fbd0caabaca3098c54baa2046d459d82e3a7a8d010e93f",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_h10_smoke_ladder_ppo.onnx",
+      "name": "t_h10_smoke_ladder_ppo",
+      "size": 420667,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "765840e55b634bd847535a409fe6e4be1c10c8dc2e1271634e99b6fbeaab3493",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_h10_smoke_mixed_ppo.onnx",
+      "name": "t_h10_smoke_mixed_ppo",
+      "size": 420667,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "f648100e6b658dec8d300815e6f5948786ba18000aa577bcd168ca523d584dfe",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v5_kl_off_only_ppo.onnx",
+      "name": "v5_kl_off_only_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "93c2c9e3e2ca44aba9e4cfbe3e493eaa33d27ceaffeea5bd4438cbbc21d8b369",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v5_pool_full_ppo.onnx",
+      "name": "v5_pool_full_ppo",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "106e245f47fb3b55fdbc5ec2627f2078c8932b8b0166ded0452e85186398c25e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v5_unfreeze_only_u200.onnx",
+      "name": "v5_unfreeze_only_u200",
+      "size": 420667,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "cc5cd8c7b7bec5054f4585406b552a5070d8a4755fd624bc82e46a1c4f2643a6",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v5_unfreeze_only_u40.onnx",
+      "name": "v5_unfreeze_only_u40",
+      "size": 420667,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "e922916cf14dc7045e401ab28e0ccec38108eabad1a52f4e45a8afdafad8792e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v5_unfreeze_param_u200.onnx",
+      "name": "v5_unfreeze_param_u200",
+      "size": 421794,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "1527e81614f46c7a031ae9e9ff3222d7d8019b0258f871581278d2e469a50e70",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v5_unfreeze_param_u40.onnx",
+      "name": "v5_unfreeze_param_u40",
+      "size": 421794,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "7f1c5df5bf1ab1abc293719c575535a941630f3d329ebc37eeca926de2f024a7",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v5_unfreeze_param_v2_u200.onnx",
+      "name": "v5_unfreeze_param_v2_u200",
+      "size": 421794,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "ec89527bb77ce8054b30d26a50bb58fd4812c3770589a37e293d7132e543322e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v5_unfreeze_param_v2_u40.onnx",
+      "name": "v5_unfreeze_param_v2_u40",
+      "size": 421794,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "a737a01d257138628a130a28be115527d60f0d054e570d9f3c25d49d20181b52",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l1-4_cover_cut_assault.onnx",
+      "name": "v8l1-4_cover_cut_assault",
+      "size": 62868,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "db82ad37026d65ed4f5bfea037ae1c8703a9fef9f21f1afd3d983dc52038966e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l1-4_cover_cut_assault_strong.onnx",
+      "name": "v8l1-4_cover_cut_assault_strong",
+      "size": 62868,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "5a894ef58f037c0faeac22149a7796cc2311c6ea82030791aaae0b0b5fd4c9a8",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l1-5_survival_sniper.onnx",
+      "name": "v8l1-5_survival_sniper",
+      "size": 24358,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "733449b015421bde88336e07fe144ce0ac28c3d92d15fd99bdc01fbe58f36374",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l1-6_engagement.onnx",
+      "name": "v8l1-6_engagement",
+      "size": 52676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "d8ad0aade30bdc573d2fbb8a2285b44ddd9436e89142fa3fd17ede314113f675",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l2-1_hazard_escape.onnx",
+      "name": "v8l2-1_hazard_escape",
+      "size": 30583,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "80b682fd0147675bfd739449d60530cf6d5c283dea912a03ff68f3e034adf91e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l2-2_doorgrab.onnx",
+      "name": "v8l2-2_doorgrab",
+      "size": 25856,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "95a16c4f478273645da442150baf4ab44fefc5353391d9eaea5ba18420d3b651",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l2-2_grab_only.onnx",
+      "name": "v8l2-2_grab_only",
+      "size": 21995,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "46037858ba067cc7cb4d2c491566249091b10242f252269f784eccea0d2e541f",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l2-2_guard_only.onnx",
+      "name": "v8l2-2_guard_only",
+      "size": 24676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "c79f330b2b42bf27e478147f53ed8db7f7a57e296551ea20698b985331e2514c",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l2-3_home_division.onnx",
+      "name": "v8l2-3_home_division",
+      "size": 28005,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "a217f762342d42c93407a989f677cd6301e27b96dec39b08636def533d7c6428",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l2-4_koth_fill_sniper.onnx",
+      "name": "v8l2-4_koth_fill_sniper",
+      "size": 27900,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "a74970f12e9a7c6f2129c13e1829fcd9192b46fd4acd5ef9204e7c3d2244533b",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l2-4_koth_fill_sniper_dead.onnx",
+      "name": "v8l2-4_koth_fill_sniper_dead",
+      "size": 26506,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "532db97e4505c8b2a807ea1493c0f626522a3edfe42fdf10233bf0e367f561ba",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l3-1_trinity_merge.onnx",
+      "name": "v8l3-1_trinity_merge",
+      "size": 1120666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "1d8068eb97ceea6d51685a5a220efcadb5b11378d98c34707b91c509af197b58",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l3-2_distill_sniperhold.onnx",
+      "name": "v8l3-2_distill_sniperhold",
+      "size": 1116619,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "60f799118e6833d1394ad95b891d057e586e16af58ee666b084349e08a71c9ea",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l3-3_distill_koth_fill_dead.onnx",
+      "name": "v8l3-3_distill_koth_fill_dead",
+      "size": 1113678,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "77970e539478076694e4065b0f727e8918af377532f80f6765459088be2520ca",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8l3-4_combo_sniper_fragments.onnx",
+      "name": "v8l3-4_combo_sniper_fragments",
+      "size": 431497,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "c7ac356ec481b651cb0f353b6dd9d616074fbd5078ac70f723da298e2b05d134",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8_c_distill_u200.onnx",
+      "name": "v8_c_distill_u200",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "652e63f72cd3f9d924dbb9bcbbc4d7f331d322e1ccebeb004e132000da030332",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8_pipeline_s42_u200.onnx",
+      "name": "v8_pipeline_s42_u200",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "470c48511260e79b0163f760c698bc6ddba664e3ed8a468ba7ea6c765aba5010",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8_pipeline_s42_u40.onnx",
+      "name": "v8_pipeline_s42_u40",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "994e5e02a684f811b71a519d3610504c0701680cdcaa4d37eeee63b49d5d04b0",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8_pipeline_s43_u200.onnx",
+      "name": "v8_pipeline_s43_u200",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "021c3095930098e61b17791aee74100c6f19b1da5cc8579db6968a2708c4674c",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v8_pipeline_s43_u40.onnx",
+      "name": "v8_pipeline_s43_u40",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "9a8d71dee3d3e40bac46e97330659f0c6220026c20a2a67d55801c09e977e197",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v9l1-1_puct_distill.onnx",
+      "name": "v9l1-1_puct_distill",
+      "size": 1103677,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "2795daf7f38413ef6d4a51390ba758a247c0ba873843d9bbbe76c9cc5426ef6a",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/v9l1-1_puct_ppo.onnx",
+      "name": "v9l1-1_puct_ppo",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "0dfb542df7b7ae43524659d5a21d7a2028a431ff3c81b49e3e0ef163b5e35fcf",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/exploit/exploit_A10_koth_stack.onnx",
+      "name": "exploit_A10_koth_stack",
+      "size": 34819,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "f81d5d407320fe4ea5430aa39345b4c9d1df42557d7d17630ef29ada6447bb2c",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/exploit/exploit_A6_overkill_refund.onnx",
+      "name": "exploit_A6_overkill_refund",
+      "size": 32784,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "7787142eff06e01b05c8601f78207f4bf08b1b65e5e44a428be07b1483dc937e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/goodd_bc/assault.onnx",
+      "name": "assault",
+      "size": 1103677,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "39ef003d7b5b14becdd81422f39af24a8f8217eca48fd7605da459ff5a477055",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/goodd_bc/sniper.onnx",
+      "name": "sniper",
+      "size": 1103677,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "b9acae332c585bf11776940e4e6a1221d1a9217caa29450fa29c933376bc7c6d",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/teacher/teacher_combined.onnx",
+      "name": "teacher_combined",
+      "size": 36626,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "625957e9801601028f5aaead6273ebca74faf2bc42a17662641fd662b24921a1",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/teacher/teacher_crit_faithful.onnx",
+      "name": "teacher_crit_faithful",
+      "size": 17508,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "98dd93e21ce76e02cba5d16f5df1c9360ecf53e471a085f289502f369d798c74",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/teacher/teacher_crit_sniper.onnx",
+      "name": "teacher_crit_sniper",
+      "size": 19565,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "9c91ef34fe81c94283f1caaffc08f46f94364084141963212b240d7a19c92c18",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_ctrl/u040.onnx",
+      "name": "u040",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "8fc3b408bbfb53a0b1402944dba58392d6a1fac195ac13eb00428c390f8337cd",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_ctrl/u080.onnx",
+      "name": "u080",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "2714a47752b99749c00b5887cdf805067035ef5e8bc56e2813fb80feab929b8a",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_ctrl/u120.onnx",
+      "name": "u120",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "fa3af3c636e206d518905610c0ff1ff8a2b95cda432878e9e203513b32214947",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_ctrl/u160.onnx",
+      "name": "u160",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "188da90ca4ec2e889de8b980657834bc57f78999772e513549ea0ede182caa9d",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_ctrl/u200.onnx",
+      "name": "u200",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "4350b2d7a2e86dca9440e8fb7c413f0a702a88144701971fa309bf30f0d9998e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher/u002.onnx",
+      "name": "u002",
+      "size": 420667,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "667d5a5bcb32b7ecac2342332fd1b27c24facf9828b6472b9536727fd0f410e5",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher/u040.onnx",
+      "name": "u040",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "502ca0fdfbf02c36b60fde22480705a2c6ceb53f09cbb28620e5a2fba07f4eb8",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher/u080.onnx",
+      "name": "u080",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "53e44a5072d5e0c5453853ebef4445e5ff2da9351032119b39ea51239f7392d8",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher/u120.onnx",
+      "name": "u120",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "e80beb732c3c84c7f2caa07383204eb0b9815beea39d66c7b67e9a482b844c28",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher/u160.onnx",
+      "name": "u160",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "ba34f84d6857c8c002c8a596dcc7c3fbe1210ddd66e62e6dd3e0b660cf69979b",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher/u200.onnx",
+      "name": "u200",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "7ecdd884647edf4b800fa69d6990d703d124947ae85b3199192e5a31f1c57efc",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u100.onnx",
+      "name": "u100",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "a9f6dbf465f685764a3a4f708448fa53a93a509a23ad2b1aaa36695e1079766b",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u1000.onnx",
+      "name": "u1000",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "70927562528164ea5766176e574c178aa6fba75fbdc7d7e08b79541fbf748a31",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u1100.onnx",
+      "name": "u1100",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "fc3abe51e4300b56f6242cb3813b3274b6952efc426353946751e0375ae85782",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u1200.onnx",
+      "name": "u1200",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "376afd7cebec1e82a86aa91348af1a9afa3f2438aaf04a6975a572176815c583",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u1300.onnx",
+      "name": "u1300",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "b238cfa2a23bb0565f89c476a08ed5effdb1fe3473ee7976d1c139a3923f9ea7",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u1400.onnx",
+      "name": "u1400",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "92b8d4bc8c457fc674e5eb2f556f5a188ad0de12cf0205f371ab6dd9ac0d2d96",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u1500.onnx",
+      "name": "u1500",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "c815ba37d19c795b7ed3193796fe6445b8846751fc5f0e1d515f178a6502f3e0",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u200.onnx",
+      "name": "u200",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "ed49c601e8c81233b99b3f1290bcb3183416726bf57e770ff9b552ff4035f25c",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u300.onnx",
+      "name": "u300",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "591df6db9e4f08044cca5dccd1e5e335fdb159e543bf1c84fb2190cdef2dbef7",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u400.onnx",
+      "name": "u400",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "3e85d977048cd50b69a73aa888aacb6a25acb27f038de3fa92370bb26bd3dc6c",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u500.onnx",
+      "name": "u500",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "911b663d9423d043494f555371e28fdd2646d8c7b52ed4b6a3be393915e13177",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u600.onnx",
+      "name": "u600",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "d4399a970261035a6e4dc3b1751cc798ea73c818e88b40884f61883ff3400886",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u700.onnx",
+      "name": "u700",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "ae35af0d40fdfee346e6a8234ef723900b80487d882fa959882d78f09e81b52d",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u800.onnx",
+      "name": "u800",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "2dc62e219ae2d100d9c3c795b7a37eecb59811073eb8c21641445446a426029c",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15/u900.onnx",
+      "name": "u900",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "c50067e4e56ca7e267535473a0b81e43a69ea5ded2154cb6ce83e2c1f1963752",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15smoke/u001.onnx",
+      "name": "u001",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "855884b95760c8c63384023237f0564913d81e540a95d7034ff7bfc43f49c84c",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/t_L7_teacher15smoke/u002.onnx",
+      "name": "u002",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "28952ab722a7fb731bf5140e7eed48a3549850735ce9b8dc020b55c80837685b",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "work/v10ln1/runs/mixed_bc/bc_best.onnx",
+      "name": "bc_best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "68af967ebccad36d15a83b3650c8a906dac31746834aa6a1781d69a9c9c6346a",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "work/distill_ab3f_run111/outputs/ab3f_distill_bc.onnx",
+      "name": "ab3f_distill_bc",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "d00d1c7e23e856f6dd2de25438bbed4b101b7c68f84c50157bb64d9a496535b3",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "work/distill_ab3f/outputs/ab3f_distill_bc.onnx",
+      "name": "ab3f_distill_bc",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "69597231b61e5db4c2c6d0cfdf9dda35f869fd7805e4615e0257657f0bb7e383",
+      "is_rule": false,
+      "copies": [
+        "tank-game:work/distill_ab3f/runs/ab3f_bc/bc_best.onnx",
+        "tank-game-yolo:tank-game-yolo/work/runs/ab3f_import/ab3f_distill_bc.onnx"
+      ]
+    },
+    {
+      "project": "tank-game",
+      "path": "work/distill_ab3f/runs/_smoke/bc_best.onnx",
+      "name": "bc_best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "2992852d27d9d4dba9a921c3dbbb48842db6e08f1106fc81128c9af0c298e11d",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/outbox/SOTA/SOTA.onnx",
+      "name": "SOTA",
+      "size": 1127053,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "9d99f6de3024103ceb4960359d45c39562b57fb8e8298e3a86220a49fa0e647e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/outbox/SOTA/SOTA_v4_best_archive.onnx",
+      "name": "SOTA_v4_best_archive",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "01bf481ba4d6f0fe498adbb69417b096e8a873f773e62d530e18b3941a18829d",
+      "is_rule": false,
+      "copies": [
+        "tank-game-yolo:tank-game-yolo/work/runs/goalaligned_v4/best.onnx"
+      ]
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/bc_v6/bc_best.onnx",
+      "name": "bc_best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "ffd14f0a3ba0b38b7bdd9011fc2d2c49a608347721c19a69abee1356d0b2b145",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v1/best.onnx",
+      "name": "best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "caa30f7fb07f6c5dd913a43262c24ac9757e3279db0cee775b9c0f77c3ccddd4",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v1/latest.onnx",
+      "name": "latest",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "67b1bed6a25de9a09b0ee0a447cb34e7f43ce3b811cbf4767e93059a9eaab7d8",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v10_rpm/best.onnx",
+      "name": "best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "370dc0f07193823cb3437e1d10da3ee9ee9f283f1586ef153102258645f0a413",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v10_rpm/latest.onnx",
+      "name": "latest",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "3a4f29772179a0158e0f6acca654623b6d808a4a49865c117c43a5a453b5b05c",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v11_mobility/best.onnx",
+      "name": "best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "cf15f91b4ef9d704cbafb14972a169006717e9f2334bf1e6443798bb05ee103e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v11_mobility/latest.onnx",
+      "name": "latest",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "147448f7792207486652cd23a3c5885fa1fe60a656358d380a8c0a2096266e19",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v2/best.onnx",
+      "name": "best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "d8bd99c363acbb2991046a33dd4c8b41fc8441c9bd33bc4c6e02b853dba45aa9",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v2/latest.onnx",
+      "name": "latest",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "1e7cb80501d23d92d02483750ab11fedf8ede004002d563cc74f22c3bb6310cf",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v3/best.onnx",
+      "name": "best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "b0c29a25e1aa53d133d2f8f653f302da4ca9f309666ba484e6943a38f827812e",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v3/latest.onnx",
+      "name": "latest",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "e8e3e3109e284e2c475b6fb9f23a7b2f87bbc23d3c219cf9d94b375f5a3c4fc7",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v4/latest.onnx",
+      "name": "latest",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "86368c178f9faf1f3d6a441511754bd4d23591b1dbc33773f1baa7b50a4b9b77",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v5/best.onnx",
+      "name": "best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "b7ea3e1be1032cb74b246a9d3042c5819855de7c5ec55bf120bdaa461f575f7d",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v5/latest.onnx",
+      "name": "latest",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "5085fefdb4ee37de8c62378763131c395c35defb86c073fc59b6446b1472c82c",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v7/best.onnx",
+      "name": "best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "f541243cdc5ba4346c64a887f8f2e18502d53c7de52479e2abe06d4d9f0d50ce",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v7/latest.onnx",
+      "name": "latest",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "afa8c773ec381d2b8fe5f04a7c6d25f48592b527a0f1d0dec88b73590c707266",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v8_borrow/best.onnx",
+      "name": "best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "912164dd210b0bfa4f169f9afcce828dd43309351be93b566913496b8e74f64a",
+      "is_rule": false,
+      "copies": [
+        "tank-game-yolo:tank-game-yolo/work/runs/goalaligned_v8_borrow/latest.onnx"
+      ]
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v9_random20/best.onnx",
+      "name": "best",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "f4f6754744b4aca70e3f8b06f14699d84b1abfb165ddccedd4e851b33405b6e7",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/goalaligned_v9_random20/latest.onnx",
+      "name": "latest",
+      "size": 1103676,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "fd94333b9726e6dba9347360afcaf7a743b6439dd23ced0b31b75d096104e798",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo",
+      "path": "tank-game-yolo/work/runs/smoke_goalaligned/best.onnx",
+      "name": "best",
+      "size": 266514,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "86df42f6228d60817ad32aaa7bf440ac600f7bbbd196e80d1618306860b22907",
+      "is_rule": false,
+      "copies": [
+        "tank-game-yolo:tank-game-yolo/work/runs/smoke_goalaligned/latest.onnx"
+      ]
+    },
+    {
+      "project": "tank-game-yolo2",
+      "path": "tank-game-yolo2/outbox/models/colab_v1.onnx",
+      "name": "colab_v1",
+      "size": 1103677,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "d7dbe2f7a8977e7a48b98dbf7a620a7e097f4e9147509cd920228fd87689e82b",
+      "is_rule": false,
+      "copies": [
+        "tank-game-yolo2:tank-game-yolo2/work/runs/colab_v1/best.onnx"
+      ]
+    },
+    {
+      "project": "tank-game-yolo2",
+      "path": "tank-game-yolo2/outbox/models/soup_a025.onnx",
+      "name": "soup_a025",
+      "size": 1103677,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "680d486149cf52d7fb8b0026331fec0e4d3140ca64f83fd29a5efc0ab88d7d84",
+      "is_rule": false,
+      "copies": [
+        "tank-game-yolo2:tank-game-yolo2/work/runs/soup_a025/best.onnx"
+      ]
+    },
+    {
+      "project": "tank-game-yolo2",
+      "path": "tank-game-yolo2/outbox/models/soup_a075.onnx",
+      "name": "soup_a075",
+      "size": 1103677,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "86b4c91feba5227b11c8d415a4cad769bd1b4b529a6377abc148e1c3bd2fe055",
+      "is_rule": false,
+      "copies": [
+        "tank-game-yolo2:tank-game-yolo2/work/runs/soup_a075/best.onnx"
+      ]
+    },
+    {
+      "project": "tank-game-yolo2",
+      "path": "tank-game-yolo2/work/runs/local_v2/best.onnx",
+      "name": "best",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "dc59d5a39cb8d11d1172fc01e8f1f8ef3d6e98dbb1d74f0e3a631678fd013d5d",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo2",
+      "path": "tank-game-yolo2/work/runs/local_v2/latest.onnx",
+      "name": "latest",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "50a8eabf057af66a1428e9583feaa3c3d30e2e1c6f45bb0871863daadd2db19a",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo2",
+      "path": "tank-game-yolo2/work/runs/local_v3_repairA/best.onnx",
+      "name": "best",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "f16adc31fa12697692be16902659f4b954ee97d1f346a6fdc50ca58a0e7a0042",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo2",
+      "path": "tank-game-yolo2/work/runs/local_v3_repairA/latest.onnx",
+      "name": "latest",
+      "size": 420666,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "d1eaa0bb0d32f8eb55fb22c939aeacdd4d12caf19e95917178f3ecc3f1174e61",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo2",
+      "path": "tank-game-yolo2/work/runs/soup_a050/best.onnx",
+      "name": "best",
+      "size": 1103677,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "bb66e51bae0873d24abcce7e0f28dd83e264ecdff55db1f55487aee6cf0dafc0",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo3",
+      "path": "tank-game-yolo3/work/runs/fusion_crit.onnx",
+      "name": "fusion_crit",
+      "size": 16566,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "9a4cbd54aca7160843dd3fd957cbaf031736826a221f93485fe27e6a06b46e26",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo3",
+      "path": "tank-game-yolo3/work/runs/fusion_defend.onnx",
+      "name": "fusion_defend",
+      "size": 19020,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "84898cce02155a0e257607b74b61dff94f444413e0be7fc6c7dd8dab7cb1d804",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo3",
+      "path": "tank-game-yolo3/work/runs/fusion_fusion.onnx",
+      "name": "fusion_fusion",
+      "size": 25698,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "59f183efa2a887dd1c55fe0ab062ae0c035ebd69878f313e1114768d7bf641f5",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game-yolo3",
+      "path": "tank-game-yolo3/work/runs/fusion_rush.onnx",
+      "name": "fusion_rush",
+      "size": 10106,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "9109956d354cd9f9f1bf85c1b43eaf35df50812c577ac5b20d9b9bc3259a84cf",
+      "is_rule": false,
+      "copies": []
+    }
+  ],
+  "rule": [
+    {
+      "project": "tank-game",
+      "path": "outputs/koth_aggressive.onnx",
+      "name": "koth_aggressive",
+      "size": 26155,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "7111acd9bd57eb284debcb12849f77d274c80a586b67d824ff4472e327a3e23d",
+      "is_rule": true,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/rule_aggressive.onnx",
+      "name": "rule_aggressive",
+      "size": 18833,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "c6d7290f96af3a5f978cdd2e7d6610b9c680b3ed2ee5459977a2a426c68db2eb",
+      "is_rule": true,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/rule_based.onnx",
+      "name": "rule_based",
+      "size": 19429,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "0c7ca227d31efb375fba32dccd9a0f359aeda5661ad6050aea2965008e44d15b",
+      "is_rule": true,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/rule_defend.onnx",
+      "name": "rule_defend",
+      "size": 18610,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "54a94c5ad49bed8baec24f46ba20c20fef44abaf679452cbd8c5a4e7351abd10",
+      "is_rule": true,
+      "copies": [
+        "tank-game:outputs/teacher/teacher_home_camp.onnx"
+      ]
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/rule_noisy.onnx",
+      "name": "rule_noisy",
+      "size": 21184,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "8620166857c04c0c0e91a676cdff41e06691261e4623f7542fa826c6a95568e0",
+      "is_rule": true,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/rule_rush.onnx",
+      "name": "rule_rush",
+      "size": 19360,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "babf989b6193d3a0313c1778ef4f8bf4bc3b2bfe0cf6d2adb7a8d5f6cfbd63f4",
+      "is_rule": true,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/rule_sniper_suppress.onnx",
+      "name": "rule_sniper_suppress",
+      "size": 20031,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "fe2a2a395a9987a0f9b17f63851bbcd8d1e27aee04d6e9f931461c91bf80b086",
+      "is_rule": true,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/rule_turtle.onnx",
+      "name": "rule_turtle",
+      "size": 19697,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "ff651616fa54c80c0844375f9e88c425e54f757b5a1c02d65b04fbeac93e9b9f",
+      "is_rule": true,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/goodd/baseline_assault.onnx",
+      "name": "baseline_assault",
+      "size": 4789612,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "9324d09e347096492a1b37ce911c09b1ab379f7cce014a9247911f22e0035b5b",
+      "is_rule": true,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/goodd/baseline_sniper.onnx",
+      "name": "baseline_sniper",
+      "size": 4789612,
+      "input_shape": [
+        "batch",
+        22,
+        15,
+        15
+      ],
+      "sha256": "7815da5750e96811812be36948339a82ebeb574add878bf765036d3c5e52b108",
+      "is_rule": true,
+      "copies": []
+    }
+  ],
+  "incompatible": [
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_transformer_hist_init.onnx",
+      "name": "residual_transformer_hist_init",
+      "size": 394690,
+      "input_shape": [
+        "batch",
+        64,
+        15,
+        15
+      ],
+      "sha256": "d7d71c5d5567c3d7a8c4594e18296a3ffa30666b2ef32b02f8085fe564b0880d",
+      "is_rule": false,
+      "copies": []
+    },
+    {
+      "project": "tank-game",
+      "path": "outputs/residual_transformer_hist_ppo.onnx",
+      "name": "residual_transformer_hist_ppo",
+      "size": 396308,
+      "input_shape": [
+        "batch",
+        64,
+        15,
+        15
+      ],
+      "sha256": "e99e41056f6c7a64b4ef6e06b87a4c13ad1f61829b2af44a72ad2d179ca465c7",
+      "is_rule": false,
+      "copies": []
+    }
+  ]
+}

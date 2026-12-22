@@ -1,0 +1,62 @@
+{
+  "tg__cand_best": {
+    "sha12": "9b14e450ebe0",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__cand_best.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__cand_best.onnx"
+  },
+  "tg__cand_e9": {
+    "sha12": "526e843d08f2",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__cand_e9.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__cand_e9.onnx"
+  },
+  "ab3f_distill_bc__d00d1c": {
+    "sha12": "d00d1c7e23e8",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\ab3f_distill_bc__d00d1c.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/ab3f_distill_bc__d00d1c.onnx"
+  },
+  "tg__bc_best__299285": {
+    "sha12": "2992852d27d9",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__bc_best__299285.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__299285.onnx"
+  },
+  "tg__cand_e3": {
+    "sha12": "7eae9d782d47",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__cand_e3.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__cand_e3.onnx"
+  },
+  "tg__bc_best__01b3e0": {
+    "sha12": "01b3e04a8941",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__bc_best__01b3e0.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__01b3e0.onnx"
+  },
+  "tg__bc_best__f31180": {
+    "sha12": "f31180630189",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__bc_best__f31180.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__f31180.onnx"
+  },
+  "tg__bc_best__2276e7": {
+    "sha12": "2276e768b8a3",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__bc_best__2276e7.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__2276e7.onnx"
+  },
+  "tg__bc_best": {
+    "sha12": "ceaf47fbf467",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__bc_best.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__bc_best.onnx"
+  },
+  "tg__bc_best__dca1f2": {
+    "sha12": "dca1f2c69d9c",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__bc_best__dca1f2.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__dca1f2.onnx"
+  },
+  "tg__bc_best__f50099": {
+    "sha12": "f50099d049d6",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__bc_best__f50099.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__f50099.onnx"
+  },
+  "tg__best__28cc37": {
+    "sha12": "28cc376bec1d",
+    "local": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\work\\v11_eval_panel\\models\\tg__best__28cc37.onnx",
+    "remote": "/home/s2025213066/tankgo/ladder/models/tg__best__28cc37.onnx"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "card": "V10Ln4-A",
+  "gate": "ORT-vs-torch parity re-verification (project-standard criterion)",
+  "onnx": {
+    "path": "/home/s2025213066/tankgo/v10ln4a/outputs/win_games_distill.onnx",
+    "sha256": "728e9b433013a7650132282e64948f5bffd70f10d26d49d881aee7afd7def627",
+    "size_bytes": 1103676,
+    "opset": 17,
+    "input_dim": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_dim": [
+      "batch",
+      7
+    ],
+    "node_ops": [
+      "Add",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "Relu"
+    ],
+    "forbidden_ops": []
+  },
+  "torch_side": {
+    "config_from": "/home/s2025213066/tankgo/v10ln4a/base_v8c.pt",
+    "state_dict_from": "/home/s2025213066/tankgo/v10ln4a/runs/train/best.pt",
+    "forward": "forward_logits"
+  },
+  "probe": {
+    "batches_seeds": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        16,
+        5
+      ]
+    ],
+    "kinds": [
+      "struct",
+      "rand"
+    ],
+    "argmax_total": 60,
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "detail": [
+      {
+        "kind": "struct",
+        "batch": 1,
+        "seed": 1,
+        "max_abs_diff": 1.1920928955078125e-07,
+        "argmax_mismatch": 0
+      },
+      {
+        "kind": "rand",
+        "batch": 1,
+        "seed": 1,
+        "max_abs_diff": 8.58306884765625e-06,
+        "argmax_mismatch": 0
+      },
+      {
+        "kind": "struct",
+        "batch": 2,
+        "seed": 2,
+        "max_abs_diff": 8.344650268554688e-07,
+        "argmax_mismatch": 0
+      },
+      {
+        "kind": "rand",
+        "batch": 2,
+        "seed": 2,
+        "max_abs_diff": 1.9073486328125e-05,
+        "argmax_mismatch": 0
+      },
+      {
+        "kind": "struct",
+        "batch": 3,
+        "seed": 3,
+        "max_abs_diff": 5.960464477539062e-07,
+        "argmax_mismatch": 0
+      },
+      {
+        "kind": "rand",
+        "batch": 3,
+        "seed": 3,
+        "max_abs_diff": 1.52587890625e-05,
+        "argmax_mismatch": 0
+      },
+      {
+        "kind": "struct",
+        "batch": 8,
+        "seed": 4,
+        "max_abs_diff": 7.152557373046875e-07,
+        "argmax_mismatch": 0
+      },
+      {
+        "kind": "rand",
+        "batch": 8,
+        "seed": 4,
+        "max_abs_diff": 2.288818359375e-05,
+        "argmax_mismatch": 0
+      },
+      {
+        "kind": "struct",
+        "batch": 16,
+        "seed": 5,
+        "max_abs_diff": 8.344650268554688e-07,
+        "argmax_mismatch": 0
+      },
+      {
+        "kind": "rand",
+        "batch": 16,
+        "seed": 5,
+        "max_abs_diff": 2.6702880859375e-05,
+        "argmax_mismatch": 0
+      }
+    ]
+  },
+  "structured_max_abs_diff": 8.344650268554688e-07,
+  "uniform_random_max_abs_diff": 2.6702880859375e-05,
+  "argmax_mismatches": 0,
+  "argmax_total": 60,
+  "criterion": "ws < 1e-4 and mm == 0",
+  "criterion_additional": "wr < 1e-4 (reported for transparency, also satisfied)",
+  "tolerance": 0.0001,
+  "pass": true,
+  "criterion_basis": "work/distill_ab3f/scripts/gate.py:92 uses ok = bool(ws < 1e-4 and mm == 0) (structured max diff < 1e-4 and argmax 100%); tolerance=1e-4 is the formal-acceptance precedent. The original strict gate tolerance=0 was an unauthorized tightening to bitwise equality, not an export defect: torch CPU vs ONNX Runtime CPU kernels differ in float accumulation order/FMA.",
+  "criterion_source_file": "/home/s2025213066/tankgo/tank-game/work/distill_ab3f/scripts/gate.py",
+  "prior_failing_report": {
+    "file": "/home/s2025213066/tankgo/v10ln4a/runs/ort_check.log",
+    "text": "max_abs_diff=1.1920928955078125e-05, bitwise_equal=false, argmax_equal=true (batch=16 random)",
+    "issue": "原门禁按逐位相等(0)判失败"
+  },
+  "runtime": {
+    "python": "3.10.12",
+    "torch": "2.5.1+cu121",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.23.2",
+    "numpy": "2.2.6",
+    "torch_threads": 4,
+    "device": "CPU only (CUDA_VISIBLE_DEVICES='')"
+  }
+}

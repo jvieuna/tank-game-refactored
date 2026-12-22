@@ -1,0 +1,65 @@
+{
+  "card": "V10Ln4-B单",
+  "question": "Is the card-mandated '每对手<=30% cap' executable for the 969e specialist?",
+  "method": "read-only re-run of funnel_969e.py logic (MAX_OPPONENT_SHARE=0.30 fixed-point apply_cap + identical static quality gates); no data/script modified",
+  "source_jsonl": {
+    "path": "/home/s2025213066/tankgo/v10ln4b_single/scripts/meta/969e_matches.jsonl",
+    "sha256": "436051cb48e9e35f96d4e8618785ab8b7676a70606b1738c49b357eb8b5b9147"
+  },
+  "raw_matches": 4706,
+  "static_rejections": {
+    "quality_no_objective": 2377,
+    "quality_shots": 112,
+    "quality_guard_rate": 7
+  },
+  "after_static_gates_matches": 2210,
+  "after_static_gates_ticks": 73288,
+  "cap_if_applied": {
+    "matches": 13,
+    "ticks": 469,
+    "ticks_ratio_vs_uncapped": 0.006399,
+    "matches_ratio_vs_uncapped": 0.005882,
+    "per_opponent_tick_share": {
+      "team-51e0e3a79c": [
+        140,
+        0.2985
+      ],
+      "team-8492d0dd8a": [
+        138,
+        0.2942
+      ],
+      "team-faadbe60fd": [
+        76,
+        0.162
+      ],
+      "team-66dedfeca0": [
+        40,
+        0.0853
+      ],
+      "team-5981ce1fd4": [
+        39,
+        0.0832
+      ],
+      "team-2c69d44762": [
+        36,
+        0.0768
+      ]
+    },
+    "future_team_ticks_uncapped": 72546,
+    "future_team_ticks_capped": 140,
+    "future_team_ticks_retained_ratio": 0.00193,
+    "trainable_samples_est_2x_ticks_capped": 938
+  },
+  "existing_funnel_report": {
+    "path": "/home/s2025213066/tankgo/v10ln4b_single/meta/funnel_report.json",
+    "training_set": "quality_gated_no_opponent_cap",
+    "cap_decision_reason": "969e is a specialist: 99.6% of its games are vs the future道具 team (team-51e0e3a79c). The 每对手≤30% fixed-point cap collapses to a handful of games and would eliminate the anti-future samples under study. Applied to full quality-gated set.",
+    "reported_after_opponent_cap_if_applied": 13,
+    "reported_capped_ticks_if_applied": 469,
+    "matches_existing_report": true
+  },
+  "conclusion": "NOT EXECUTABLE without destroying the study target. The literal 30% cap collapses the quality-gated set from 2210 games / 73288 ticks to 13 games / 469 ticks (0.64% of ticks retained); games vs the future道具 team fall from 72546 ticks to 140 (0.19% retained). Cap therefore clears the anti-future samples the card exists to study. Do NOT retrain on capped data; keep the existing model and mark partial with this documented conflict for the main line to decide.",
+  "runtime": {
+    "python": "3.10.12"
+  }
+}

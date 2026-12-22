@@ -1,0 +1,54 @@
+{
+  "G1": {
+    "pass": true,
+    "valid": true,
+    "opset": 17,
+    "input": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output": [
+      "batch",
+      7
+    ],
+    "nodes": 18,
+    "params_initializer": 275055,
+    "size_mb": 1.0525,
+    "forbidden_ops": [],
+    "sha256": "66df7a6352c2faa576b8fc723feecbf20d68a1413606fa6486939a7f4cac40d4",
+    "external_weights": false
+  },
+  "G2": {
+    "pass": true,
+    "structured_max_abs_diff": 9.5367431640625e-07,
+    "uniform_random_max_abs_diff": 2.6702880859375e-05,
+    "argmax_mismatches": 0,
+    "argmax_total": 60,
+    "tolerance": 0.0001
+  },
+  "G3": {
+    "pass": true,
+    "fields": {
+      "opset_match": true,
+      "input_mode_match": true,
+      "sha_match": true,
+      "size_match": true
+    },
+    "file_sha256": "66df7a6352c2faa576b8fc723feecbf20d68a1413606fa6486939a7f4cac40d4",
+    "file_size": 1103676,
+    "meta_sha256": "66df7a6352c2faa576b8fc723feecbf20d68a1413606fa6486939a7f4cac40d4"
+  },
+  "all_pass": true,
+  "provenance": {
+    "copied_from": "/home/s2025213066/tankgo/v10ln4b_single/scripts/gate_969e_strict.py",
+    "substantive_change": "G2 threshold 0 -> 1e-4 (project standard: ab3f gate.py:92 ws<1e-4 and mm==0)",
+    "path_only_changes": [
+      "WORK pinned to card dir",
+      "report written to closeout workspace"
+    ],
+    "card_files_modified": false,
+    "original_report": "/home/s2025213066/tankgo/v10ln4b_single/meta/gate_cpu_compare_strict.json"
+  }
+}

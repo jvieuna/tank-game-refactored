@@ -1,0 +1,17 @@
+{
+  "a": "tg__cand_e3",
+  "b": "v8_c_distill_u200",
+  "a_sha12": "7eae9d782d47",
+  "b_sha12": "652e63f72cd3",
+  "wins_a": 16,
+  "wins_b": 2,
+  "draws": 2,
+  "n": 20,
+  "wr_a": 0.8,
+  "wilson_lo": 0.5839782779742401,
+  "wilson_hi": 0.9193436467288,
+  "distinct_maps": 20,
+  "seed": 2,
+  "max_ticks": 120,
+  "wall_sec": 0.804
+}

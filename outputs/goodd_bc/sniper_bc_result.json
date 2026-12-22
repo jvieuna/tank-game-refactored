@@ -1,0 +1,397 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.952141,
+      "val_loss": 0.777809,
+      "val_acc": 0.721385,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.5345,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1108,
+        "down": 0.0063,
+        "left": 0.0,
+        "right": 0.2255,
+        "shoot_assault": 0.1086,
+        "shoot_sniper": 0.0143,
+        "guard": 0.5345
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.701509,
+      "val_loss": 0.686038,
+      "val_acc": 0.746762,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.5567,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1089,
+        "down": 0.046,
+        "left": 0.0,
+        "right": 0.1655,
+        "shoot_assault": 0.1086,
+        "shoot_sniper": 0.0143,
+        "guard": 0.5567
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.57783,
+      "val_loss": 0.584944,
+      "val_acc": 0.787735,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.4637,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1531,
+        "down": 0.0365,
+        "left": 0.0,
+        "right": 0.2239,
+        "shoot_assault": 0.1086,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4637
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.491904,
+      "val_loss": 0.565017,
+      "val_acc": 0.79355,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.4623,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.152,
+        "down": 0.0698,
+        "left": 0.0,
+        "right": 0.193,
+        "shoot_assault": 0.1086,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4623
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.440893,
+      "val_loss": 0.542241,
+      "val_acc": 0.804388,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.4988,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1467,
+        "down": 0.0465,
+        "left": 0.0,
+        "right": 0.189,
+        "shoot_assault": 0.1047,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4988
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.406288,
+      "val_loss": 0.528257,
+      "val_acc": 0.805445,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.452,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1597,
+        "down": 0.0637,
+        "left": 0.0,
+        "right": 0.203,
+        "shoot_assault": 0.1073,
+        "shoot_sniper": 0.0143,
+        "guard": 0.452
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.365921,
+      "val_loss": 0.523593,
+      "val_acc": 0.810997,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.4549,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1893,
+        "down": 0.0444,
+        "left": 0.0003,
+        "right": 0.1898,
+        "shoot_assault": 0.1071,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4549
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.333019,
+      "val_loss": 0.560972,
+      "val_acc": 0.796722,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.4229,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1557,
+        "down": 0.0841,
+        "left": 0.0003,
+        "right": 0.2146,
+        "shoot_assault": 0.1081,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4229
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.309277,
+      "val_loss": 0.555817,
+      "val_acc": 0.794607,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.4264,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1726,
+        "down": 0.083,
+        "left": 0.0013,
+        "right": 0.2001,
+        "shoot_assault": 0.1023,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4264
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.281479,
+      "val_loss": 0.526276,
+      "val_acc": 0.811525,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.4457,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1798,
+        "down": 0.0545,
+        "left": 0.0048,
+        "right": 0.1956,
+        "shoot_assault": 0.1055,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4457
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.251273,
+      "val_loss": 0.607308,
+      "val_acc": 0.784298,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.3812,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.2027,
+        "down": 0.0838,
+        "left": 0.0087,
+        "right": 0.203,
+        "shoot_assault": 0.1063,
+        "shoot_sniper": 0.0143,
+        "guard": 0.3812
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.22969,
+      "val_loss": 0.592067,
+      "val_acc": 0.795665,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.4071,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1951,
+        "down": 0.0833,
+        "left": 0.0016,
+        "right": 0.1938,
+        "shoot_assault": 0.1049,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4071
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.207538,
+      "val_loss": 0.606665,
+      "val_acc": 0.803595,
+      "majority_baseline_acc": 0.435369,
+      "val_pred_guard_rate": 0.4185,
+      "val_true_guard_rate": 0.4354,
+      "val_pred_dist": {
+        "up": 0.1827,
+        "down": 0.0775,
+        "left": 0.0003,
+        "right": 0.2022,
+        "shoot_assault": 0.1047,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4185
+      },
+      "val_true_dist": {
+        "up": 0.1787,
+        "down": 0.0603,
+        "left": 0.0087,
+        "right": 0.2001,
+        "shoot_assault": 0.1026,
+        "shoot_sniper": 0.0143,
+        "guard": 0.4354
+      }
+    }
+  ],
+  "best_epoch": 10,
+  "best_val_acc": 0.8115252445149352,
+  "best_val_loss": 0.5262758731842041,
+  "majority_baseline_acc": 0.43536875495638383,
+  "val_majority_class": "guard",
+  "n_train": 13982,
+  "n_val": 3783,
+  "n_total_used": 17765,
+  "drop_dead": false,
+  "n_dropped_dead": 0,
+  "n_matches": 640,
+  "n_train_matches": 512,
+  "n_val_matches": 128,
+  "group_split": "match_id",
+  "export": {
+    "valid": true,
+    "filename": "bc_best.onnx",
+    "file_size": 1103677,
+    "size_bytes": 1103677,
+    "sha256": "b9acae332c585bf11776940e4e6a1221d1a9217caa29450fa29c933376bc7c6d",
+    "opset": 17,
+    "opset_version": 17,
+    "input_mode": "grid_v3",
+    "batched": true,
+    "action_dim": 7,
+    "input_name": "obs",
+    "input_shape": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_name": "logits",
+    "output_shape": [
+      "batch",
+      7
+    ],
+    "graph_node_count": 18,
+    "parameter_count": 275055,
+    "smoke_latency_ms": 0.456,
+    "model_path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\train\\runs\\goodd_bc_sniper\\bc_best.onnx"
+  }
+}

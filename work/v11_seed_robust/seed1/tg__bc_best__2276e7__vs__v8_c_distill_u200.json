@@ -1,0 +1,17 @@
+{
+  "a": "tg__bc_best__2276e7",
+  "b": "v8_c_distill_u200",
+  "a_sha12": "2276e768b8a3",
+  "b_sha12": "652e63f72cd3",
+  "wins_a": 15,
+  "wins_b": 4,
+  "draws": 1,
+  "n": 20,
+  "wr_a": 0.75,
+  "wilson_lo": 0.5312949900419365,
+  "wilson_hi": 0.888139947210597,
+  "distinct_maps": 20,
+  "seed": 1,
+  "max_ticks": 120,
+  "wall_sec": 0.746
+}

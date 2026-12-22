@@ -1,0 +1,157 @@
+{
+  "cand_base0": {
+    "valid": true,
+    "input_shape": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_shape": [
+      "batch",
+      7
+    ],
+    "opset": 17,
+    "input_mode": "grid_v3",
+    "size_bytes": 1103676,
+    "nodes": 18,
+    "params": 275055,
+    "smoke_latency_ms": 0.371,
+    "ops_sorted": [
+      "Add",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "Relu"
+    ],
+    "bad_ops": [],
+    "parity_maxdiff": 1.52587890625e-05,
+    "sha256": "652e63f72cd3f9d924dbb9bcbbc4d7f331d322e1ccebeb004e132000da030332",
+    "sha12": "652e63f72cd3",
+    "gate_ok": true
+  },
+  "cand_best": {
+    "valid": true,
+    "input_shape": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_shape": [
+      "batch",
+      7
+    ],
+    "opset": 17,
+    "input_mode": "grid_v3",
+    "size_bytes": 1103676,
+    "nodes": 18,
+    "params": 275055,
+    "smoke_latency_ms": 0.407,
+    "ops_sorted": [
+      "Add",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "Relu"
+    ],
+    "bad_ops": [],
+    "parity_maxdiff": 1.52587890625e-05,
+    "sha256": "9b14e450ebe005e95ada6c6673bfb2fd7886d4445d98dfe780568ab1d03cf995",
+    "sha12": "9b14e450ebe0",
+    "gate_ok": true
+  },
+  "cand_e3": {
+    "valid": true,
+    "input_shape": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_shape": [
+      "batch",
+      7
+    ],
+    "opset": 17,
+    "input_mode": "grid_v3",
+    "size_bytes": 1103676,
+    "nodes": 18,
+    "params": 275055,
+    "smoke_latency_ms": 0.31,
+    "ops_sorted": [
+      "Add",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "Relu"
+    ],
+    "bad_ops": [],
+    "parity_maxdiff": 1.1444091796875e-05,
+    "sha256": "7eae9d782d47094e4ede765c33347f32f6f8d06aa291c0b233012b20cdcf2355",
+    "sha12": "7eae9d782d47",
+    "gate_ok": true
+  },
+  "cand_e6": {
+    "valid": true,
+    "input_shape": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_shape": [
+      "batch",
+      7
+    ],
+    "opset": 17,
+    "input_mode": "grid_v3",
+    "size_bytes": 1103676,
+    "nodes": 18,
+    "params": 275055,
+    "smoke_latency_ms": 0.287,
+    "ops_sorted": [
+      "Add",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "Relu"
+    ],
+    "bad_ops": [],
+    "parity_maxdiff": 1.52587890625e-05,
+    "sha256": "d00d1c7e23e856f6dd2de25438bbed4b101b7c68f84c50157bb64d9a496535b3",
+    "sha12": "d00d1c7e23e8",
+    "gate_ok": true
+  },
+  "cand_e9": {
+    "valid": true,
+    "input_shape": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_shape": [
+      "batch",
+      7
+    ],
+    "opset": 17,
+    "input_mode": "grid_v3",
+    "size_bytes": 1103676,
+    "nodes": 18,
+    "params": 275055,
+    "smoke_latency_ms": 0.355,
+    "ops_sorted": [
+      "Add",
+      "Conv",
+      "Flatten",
+      "Gemm",
+      "Relu"
+    ],
+    "bad_ops": [],
+    "parity_maxdiff": 1.33514404296875e-05,
+    "sha256": "526e843d08f2de5992a83a205c34e209734980d30b61feec218c8ccec27cc14d",
+    "sha12": "526e843d08f2",
+    "gate_ok": true
+  }
+}

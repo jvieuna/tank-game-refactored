@@ -1,0 +1,17 @@
+{
+  "a": "v8_c_distill_u200",
+  "b": "teacher_crit_faithful(proxy)",
+  "a_sha12": "652e63f72cd3",
+  "b_sha12": "98dd93e21ce7",
+  "wins_a": 20,
+  "wins_b": 0,
+  "draws": 0,
+  "n": 20,
+  "wr_a": 1.0,
+  "wilson_lo": 0.8388698745050667,
+  "wilson_hi": 1.0,
+  "distinct_maps": 20,
+  "seed": 0,
+  "max_ticks": 120,
+  "wall_sec": 0.516
+}

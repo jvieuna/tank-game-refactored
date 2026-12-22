@@ -1,0 +1,17 @@
+{
+  "a": "tg__koth_probe_lock3",
+  "b": "tg__u1300",
+  "a_sha12": "783f9bdb4295",
+  "b_sha12": "b238cfa2a23b",
+  "wins_a": 14,
+  "wins_b": 6,
+  "draws": 0,
+  "n": 20,
+  "wr_a": 0.7,
+  "wilson_lo": 0.4810232237710206,
+  "wilson_hi": 0.854524726031006,
+  "distinct_maps": 20,
+  "seed": 2,
+  "max_ticks": 120,
+  "wall_sec": 0.681
+}

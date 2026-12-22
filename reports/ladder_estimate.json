@@ -1,0 +1,88 @@
+{
+  "candidate_count_unique_by_sha": 130,
+  "candidates_per_project": {
+    "tank-game": 96,
+    "tank-game-yolo": 22,
+    "tank-game-yolo2": 8,
+    "tank-game-yolo3": 4
+  },
+  "anchor_count": 4,
+  "anchors": [
+    {
+      "name": "residual_fusion_ppo",
+      "sha12": "347f10230af3",
+      "project": "tank-game"
+    },
+    {
+      "name": "v8_c_distill_u200",
+      "sha12": "652e63f72cd3",
+      "project": "tank-game"
+    },
+    {
+      "name": "ab3f_distill_bc",
+      "sha12": "d00d1c7e23e8",
+      "project": "tank-game"
+    },
+    {
+      "name": "SOTA",
+      "sha12": "9d99f6de3024",
+      "project": "tank-game-yolo"
+    }
+  ],
+  "stage1_pairs": 510,
+  "stage1_matches": 10200,
+  "stage1_wall_mean_sec": 1943,
+  "stage1_wall_120tick_sec": 8868,
+  "stage1_wall_mean_h": 0.54,
+  "stage1_wall_120tick_h": 2.46,
+  "stage2_scenarios": [
+    {
+      "pass_rate": 0.15,
+      "n_pass": 20,
+      "pairs": 190,
+      "matches": 19000,
+      "wall_mean_sec": 3619,
+      "wall_120tick_sec": 16518,
+      "wall_mean_h": 1.01,
+      "wall_120tick_h": 4.59
+    },
+    {
+      "pass_rate": 0.25,
+      "n_pass": 32,
+      "pairs": 496,
+      "matches": 49600,
+      "wall_mean_sec": 9448,
+      "wall_120tick_sec": 43121,
+      "wall_mean_h": 2.62,
+      "wall_120tick_h": 11.98
+    },
+    {
+      "pass_rate": 0.35,
+      "n_pass": 46,
+      "pairs": 1035,
+      "matches": 103500,
+      "wall_mean_sec": 19715,
+      "wall_120tick_sec": 89981,
+      "wall_mean_h": 5.48,
+      "wall_120tick_h": 24.99
+    },
+    {
+      "pass_rate": 0.5,
+      "n_pass": 65,
+      "pairs": 2080,
+      "matches": 208000,
+      "wall_mean_sec": 39620,
+      "wall_120tick_sec": 180831,
+      "wall_mean_h": 11.01,
+      "wall_120tick_h": 50.23
+    }
+  ],
+  "measured": {
+    "sec_per_match_mean": 0.1904825,
+    "sec_per_match_at_120ticks": 0.8693786757799398,
+    "fit": "wall = -0.03582 + 0.007543*ticks",
+    "trial_pairs": 6,
+    "trial_matches": 120,
+    "trial_wall_sec": 23.32
+  }
+}

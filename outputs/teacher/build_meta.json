@@ -1,0 +1,92 @@
+{
+  "teacher_combined": {
+    "valid": true,
+    "filename": "teacher_combined.onnx",
+    "file_size": 36626,
+    "size_bytes": 36626,
+    "sha256": "625957e9801601028f5aaead6273ebca74faf2bc42a17662641fd662b24921a1",
+    "opset": 17,
+    "opset_version": 17,
+    "input_mode": "grid_v3",
+    "batched": true,
+    "action_dim": 7,
+    "input_name": "obs",
+    "input_shape": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_name": "logits",
+    "output_shape": [
+      "batch",
+      7
+    ],
+    "graph_node_count": 451,
+    "parameter_count": 19,
+    "smoke_latency_ms": 0.439,
+    "model_path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\outputs\\teacher\\teacher_combined.onnx",
+    "torch_parameters": 0,
+    "profile_class": "TeacherCombined"
+  },
+  "teacher_crit_sniper": {
+    "valid": true,
+    "filename": "teacher_crit_sniper.onnx",
+    "file_size": 19565,
+    "size_bytes": 19565,
+    "sha256": "9c91ef34fe81c94283f1caaffc08f46f94364084141963212b240d7a19c92c18",
+    "opset": 17,
+    "opset_version": 17,
+    "input_mode": "grid_v3",
+    "batched": true,
+    "action_dim": 7,
+    "input_name": "obs",
+    "input_shape": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_name": "logits",
+    "output_shape": [
+      "batch",
+      7
+    ],
+    "graph_node_count": 250,
+    "parameter_count": 16,
+    "smoke_latency_ms": 0.225,
+    "model_path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\outputs\\teacher\\teacher_crit_sniper.onnx",
+    "torch_parameters": 0,
+    "profile_class": "TeacherCritSniper"
+  },
+  "teacher_home_camp": {
+    "valid": true,
+    "filename": "teacher_home_camp.onnx",
+    "file_size": 18610,
+    "size_bytes": 18610,
+    "sha256": "54a94c5ad49bed8baec24f46ba20c20fef44abaf679452cbd8c5a4e7351abd10",
+    "opset": 17,
+    "opset_version": 17,
+    "input_mode": "grid_v3",
+    "batched": true,
+    "action_dim": 7,
+    "input_name": "obs",
+    "input_shape": [
+      "batch",
+      22,
+      15,
+      15
+    ],
+    "output_name": "logits",
+    "output_shape": [
+      "batch",
+      7
+    ],
+    "graph_node_count": 242,
+    "parameter_count": 16,
+    "smoke_latency_ms": 0.218,
+    "model_path": "D:\\fs\\workspace\\projects\\ml_homework\\tank-game\\outputs\\teacher\\teacher_home_camp.onnx",
+    "torch_parameters": 0,
+    "profile_class": "TeacherHomeCamp"
+  }
+}

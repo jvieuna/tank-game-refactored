@@ -1,0 +1,8 @@
+# SSH 密码不进版本库
+.secret.json
+__pycache__/
+*.pyc
+
+# 运行日志/临时结果
+monitor/dashboard.log
+monitor/match_results.json

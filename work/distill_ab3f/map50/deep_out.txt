@@ -1,0 +1,42 @@
+bootstrap gap: {
+  "statistic": "mean(cross) - mean(within) on typed-Hamming; bootstrap resamples MAPS (not pairs), self-pairs from duplicate draws excluded",
+  "observed": 0.0012804716928592752,
+  "ci95": [
+    -0.0028718976773406805,
+    0.005780858940259967
+  ],
+  "boot_sd": 0.002194865260791758,
+  "n_boot": 5000,
+  "within_group_sd": 0.021601308439208097,
+  "frac_bootstrap_gap_below_observed": 0.5216,
+  "note": "CI width vs within-group sd quantifies how large a layout separation would have to be to be detectable with 50 maps"
+}
+
+spawn window:
+  spawn_window_r2_my {'mean_within': 0.26933774834437085, 'mean_cross': 0.2670531400966183, 'gap': -0.002284608247752562, 'p_one_sided': 0.4399120175964807}
+  spawn_window_r3_my {'mean_within': 0.37859845925125013, 'mean_cross': 0.37625291662558746, 'gap': -0.0023455426256626666, 'p_one_sided': 0.3775244951009798}
+  spawn_window_r2_op {'mean_within': 0.2652317880794702, 'mean_cross': 0.26170692431562, 'gap': -0.0035248637638501945, 'p_one_sided': 0.5276944611077784}
+  spawn_window_r3_op {'mean_within': 0.37400324368157856, 'mean_cross': 0.3706661408524763, 'gap': -0.0033371028291022675, 'p_one_sided': 0.4569086182763447}
+
+spawn openness (W vs L):
+  assault_dist_wall      W=2.26 L=2.15 p=0.3325
+  assault_open_r2        W=18.65 L=18.48 p=0.4380
+  assault_open_r3        W=31.09 L=30.85 p=0.6781
+  assault_open_r4        W=47.78 L=47.63 p=0.4570
+  sniper_dist_wall       W=2.17 L=2.15 p=0.8182
+  sniper_open_r2         W=18.65 L=18.37 p=0.2670
+  sniper_open_r3         W=31.17 L=30.74 p=0.3104
+  sniper_open_r4         W=47.65 L=47.59 p=0.7890
+
+supervised classifier: {
+  "model": "LogisticRegression(C=0.05, max_iter=2000) on one-hot 225 cells, LOO-CV",
+  "observed_auc": 0.4911433172302737,
+  "null_mean": 0.4462109500805153,
+  "null_sd": 0.1116645199213146,
+  "p_one_sided": 0.36063936063936064,
+  "n_perm": 1000,
+  "loo_accuracy": 0.46,
+  "majority_baseline": 0.54
+}
+
+MDS: classical MDS (PCoA), var explained by 2 axes = 0.159 -> saved work\distill_ab3f\map50\mds_wl.png

@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "ppo_v2_grid_objective",
+      "name": "PPO · 目标过程激励(线C)",
+      "host": "<SERVER>",
+      "port": 20002,
+      "user": "s2025213066",
+      "pid_file": "~/tankgo/runs/ppo_objective.pid",
+      "log_path": "~/tankgo/runs/ppo_objective.log",
+      "progress_regex": "\\[u(\\d+)/(\\d+)\\]",
+      "total_updates": null,
+      "note": "塑形+base_pressure .06/koth_hold .03/advance .15 治蹲坑"
+    },
+    {
+      "id": "ppo_v2_grid_balanced",
+      "name": "PPO · 对手分布去同质化(线D)",
+      "host": "<SERVER>",
+      "port": 20002,
+      "user": "s2025213066",
+      "pid_file": "~/tankgo/runs/ppo_balanced.pid",
+      "log_path": "~/tankgo/runs/ppo_balanced.log",
+      "progress_regex": "\\[u(\\d+)/(\\d+)\\]",
+      "total_updates": null,
+      "note": "验 M2c: 快照40轮/最多4个/selfplay_prob .10/pfsp 1.2"
+    }
+  ]
+}

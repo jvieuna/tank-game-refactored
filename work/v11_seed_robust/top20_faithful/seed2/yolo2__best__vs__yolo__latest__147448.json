@@ -1,0 +1,17 @@
+{
+  "a": "yolo2__best",
+  "b": "yolo__latest__147448",
+  "a_sha12": "d7dbe2f7a897",
+  "b_sha12": "147448f77922",
+  "wins_a": 10,
+  "wins_b": 8,
+  "draws": 2,
+  "n": 20,
+  "wr_a": 0.5,
+  "wilson_lo": 0.2992949144298199,
+  "wilson_hi": 0.7007050855701801,
+  "distinct_maps": 20,
+  "seed": 2,
+  "max_ticks": 120,
+  "wall_sec": 0.78
+}

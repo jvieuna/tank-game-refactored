@@ -1,0 +1,308 @@
+{
+  "schema": "V11Ln8-1-frozen-set-v1",
+  "task": "V11Ln8-1",
+  "purpose": "版本冻结 + 双向 + 固定外部基线评测面板：锁住模型 sha/路径，作为真相源指针（不复制权重），供本地只读对打复现。",
+  "frozen_at": "2026-12-22T15:05:00+08:00",
+  "frozen_by": "dev-coder-x",
+  "frozen_time_utc": "2026-12-22T07:05:00Z",
+  "criteria_locked": {
+    "mirrored_bo2": false,
+    "swap_sides": false,
+    "matches_per_pair": 20,
+    "seed": 0,
+    "max_ticks": 120,
+    "edge_rule": "Wilson 95% lower bound > 0.5, n>=20, direction winner->loser",
+    "weight": "win_rate = W / decided, decided = W + L (draws excluded)",
+    "source": "work/v10ln2_stage2c/scripts/build_weighted_graph.py + issues/V11Ln8-1-eval-panel-task.md"
+  },
+  "notes": [
+    "mixed_bc 与 tg__bc_best__68af96 逐字节相同（sha12=68af967ebcca），按 skill 去重纪律只保留一个节点 mixed_bc；别名关系在此记录。",
+    "冻结集 15 个本地可跑模型 = 任务指定的 mixed_bc/ab3f_distill_bc/v8_c_distill_u200 + 从 work/v10ln2_stage2c/weighted_analysis.json ranked_by_weighted_occupancy 取 Top15（去掉与 mixed_bc 同 sha 的别名 tg__bc_best__68af96，补入第16名 v8_c_distill_u200 凑足 15）。",
+    "教师 e8c466 与未来道具 75d79f / ddcfc0 为线上专属模型：全盘搜索服务器 ~/tankgo (480 个 onnx) 与本机 (655 个 onnx) 均无对应权重文件，仅记录 sha256 作为外部基线指针，本地双向对打无法覆盖——这是诚实缺口，见报告面②。",
+    "本机路径为 work/v11_eval_panel/models/ 下的只读副本（从服务器 ~/tankgo/ladder/models/ 拉取，源文件未改）；mixed_bc/ab3f/v8_c 用本机既有真相源路径。"
+  ],
+  "external_baselines_online_only": [
+    {
+      "role": "teacher_current",
+      "name": "teacher-squad (教师小队)",
+      "sha256": "e8c466b27e369b4e75956c2b3046022de3de94c1a36da9afed8480341ee16811",
+      "sha12": "e8c466b27e36",
+      "source_project": "线上教师小队 (<SERVER>:20150, team_id=teacher-squad)",
+      "server_path": null,
+      "local_path": null,
+      "weight_available": false,
+      "evidence": "data/replay/diag_teacher/*.json 的 away_model_sha256；reports/V10Ln5-线上克制环.md",
+      "note": "线上-only sha；服务器与本机均无该权重的 onnx 文件，无法纳入本地双向对打。本地有近似代理 teacher_crit_faithful.onnx (sha12=98dd93e21ce7)，非同一权重。"
+    },
+    {
+      "role": "future_item_v21",
+      "name": "未来道具研究所 (team-4726c4a081)",
+      "sha256": "75d79f980cc26c73f030c15791b30372f8ff22b1eca9e53836d53d26251c453a",
+      "sha12": "75d79f980cc2",
+      "source_project": "线上未来道具研究所 (assault_v21.onnx / sniper_v21.onnx)",
+      "server_path": null,
+      "local_path": null,
+      "weight_available": false,
+      "evidence": "reports/2026-12-22-V10Ln4-补样本裁决.md §对手核对；work/v10ln5/out/pairs.tsv",
+      "note": "线上-only sha；本地无权重。Ln4 线上 50 场 B融10.0%/A 6.0% 均显著低于该基线。"
+    },
+    {
+      "role": "future_item_older",
+      "name": "未来道具研究所 (旧 sha)",
+      "sha256": "ddcfc0990d7ba6b63d05bb263f73cb29d956fcd58edcbed91385f62b7ddb62d4",
+      "sha12": "ddcfc0990d7b",
+      "source_project": "线上未来道具研究所 (前一个 sha)",
+      "server_path": null,
+      "local_path": null,
+      "weight_available": false,
+      "evidence": "reports/V10Ln5-线上克制环.md §同账号两个 sha 完全不同",
+      "note": "线上-only sha；与 75d79f 同为未来道具账号但权重不同（胜率 0.965 vs 0.893）。"
+    }
+  ],
+  "frozen_models": [
+    {
+      "name": "mixed_bc",
+      "aliases": ["tg__bc_best__68af96"],
+      "source_project": "tank-game / v10ln1 mixed BC",
+      "sha256": "68af967ebccad36d15a83b3650c8a906dac31746834aa6a1781d69a9c9c6346a",
+      "sha12": "68af967ebcca",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__68af96.onnx",
+      "local_path": "tank-game/work/v10ln1/outputs/v10ln1_mixed_bc.onnx",
+      "local_copy": "tank-game/work/v11_eval_panel/models/mixed_bc.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 1,
+      "weighted_occupancy": 32.025,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__cand_best",
+      "source_project": "tank-game / ladder / 公开天梯候选最佳",
+      "sha256": "9b14e450ebe005e95ada6c6673bfb2fd7886d4445d98dfe780568ab1d03cf995",
+      "sha12": "9b14e450ebe0",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__cand_best.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__cand_best.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 3,
+      "weighted_occupancy": 31.384,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "ab3f_distill_bc",
+      "source_project": "tank-game / distill_ab3f",
+      "sha256": "69597231b61e5db4c2c6d0cfdf9dda35f869fd7805e4615e0257657f0bb7e383",
+      "sha12": "69597231b61e",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/ab3f_distill_bc.onnx",
+      "local_path": "tank-game/work/distill_ab3f/outputs/ab3f_distill_bc.onnx",
+      "local_copy": "tank-game/work/v11_eval_panel/models/ab3f_distill_bc.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 4,
+      "weighted_occupancy": 29.092,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__cand_e9",
+      "source_project": "tank-game / ladder",
+      "sha256": "526e843d08f2de5992a83a205c34e209734980d30b61feec218c8ccec27cc14d",
+      "sha12": "526e843d08f2",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__cand_e9.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__cand_e9.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 5,
+      "weighted_occupancy": 27.957,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "ab3f_distill_bc__d00d1c",
+      "source_project": "tank-game / ladder",
+      "sha256": "d00d1c7e23e856f6dd2de25438bbed4b101b7c68f84c50157bb64d9a496535b3",
+      "sha12": "d00d1c7e23e8",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/ab3f_distill_bc__d00d1c.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/ab3f_distill_bc__d00d1c.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 6,
+      "weighted_occupancy": 26.647,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__bc_best__299285",
+      "source_project": "tank-game / ladder",
+      "sha256": "2992852d27d9d4dba9a921c3dbbb48842db6e08f1106fc81128c9af0c298e11d",
+      "sha12": "2992852d27d9",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__299285.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__bc_best__299285.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 7,
+      "weighted_occupancy": 26.174,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__cand_e3",
+      "source_project": "tank-game / ladder",
+      "sha256": "7eae9d782d47094e4ede765c33347f32f6f8d06aa291c0b233012b20cdcf2355",
+      "sha12": "7eae9d782d47",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__cand_e3.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__cand_e3.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 8,
+      "weighted_occupancy": 26.078,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__bc_best__01b3e0",
+      "source_project": "tank-game / ladder",
+      "sha256": "01b3e04a894124becbdc3b91a7e20b561808638993a1f9b5a697465119f9e715",
+      "sha12": "01b3e04a8941",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__01b3e0.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__bc_best__01b3e0.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 9,
+      "weighted_occupancy": 19.987,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__bc_best__f31180",
+      "source_project": "tank-game / ladder",
+      "sha256": "f311806301891adecb07aebf0bed169f713d5d309d19d0d16e19857ae772c216",
+      "sha12": "f31180630189",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__f31180.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__bc_best__f31180.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 10,
+      "weighted_occupancy": 19.538,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__bc_best__2276e7",
+      "source_project": "tank-game / ladder",
+      "sha256": "2276e768b8a38d90326298337f929266c458503ed873aeecc9cf2d8920d99338",
+      "sha12": "2276e768b8a3",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__2276e7.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__bc_best__2276e7.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 11,
+      "weighted_occupancy": 19.491,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__bc_best",
+      "source_project": "tank-game / ladder",
+      "sha256": "ceaf47fbf467652fe0fc029f12a2be3c8bee145ad704c8ca38e89ce4a8916c1e",
+      "sha12": "ceaf47fbf467",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__bc_best.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__bc_best.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 12,
+      "weighted_occupancy": 15.342,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__bc_best__dca1f2",
+      "source_project": "tank-game / ladder",
+      "sha256": "dca1f2c69d9c28d70b219fda3772cf15bcda91cba18c9b78ec2920c3c765c88f",
+      "sha12": "dca1f2c69d9c",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__dca1f2.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__bc_best__dca1f2.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 13,
+      "weighted_occupancy": 13.930,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__bc_best__f50099",
+      "source_project": "tank-game / ladder",
+      "sha256": "f50099d049d6ecd0e2b625c173822b0d955b80193b5b3b17def352793595a5bc",
+      "sha12": "f50099d049d6",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__bc_best__f50099.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__bc_best__f50099.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 14,
+      "weighted_occupancy": 13.208,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "tg__best__28cc37",
+      "source_project": "tank-game / ladder",
+      "sha256": "28cc376bec1d78e0a4b07763467e25491d489785858f2dbc5c35a1791149a0d7",
+      "sha12": "28cc376bec1d",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/tg__best__28cc37.onnx",
+      "local_path": "tank-game/work/v11_eval_panel/models/tg__best__28cc37.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 15,
+      "weighted_occupancy": 13.152,
+      "in_ring": false,
+      "sha_verified": true
+    },
+    {
+      "name": "v8_c_distill_u200",
+      "source_project": "tank-game / distill c / v8",
+      "sha256": "652e63f72cd3f9d924dbb9bcbbc4d7f331d322e1ccebeb004e132000da030332",
+      "sha12": "652e63f72cd3",
+      "server_path": "/home/s2025213066/tankgo/ladder/models/v8_c_distill_u200.onnx",
+      "local_path": "tank-game/outputs/v8_c_distill_u200.onnx",
+      "local_copy": "tank-game/work/v11_eval_panel/models/v8_c_distill_u200.onnx",
+      "frozen_at": "2026-12-22T15:05:00+08:00",
+      "occupancy_rank": 17,
+      "weighted_occupancy": 12.714,
+      "in_ring": true,
+      "sha_verified": true,
+      "note": "任务指定的我方必含模型；在 Top15 去别名后补入（本体排名 17）。本机既有真相源路径为 outputs/v8_c_distill_u200.onnx。"
+    }
+  ],
+  "historical_snapshots_for_face2": [
+    {
+      "name": "residual_fusion_ppo",
+      "sha12": "347f10230af3",
+      "source": "MODELS.md §一 当前定版（2026-12-18 线上 56.0%）",
+      "local_path": "tank-game/outputs/residual_fusion_ppo.onnx"
+    },
+    {
+      "name": "residual_fusion",
+      "sha12": "576ad0f61557",
+      "source": "MODELS.md §二（shield 阶段退化模型）",
+      "local_path": "tank-game/outputs/residual_fusion.onnx"
+    },
+    {
+      "name": "rule_rush",
+      "sha12": "babf989b6193",
+      "source": "MODELS.md §二 L4 最强单规则（线上 40%）",
+      "local_path": "tank-game/outputs/rule_rush.onnx"
+    },
+    {
+      "name": "rule_based",
+      "sha12": "0c7ca227d31e",
+      "source": "MODELS.md §二（rule_rush 同源）",
+      "local_path": "tank-game/outputs/rule_based.onnx"
+    },
+    {
+      "name": "rule_sniper_suppress",
+      "sha12": "fe2a2a395a99",
+      "source": "MODELS.md §二 L4 最强单规则本地 93%",
+      "local_path": "tank-game/outputs/rule_sniper_suppress.onnx"
+    },
+    {
+      "name": "residual_transformer_ppo",
+      "sha12": "f29d0a81fdfe",
+      "source": "MODELS.md §二 L5（transformer 残差头，未上线）",
+      "local_path": "tank-game/outputs/residual_transformer_ppo.onnx"
+    },
+    {
+      "name": "teacher_crit_faithful",
+      "sha12": "98dd93e21ce7",
+      "source": "本机教师代理（非线上 e8c466 本体）",
+      "local_path": "tank-game/outputs/teacher/teacher_crit_faithful.onnx"
+    }
+  ]
+}

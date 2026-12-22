@@ -1,0 +1,1684 @@
+{
+  "features": {
+    "n_frames": {
+      "mean_W": 38.43478260869565,
+      "mean_L": 36.74074074074074,
+      "median_W": 35.0,
+      "median_L": 35.0,
+      "U": 328.5,
+      "p": 0.7330649252148738
+    },
+    "ticks": {
+      "mean_W": 37.43478260869565,
+      "mean_L": 35.74074074074074,
+      "median_W": 34.0,
+      "median_L": 34.0,
+      "U": 328.5,
+      "p": 0.7330649252148738
+    },
+    "arena_tick": {
+      "mean_W": 37.43478260869565,
+      "mean_L": 35.74074074074074,
+      "median_W": 34.0,
+      "median_L": 34.0,
+      "U": 328.5,
+      "p": 0.7330649252148738
+    },
+    "n_events": {
+      "mean_W": 19.304347826086957,
+      "mean_L": 21.074074074074073,
+      "median_W": 19.0,
+      "median_L": 20.0,
+      "U": 265.5,
+      "p": 0.3853729291402461
+    },
+    "n_pickups": {
+      "mean_W": 0.0,
+      "mean_L": 0.0,
+      "median_W": 0.0,
+      "median_L": 0.0,
+      "U": 310.5,
+      "p": NaN
+    },
+    "koth_ticks_len": {
+      "mean_W": 2.0,
+      "mean_L": 2.0,
+      "median_W": 2.0,
+      "median_L": 2.0,
+      "U": 310.5,
+      "p": NaN
+    }
+  },
+  "per_match": [
+    {
+      "i": 1,
+      "res": "L",
+      "n_frames": 29,
+      "ticks": 28,
+      "max_ticks": 120,
+      "arena_tick": 28,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 22,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 12,
+        "a": 7,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（橙方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 2,
+      "res": "L",
+      "n_frames": 27,
+      "ticks": 26,
+      "max_ticks": 120,
+      "arena_tick": 26,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 19,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 9,
+        "教师小队": 7,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 3,
+      "res": "L",
+      "n_frames": 32,
+      "ticks": 31,
+      "max_ticks": 120,
+      "arena_tick": 31,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 17,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 9,
+        "a": 5,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 4,
+      "res": "L",
+      "n_frames": 36,
+      "ticks": 35,
+      "max_ticks": 120,
+      "arena_tick": 35,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 17,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 12,
+        "教师小队": 2,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 5,
+      "res": "W",
+      "n_frames": 35,
+      "ticks": 34,
+      "max_ticks": 120,
+      "arena_tick": 34,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 20,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 7,
+        "a": 9,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 6,
+      "res": "L",
+      "n_frames": 38,
+      "ticks": 37,
+      "max_ticks": 120,
+      "arena_tick": 37,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 12,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 6,
+        "教师小队": 3,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 7,
+      "res": "W",
+      "n_frames": 34,
+      "ticks": 33,
+      "max_ticks": 120,
+      "arena_tick": 33,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 21,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 8,
+        "教师小队": 9,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "a（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 8,
+      "res": "L",
+      "n_frames": 33,
+      "ticks": 32,
+      "max_ticks": 120,
+      "arena_tick": 32,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 24,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 10,
+        "a": 11,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 9,
+      "res": "W",
+      "n_frames": 31,
+      "ticks": 30,
+      "max_ticks": 120,
+      "arena_tick": 30,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 15,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 6,
+        "a": 6,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 10,
+      "res": "L",
+      "n_frames": 26,
+      "ticks": 25,
+      "max_ticks": 120,
+      "arena_tick": 25,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 17,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 8,
+        "a": 6,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（橙方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 11,
+      "res": "L",
+      "n_frames": 48,
+      "ticks": 47,
+      "max_ticks": 120,
+      "arena_tick": 47,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 26,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 12,
+        "a": 8,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 2,
+        "危险毒圈收缩至第  环（安全区 [..]）": 1,
+        "教师小队（橙方）中心据点占领胜利（ 回合，+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 12,
+      "res": "L",
+      "n_frames": 57,
+      "ticks": 56,
+      "max_ticks": 120,
+      "arena_tick": 56,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 37,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 21,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 2,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 3,
+        "危险毒圈收缩至第  环（安全区 [..]）": 2,
+        "a": 7,
+        "教师小队（绿方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 13,
+      "res": "W",
+      "n_frames": 31,
+      "ticks": 30,
+      "max_ticks": 120,
+      "arena_tick": 30,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 13,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 6,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "教师小队": 3,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 14,
+      "res": "L",
+      "n_frames": 17,
+      "ticks": 16,
+      "max_ticks": 120,
+      "arena_tick": 16,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 11,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 7,
+        "a": 2,
+        "教师小队（绿方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 15,
+      "res": "L",
+      "n_frames": 42,
+      "ticks": 41,
+      "max_ticks": 120,
+      "arena_tick": 41,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 16,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 6,
+        "教师小队": 7,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 16,
+      "res": "W",
+      "n_frames": 38,
+      "ticks": 37,
+      "max_ticks": 120,
+      "arena_tick": 37,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 22,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 9,
+        "a": 9,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 17,
+      "res": "W",
+      "n_frames": 29,
+      "ticks": 28,
+      "max_ticks": 120,
+      "arena_tick": 28,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 16,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 6,
+        "教师小队": 6,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 18,
+      "res": "L",
+      "n_frames": 25,
+      "ticks": 24,
+      "max_ticks": 120,
+      "arena_tick": 24,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 10,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 4,
+        "教师小队": 4,
+        "教师小队（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 19,
+      "res": "L",
+      "n_frames": 34,
+      "ticks": 33,
+      "max_ticks": 120,
+      "arena_tick": 33,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 19,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 11,
+        "a": 5,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 20,
+      "res": "L",
+      "n_frames": 27,
+      "ticks": 26,
+      "max_ticks": 120,
+      "arena_tick": 26,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 13,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 7,
+        "a": 3,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 21,
+      "res": "L",
+      "n_frames": 32,
+      "ticks": 31,
+      "max_ticks": 120,
+      "arena_tick": 31,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 20,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 9,
+        "a": 8,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（橙方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 22,
+      "res": "L",
+      "n_frames": 35,
+      "ticks": 34,
+      "max_ticks": 120,
+      "arena_tick": 34,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 22,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 11,
+        "教师小队": 8,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 23,
+      "res": "W",
+      "n_frames": 38,
+      "ticks": 37,
+      "max_ticks": 120,
+      "arena_tick": 37,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 16,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 9,
+        "教师小队": 4,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 24,
+      "res": "W",
+      "n_frames": 44,
+      "ticks": 43,
+      "max_ticks": 120,
+      "arena_tick": 43,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 18,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 9,
+        "教师小队": 4,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 2,
+        "a（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 25,
+      "res": "W",
+      "n_frames": 41,
+      "ticks": 40,
+      "max_ticks": 120,
+      "arena_tick": 40,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 19,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 8,
+        "a": 7,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 26,
+      "res": "L",
+      "n_frames": 43,
+      "ticks": 42,
+      "max_ticks": 120,
+      "arena_tick": 42,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 27,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 14,
+        "教师小队": 8,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "危险毒圈收缩至第  环（安全区 [..]）": 1,
+        "教师小队（橙方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 27,
+      "res": "W",
+      "n_frames": 46,
+      "ticks": 45,
+      "max_ticks": 120,
+      "arena_tick": 45,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 31,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 8,
+        "教师小队": 16,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 3,
+        "危险毒圈收缩至第  环（安全区 [..]）": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 28,
+      "res": "W",
+      "n_frames": 33,
+      "ticks": 32,
+      "max_ticks": 120,
+      "arena_tick": 32,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 19,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 9,
+        "a": 7,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 29,
+      "res": "W",
+      "n_frames": 37,
+      "ticks": 36,
+      "max_ticks": 120,
+      "arena_tick": 36,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 21,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 9,
+        "教师小队": 8,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 30,
+      "res": "L",
+      "n_frames": 37,
+      "ticks": 36,
+      "max_ticks": 120,
+      "arena_tick": 36,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 20,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 13,
+        "a": 4,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 31,
+      "res": "W",
+      "n_frames": 48,
+      "ticks": 47,
+      "max_ticks": 120,
+      "arena_tick": 47,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 17,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 10,
+        "教师小队": 3,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "a（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 32,
+      "res": "W",
+      "n_frames": 89,
+      "ticks": 88,
+      "max_ticks": 120,
+      "arena_tick": 88,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 40,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 7,
+        "教师小队": 19,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 2,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 5,
+        "危险毒圈收缩至第  环（安全区 [..]）": 5,
+        "a（绿方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 33,
+      "res": "L",
+      "n_frames": 29,
+      "ticks": 28,
+      "max_ticks": 120,
+      "arena_tick": 28,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 21,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 13,
+        "a": 5,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 34,
+      "res": "W",
+      "n_frames": 35,
+      "ticks": 34,
+      "max_ticks": 120,
+      "arena_tick": 34,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 7,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 4,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 35,
+      "res": "W",
+      "n_frames": 35,
+      "ticks": 34,
+      "max_ticks": 120,
+      "arena_tick": 34,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 15,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 4,
+        "a": 8,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 36,
+      "res": "W",
+      "n_frames": 37,
+      "ticks": 36,
+      "max_ticks": 120,
+      "arena_tick": 36,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 20,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 12,
+        "教师小队": 5,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 37,
+      "res": "L",
+      "n_frames": 55,
+      "ticks": 54,
+      "max_ticks": 120,
+      "arena_tick": 54,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 20,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 10,
+        "a": 4,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 2,
+        "危险毒圈收缩至第  环（安全区 [..]）": 1,
+        "教师小队（橙方）中心据点占领胜利（ 回合，+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 38,
+      "res": "L",
+      "n_frames": 45,
+      "ticks": 44,
+      "max_ticks": 120,
+      "arena_tick": 44,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 31,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 9,
+        "教师小队": 15,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 3,
+        "危险毒圈收缩至第  环（安全区 [..]）": 1,
+        "教师小队（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 39,
+      "res": "W",
+      "n_frames": 31,
+      "ticks": 30,
+      "max_ticks": 120,
+      "arena_tick": 30,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 12,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 7,
+        "教师小队": 2,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 40,
+      "res": "L",
+      "n_frames": 47,
+      "ticks": 46,
+      "max_ticks": 120,
+      "arena_tick": 46,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 30,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 15,
+        "教师小队": 10,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "危险毒圈收缩至第  环（安全区 [..]）": 1,
+        "教师小队（橙方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 41,
+      "res": "W",
+      "n_frames": 34,
+      "ticks": 33,
+      "max_ticks": 120,
+      "arena_tick": 33,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 19,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 10,
+        "a": 5,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 42,
+      "res": "L",
+      "n_frames": 44,
+      "ticks": 43,
+      "max_ticks": 120,
+      "arena_tick": 43,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 25,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 11,
+        "a": 11,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 43,
+      "res": "W",
+      "n_frames": 27,
+      "ticks": 26,
+      "max_ticks": 120,
+      "arena_tick": 26,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 17,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 8,
+        "教师小队": 6,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 44,
+      "res": "W",
+      "n_frames": 40,
+      "ticks": 39,
+      "max_ticks": 120,
+      "arena_tick": 39,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 24,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 10,
+        "a": 10,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 45,
+      "res": "L",
+      "n_frames": 26,
+      "ticks": 25,
+      "max_ticks": 120,
+      "arena_tick": 25,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 13,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 7,
+        "a": 3,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（橙方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 46,
+      "res": "L",
+      "n_frames": 53,
+      "ticks": 52,
+      "max_ticks": 120,
+      "arena_tick": 52,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 38,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 18,
+        "教师小队": 13,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 3,
+        "危险毒圈收缩至第  环（安全区 [..]）": 1,
+        "教师小队（橙方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 47,
+      "res": "L",
+      "n_frames": 32,
+      "ticks": 31,
+      "max_ticks": 120,
+      "arena_tick": 31,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 12,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 7,
+        "a": 2,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "教师小队（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 48,
+      "res": "W",
+      "n_frames": 29,
+      "ticks": 28,
+      "max_ticks": 120,
+      "arena_tick": 28,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 15,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "教师小队": 6,
+        "a": 6,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "a（橙方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 49,
+      "res": "W",
+      "n_frames": 42,
+      "ticks": 41,
+      "max_ticks": 120,
+      "arena_tick": 41,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 27,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 7,
+        "教师小队": 13,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 3,
+        "危险毒圈收缩至第  环（安全区 [..]）": 1,
+        "a（绿方）攻占敌方基地获胜（+ 分）": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    },
+    {
+      "i": 50,
+      "res": "L",
+      "n_frames": 43,
+      "ticks": 42,
+      "max_ticks": 120,
+      "arena_tick": 42,
+      "koth_controller": null,
+      "koth_ticks_len": 2,
+      "n_pickups": 0,
+      "hazard_ring": 0,
+      "base_capture": [
+        0,
+        0
+      ],
+      "n_events": 30,
+      "event_kinds": {
+        "a vs 教师小队": 1,
+        "a": 11,
+        "教师小队": 11,
+        "中心维修补给箱已空投至 (, )（+ HP & 瞬间装填，持续  回合）": 1,
+        "检测到重复僵局状态（≥ 次），毒圈收缩加速 + 回合": 4,
+        "危险毒圈收缩至第  环（安全区 [..]）": 1,
+        "教师小队（橙方）全歼对手获胜": 1
+      },
+      "teacher_actions": [
+        "guard",
+        "guard"
+      ],
+      "my_actions": [
+        "guard",
+        "guard"
+      ]
+    }
+  ]
+}

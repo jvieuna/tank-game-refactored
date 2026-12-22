@@ -1,0 +1,17 @@
+{
+  "a": "tg__bc_best__6315a7",
+  "b": "tg__cand_e9",
+  "a_sha12": "6315a7bde2f0",
+  "b_sha12": "526e843d08f2",
+  "wins_a": 6,
+  "wins_b": 13,
+  "draws": 1,
+  "n": 20,
+  "wr_a": 0.3,
+  "wilson_lo": 0.14547527396899385,
+  "wilson_hi": 0.5189767762289793,
+  "distinct_maps": 20,
+  "seed": 1,
+  "max_ticks": 120,
+  "wall_sec": 0.89
+}

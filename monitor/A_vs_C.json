@@ -1,0 +1,37 @@
+[
+ {
+  "my": 0,
+  "opp": 47,
+  "win": false,
+  "draw": false,
+  "reason": "wipeout"
+ },
+ {
+  "my": 0,
+  "opp": 47,
+  "win": false,
+  "draw": false,
+  "reason": "wipeout"
+ },
+ {
+  "my": 40,
+  "opp": 40,
+  "win": false,
+  "draw": true,
+  "reason": "mutual_wipeout"
+ },
+ {
+  "my": 0,
+  "opp": 47,
+  "win": false,
+  "draw": false,
+  "reason": "wipeout"
+ },
+ {
+  "my": 40,
+  "opp": 40,
+  "win": false,
+  "draw": true,
+  "reason": "mutual_wipeout"
+ }
+]

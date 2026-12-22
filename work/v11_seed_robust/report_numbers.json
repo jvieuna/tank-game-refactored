@@ -1,0 +1,1065 @@
+{
+  "criteria": {
+    "n_gate": 20,
+    "wilson_lo": 0.5,
+    "wilson_hi": 0.5,
+    "jaccard_stable": 0.6,
+    "triangle_overlap_stable": 0.5,
+    "min_seeds_with_cycle": 2
+  },
+  "per_seed": {
+    "0": {
+      "n_pairs": 2080,
+      "n_games": 41600,
+      "n_models": 65,
+      "n_edges": 811,
+      "n_indecisive": 1269,
+      "n_big_scc": 1,
+      "big_scc_sizes": [
+        65
+      ],
+      "max_cycle": 65,
+      "max_scc_size": 65,
+      "max_scc_members": [
+        "SOTA",
+        "residual_fusion_ppo",
+        "tg__bc_best__1be674",
+        "tg__bc_best__2de87c",
+        "tg__bc_best__42fc25",
+        "tg__bc_best__5088a5",
+        "tg__bc_best__76dea2",
+        "tg__bc_best__8422ab",
+        "tg__bc_best__c02271",
+        "tg__bc_best__c20e4b",
+        "tg__bc_best__d1f269",
+        "tg__bc_best__d22d8f",
+        "tg__bc_best__e79ef4",
+        "tg__bc_best__f65bc9",
+        "tg__engagement_align_strong",
+        "tg__iso_sniper_only_assault",
+        "tg__koth_probe_fragile",
+        "tg__koth_probe_gr3",
+        "tg__koth_probe_gr5",
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_o5l3",
+        "tg__koth_probe_orbit5",
+        "tg__latest__01fd0e",
+        "tg__t4_A_prod",
+        "tg__t4_B_ag_off",
+        "tg__t4_C_ag_off_sg_on",
+        "tg__t4_F_ag_off_noband",
+        "tg__t5_E_both_noband",
+        "tg__t6_C_assault_only",
+        "tg__t7_E_threat_bothstrict",
+        "tg__t7_F_assault_bothstrict",
+        "tg__t8_D_w260",
+        "tg__t_0d6bcb26_conformer_u200_ppo",
+        "tg__tc_D_valuegate_w260",
+        "tg__teacher_home_camp",
+        "tg__u1000",
+        "tg__u1100",
+        "tg__u1200",
+        "tg__u1300",
+        "tg__u1400",
+        "tg__u1500",
+        "tg__u300",
+        "tg__u400",
+        "tg__u500",
+        "tg__u600",
+        "tg__u700",
+        "tg__u800",
+        "tg__u900",
+        "tg__v8l3-1_trinity_merge",
+        "tg__v8l3-2_distill_sniperhold",
+        "tg__v8l3-3_distill_koth_fill_dead",
+        "tg__v9l1-1_puct_ppo",
+        "v8_c_distill_u200",
+        "yolo2__best",
+        "yolo2__best__680d48",
+        "yolo__bc_best",
+        "yolo__best",
+        "yolo__best__912164",
+        "yolo__best__cf15f9",
+        "yolo__best__f4f675",
+        "yolo__best__f54124",
+        "yolo__latest__147448",
+        "yolo__latest__86368c",
+        "yolo__latest__afa8c7",
+        "yolo__latest__fd9433"
+      ],
+      "n_triangles": 153,
+      "wr_a_median": 0.4,
+      "wr_a_min": 0.0,
+      "wr_a_max": 1.0,
+      "pairs_with_draws": 953,
+      "total_draws": 2690,
+      "tri_edge_weight_min": 0.0,
+      "tri_edge_weight_median": 0.8,
+      "tri_edge_weight_max": 1.0,
+      "edge_weight_min": 0.0,
+      "edge_weight_median": 0.8421052631578947,
+      "edge_weight_max": 1.0,
+      "n_edges_weight_lt_0_7": 27,
+      "n_edges_weight_lt_0_6": 19
+    },
+    "1": {
+      "n_pairs": 2080,
+      "n_games": 41600,
+      "n_models": 65,
+      "n_edges": 794,
+      "n_indecisive": 1286,
+      "n_big_scc": 1,
+      "big_scc_sizes": [
+        65
+      ],
+      "max_cycle": 65,
+      "max_scc_size": 65,
+      "max_scc_members": [
+        "SOTA",
+        "residual_fusion_ppo",
+        "tg__bc_best__1be674",
+        "tg__bc_best__2de87c",
+        "tg__bc_best__42fc25",
+        "tg__bc_best__5088a5",
+        "tg__bc_best__76dea2",
+        "tg__bc_best__8422ab",
+        "tg__bc_best__c02271",
+        "tg__bc_best__c20e4b",
+        "tg__bc_best__d1f269",
+        "tg__bc_best__d22d8f",
+        "tg__bc_best__e79ef4",
+        "tg__bc_best__f65bc9",
+        "tg__engagement_align_strong",
+        "tg__iso_sniper_only_assault",
+        "tg__koth_probe_fragile",
+        "tg__koth_probe_gr3",
+        "tg__koth_probe_gr5",
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_o5l3",
+        "tg__koth_probe_orbit5",
+        "tg__latest__01fd0e",
+        "tg__t4_A_prod",
+        "tg__t4_B_ag_off",
+        "tg__t4_C_ag_off_sg_on",
+        "tg__t4_F_ag_off_noband",
+        "tg__t5_E_both_noband",
+        "tg__t6_C_assault_only",
+        "tg__t7_E_threat_bothstrict",
+        "tg__t7_F_assault_bothstrict",
+        "tg__t8_D_w260",
+        "tg__t_0d6bcb26_conformer_u200_ppo",
+        "tg__tc_D_valuegate_w260",
+        "tg__teacher_home_camp",
+        "tg__u1000",
+        "tg__u1100",
+        "tg__u1200",
+        "tg__u1300",
+        "tg__u1400",
+        "tg__u1500",
+        "tg__u300",
+        "tg__u400",
+        "tg__u500",
+        "tg__u600",
+        "tg__u700",
+        "tg__u800",
+        "tg__u900",
+        "tg__v8l3-1_trinity_merge",
+        "tg__v8l3-2_distill_sniperhold",
+        "tg__v8l3-3_distill_koth_fill_dead",
+        "tg__v9l1-1_puct_ppo",
+        "v8_c_distill_u200",
+        "yolo2__best",
+        "yolo2__best__680d48",
+        "yolo__bc_best",
+        "yolo__best",
+        "yolo__best__912164",
+        "yolo__best__cf15f9",
+        "yolo__best__f4f675",
+        "yolo__best__f54124",
+        "yolo__latest__147448",
+        "yolo__latest__86368c",
+        "yolo__latest__afa8c7",
+        "yolo__latest__fd9433"
+      ],
+      "n_triangles": 153,
+      "wr_a_median": 0.4,
+      "wr_a_min": 0.0,
+      "wr_a_max": 1.0,
+      "pairs_with_draws": 953,
+      "total_draws": 2717,
+      "tri_edge_weight_min": 0.0,
+      "tri_edge_weight_median": 0.8,
+      "tri_edge_weight_max": 1.0,
+      "edge_weight_min": 0.0,
+      "edge_weight_median": 0.8,
+      "edge_weight_max": 1.0,
+      "n_edges_weight_lt_0_7": 28,
+      "n_edges_weight_lt_0_6": 21
+    },
+    "2": {
+      "n_pairs": 2080,
+      "n_games": 41600,
+      "n_models": 65,
+      "n_edges": 777,
+      "n_indecisive": 1303,
+      "n_big_scc": 1,
+      "big_scc_sizes": [
+        58
+      ],
+      "max_cycle": 58,
+      "max_scc_size": 58,
+      "max_scc_members": [
+        "residual_fusion_ppo",
+        "tg__bc_best__1be674",
+        "tg__bc_best__2de87c",
+        "tg__bc_best__42fc25",
+        "tg__bc_best__76dea2",
+        "tg__bc_best__8422ab",
+        "tg__bc_best__c02271",
+        "tg__bc_best__c20e4b",
+        "tg__bc_best__d1f269",
+        "tg__bc_best__d22d8f",
+        "tg__bc_best__e79ef4",
+        "tg__bc_best__f65bc9",
+        "tg__engagement_align_strong",
+        "tg__iso_sniper_only_assault",
+        "tg__koth_probe_fragile",
+        "tg__koth_probe_gr3",
+        "tg__koth_probe_gr5",
+        "tg__koth_probe_lock3",
+        "tg__koth_probe_o5l3",
+        "tg__koth_probe_orbit5",
+        "tg__latest__01fd0e",
+        "tg__t4_A_prod",
+        "tg__t4_B_ag_off",
+        "tg__t4_C_ag_off_sg_on",
+        "tg__t4_F_ag_off_noband",
+        "tg__t5_E_both_noband",
+        "tg__t6_C_assault_only",
+        "tg__t7_E_threat_bothstrict",
+        "tg__t7_F_assault_bothstrict",
+        "tg__t8_D_w260",
+        "tg__t_0d6bcb26_conformer_u200_ppo",
+        "tg__tc_D_valuegate_w260",
+        "tg__teacher_home_camp",
+        "tg__u1000",
+        "tg__u1100",
+        "tg__u1200",
+        "tg__u1300",
+        "tg__u1400",
+        "tg__u1500",
+        "tg__u300",
+        "tg__u400",
+        "tg__u500",
+        "tg__u600",
+        "tg__u700",
+        "tg__u800",
+        "tg__u900",
+        "tg__v8l3-1_trinity_merge",
+        "tg__v8l3-2_distill_sniperhold",
+        "tg__v9l1-1_puct_ppo",
+        "yolo2__best",
+        "yolo2__best__680d48",
+        "yolo__bc_best",
+        "yolo__best",
+        "yolo__best__912164",
+        "yolo__best__f4f675",
+        "yolo__best__f54124",
+        "yolo__latest__afa8c7",
+        "yolo__latest__fd9433"
+      ],
+      "n_triangles": 142,
+      "wr_a_median": 0.4,
+      "wr_a_min": 0.0,
+      "wr_a_max": 1.0,
+      "pairs_with_draws": 927,
+      "total_draws": 2664,
+      "tri_edge_weight_min": 0.0,
+      "tri_edge_weight_median": 0.8,
+      "tri_edge_weight_max": 1.0,
+      "edge_weight_min": 0.0,
+      "edge_weight_median": 0.8421052631578947,
+      "edge_weight_max": 1.0,
+      "n_edges_weight_lt_0_7": 29,
+      "n_edges_weight_lt_0_6": 21
+    }
+  },
+  "cross": {
+    "max_scc_jaccard_0_1": 1.0,
+    "max_scc_jaccard_0_2": 0.8923076923076924,
+    "max_scc_jaccard_1_2": 0.8923076923076924,
+    "triangle_overlap_0_1": 0.8545454545454545,
+    "triangle_overlap_0_2": 0.6761363636363636,
+    "triangle_overlap_1_2": 0.7771084337349398,
+    "edge_jaccard_0_1": 0.9221556886227545,
+    "edge_jaccard_0_2": 0.8551401869158879,
+    "edge_jaccard_1_2": 0.8996372430471584,
+    "common_ring_members": [
+      "residual_fusion_ppo",
+      "tg__bc_best__1be674",
+      "tg__bc_best__2de87c",
+      "tg__bc_best__42fc25",
+      "tg__bc_best__76dea2",
+      "tg__bc_best__8422ab",
+      "tg__bc_best__c02271",
+      "tg__bc_best__c20e4b",
+      "tg__bc_best__d1f269",
+      "tg__bc_best__d22d8f",
+      "tg__bc_best__e79ef4",
+      "tg__bc_best__f65bc9",
+      "tg__engagement_align_strong",
+      "tg__iso_sniper_only_assault",
+      "tg__koth_probe_fragile",
+      "tg__koth_probe_gr3",
+      "tg__koth_probe_gr5",
+      "tg__koth_probe_lock3",
+      "tg__koth_probe_o5l3",
+      "tg__koth_probe_orbit5",
+      "tg__latest__01fd0e",
+      "tg__t4_A_prod",
+      "tg__t4_B_ag_off",
+      "tg__t4_C_ag_off_sg_on",
+      "tg__t4_F_ag_off_noband",
+      "tg__t5_E_both_noband",
+      "tg__t6_C_assault_only",
+      "tg__t7_E_threat_bothstrict",
+      "tg__t7_F_assault_bothstrict",
+      "tg__t8_D_w260",
+      "tg__t_0d6bcb26_conformer_u200_ppo",
+      "tg__tc_D_valuegate_w260",
+      "tg__teacher_home_camp",
+      "tg__u1000",
+      "tg__u1100",
+      "tg__u1200",
+      "tg__u1300",
+      "tg__u1400",
+      "tg__u1500",
+      "tg__u300",
+      "tg__u400",
+      "tg__u500",
+      "tg__u600",
+      "tg__u700",
+      "tg__u800",
+      "tg__u900",
+      "tg__v8l3-1_trinity_merge",
+      "tg__v8l3-2_distill_sniperhold",
+      "tg__v9l1-1_puct_ppo",
+      "yolo2__best",
+      "yolo2__best__680d48",
+      "yolo__bc_best",
+      "yolo__best",
+      "yolo__best__912164",
+      "yolo__best__f4f675",
+      "yolo__best__f54124",
+      "yolo__latest__afa8c7",
+      "yolo__latest__fd9433"
+    ],
+    "n_common_ring_members": 58,
+    "common_member_occ_in_ring": {
+      "0": {
+        "residual_fusion_ppo": 0.0625,
+        "tg__bc_best__1be674": 0.109375,
+        "tg__bc_best__2de87c": 0.046875,
+        "tg__bc_best__42fc25": 0.25,
+        "tg__bc_best__76dea2": 0.265625,
+        "tg__bc_best__8422ab": 0.046875,
+        "tg__bc_best__c02271": 0.046875,
+        "tg__bc_best__c20e4b": 0.09375,
+        "tg__bc_best__d1f269": 0.0625,
+        "tg__bc_best__d22d8f": 0.1875,
+        "tg__bc_best__e79ef4": 0.015625,
+        "tg__bc_best__f65bc9": 0.109375,
+        "tg__engagement_align_strong": 0.0625,
+        "tg__iso_sniper_only_assault": 0.015625,
+        "tg__koth_probe_fragile": 0.046875,
+        "tg__koth_probe_gr3": 0.140625,
+        "tg__koth_probe_gr5": 0.25,
+        "tg__koth_probe_lock3": 0.328125,
+        "tg__koth_probe_o5l3": 0.140625,
+        "tg__koth_probe_orbit5": 0.28125,
+        "tg__latest__01fd0e": 0.09375,
+        "tg__t4_A_prod": 0.046875,
+        "tg__t4_B_ag_off": 0.0625,
+        "tg__t4_C_ag_off_sg_on": 0.078125,
+        "tg__t4_F_ag_off_noband": 0.109375,
+        "tg__t5_E_both_noband": 0.109375,
+        "tg__t6_C_assault_only": 0.109375,
+        "tg__t7_E_threat_bothstrict": 0.109375,
+        "tg__t7_F_assault_bothstrict": 0.140625,
+        "tg__t8_D_w260": 0.0625,
+        "tg__t_0d6bcb26_conformer_u200_ppo": 0.078125,
+        "tg__tc_D_valuegate_w260": 0.078125,
+        "tg__teacher_home_camp": 0.046875,
+        "tg__u1000": 0.203125,
+        "tg__u1100": 0.21875,
+        "tg__u1200": 0.296875,
+        "tg__u1300": 0.296875,
+        "tg__u1400": 0.328125,
+        "tg__u1500": 0.34375,
+        "tg__u300": 0.21875,
+        "tg__u400": 0.203125,
+        "tg__u500": 0.234375,
+        "tg__u600": 0.21875,
+        "tg__u700": 0.25,
+        "tg__u800": 0.265625,
+        "tg__u900": 0.296875,
+        "tg__v8l3-1_trinity_merge": 0.328125,
+        "tg__v8l3-2_distill_sniperhold": 0.015625,
+        "tg__v9l1-1_puct_ppo": 0.171875,
+        "yolo2__best": 0.375,
+        "yolo2__best__680d48": 0.0625,
+        "yolo__bc_best": 0.09375,
+        "yolo__best": 0.453125,
+        "yolo__best__912164": 0.484375,
+        "yolo__best__f4f675": 0.0625,
+        "yolo__best__f54124": 0.203125,
+        "yolo__latest__afa8c7": 0.4375,
+        "yolo__latest__fd9433": 0.328125
+      },
+      "1": {
+        "residual_fusion_ppo": 0.0625,
+        "tg__bc_best__1be674": 0.109375,
+        "tg__bc_best__2de87c": 0.0625,
+        "tg__bc_best__42fc25": 0.234375,
+        "tg__bc_best__76dea2": 0.234375,
+        "tg__bc_best__8422ab": 0.046875,
+        "tg__bc_best__c02271": 0.0625,
+        "tg__bc_best__c20e4b": 0.0625,
+        "tg__bc_best__d1f269": 0.0625,
+        "tg__bc_best__d22d8f": 0.171875,
+        "tg__bc_best__e79ef4": 0.015625,
+        "tg__bc_best__f65bc9": 0.109375,
+        "tg__engagement_align_strong": 0.0625,
+        "tg__iso_sniper_only_assault": 0.015625,
+        "tg__koth_probe_fragile": 0.046875,
+        "tg__koth_probe_gr3": 0.125,
+        "tg__koth_probe_gr5": 0.21875,
+        "tg__koth_probe_lock3": 0.359375,
+        "tg__koth_probe_o5l3": 0.15625,
+        "tg__koth_probe_orbit5": 0.25,
+        "tg__latest__01fd0e": 0.09375,
+        "tg__t4_A_prod": 0.046875,
+        "tg__t4_B_ag_off": 0.0625,
+        "tg__t4_C_ag_off_sg_on": 0.078125,
+        "tg__t4_F_ag_off_noband": 0.109375,
+        "tg__t5_E_both_noband": 0.109375,
+        "tg__t6_C_assault_only": 0.109375,
+        "tg__t7_E_threat_bothstrict": 0.109375,
+        "tg__t7_F_assault_bothstrict": 0.140625,
+        "tg__t8_D_w260": 0.0625,
+        "tg__t_0d6bcb26_conformer_u200_ppo": 0.078125,
+        "tg__tc_D_valuegate_w260": 0.078125,
+        "tg__teacher_home_camp": 0.046875,
+        "tg__u1000": 0.203125,
+        "tg__u1100": 0.203125,
+        "tg__u1200": 0.296875,
+        "tg__u1300": 0.296875,
+        "tg__u1400": 0.3125,
+        "tg__u1500": 0.34375,
+        "tg__u300": 0.21875,
+        "tg__u400": 0.203125,
+        "tg__u500": 0.25,
+        "tg__u600": 0.203125,
+        "tg__u700": 0.25,
+        "tg__u800": 0.234375,
+        "tg__u900": 0.296875,
+        "tg__v8l3-1_trinity_merge": 0.375,
+        "tg__v8l3-2_distill_sniperhold": 0.03125,
+        "tg__v9l1-1_puct_ppo": 0.171875,
+        "yolo2__best": 0.375,
+        "yolo2__best__680d48": 0.0625,
+        "yolo__bc_best": 0.09375,
+        "yolo__best": 0.4375,
+        "yolo__best__912164": 0.5,
+        "yolo__best__f4f675": 0.03125,
+        "yolo__best__f54124": 0.234375,
+        "yolo__latest__afa8c7": 0.4375,
+        "yolo__latest__fd9433": 0.328125
+      },
+      "2": {
+        "residual_fusion_ppo": 0.07017543859649122,
+        "tg__bc_best__1be674": 0.14035087719298245,
+        "tg__bc_best__2de87c": 0.05263157894736842,
+        "tg__bc_best__42fc25": 0.22807017543859648,
+        "tg__bc_best__76dea2": 0.24561403508771928,
+        "tg__bc_best__8422ab": 0.03508771929824561,
+        "tg__bc_best__c02271": 0.05263157894736842,
+        "tg__bc_best__c20e4b": 0.07017543859649122,
+        "tg__bc_best__d1f269": 0.07017543859649122,
+        "tg__bc_best__d22d8f": 0.17543859649122806,
+        "tg__bc_best__e79ef4": 0.017543859649122806,
+        "tg__bc_best__f65bc9": 0.08771929824561403,
+        "tg__engagement_align_strong": 0.07017543859649122,
+        "tg__iso_sniper_only_assault": 0.03508771929824561,
+        "tg__koth_probe_fragile": 0.05263157894736842,
+        "tg__koth_probe_gr3": 0.12280701754385964,
+        "tg__koth_probe_gr5": 0.15789473684210525,
+        "tg__koth_probe_lock3": 0.40350877192982454,
+        "tg__koth_probe_o5l3": 0.15789473684210525,
+        "tg__koth_probe_orbit5": 0.17543859649122806,
+        "tg__latest__01fd0e": 0.10526315789473684,
+        "tg__t4_A_prod": 0.08771929824561403,
+        "tg__t4_B_ag_off": 0.10526315789473684,
+        "tg__t4_C_ag_off_sg_on": 0.12280701754385964,
+        "tg__t4_F_ag_off_noband": 0.12280701754385964,
+        "tg__t5_E_both_noband": 0.12280701754385964,
+        "tg__t6_C_assault_only": 0.14035087719298245,
+        "tg__t7_E_threat_bothstrict": 0.14035087719298245,
+        "tg__t7_F_assault_bothstrict": 0.19298245614035087,
+        "tg__t8_D_w260": 0.08771929824561403,
+        "tg__t_0d6bcb26_conformer_u200_ppo": 0.08771929824561403,
+        "tg__tc_D_valuegate_w260": 0.10526315789473684,
+        "tg__teacher_home_camp": 0.05263157894736842,
+        "tg__u1000": 0.22807017543859648,
+        "tg__u1100": 0.22807017543859648,
+        "tg__u1200": 0.3157894736842105,
+        "tg__u1300": 0.3333333333333333,
+        "tg__u1400": 0.3508771929824561,
+        "tg__u1500": 0.38596491228070173,
+        "tg__u300": 0.24561403508771928,
+        "tg__u400": 0.21052631578947367,
+        "tg__u500": 0.2631578947368421,
+        "tg__u600": 0.24561403508771928,
+        "tg__u700": 0.2631578947368421,
+        "tg__u800": 0.24561403508771928,
+        "tg__u900": 0.3157894736842105,
+        "tg__v8l3-1_trinity_merge": 0.40350877192982454,
+        "tg__v8l3-2_distill_sniperhold": 0.05263157894736842,
+        "tg__v9l1-1_puct_ppo": 0.17543859649122806,
+        "yolo2__best": 0.45614035087719296,
+        "yolo2__best__680d48": 0.07017543859649122,
+        "yolo__bc_best": 0.08771929824561403,
+        "yolo__best": 0.49122807017543857,
+        "yolo__best__912164": 0.543859649122807,
+        "yolo__best__f4f675": 0.05263157894736842,
+        "yolo__best__f54124": 0.21052631578947367,
+        "yolo__latest__afa8c7": 0.49122807017543857,
+        "yolo__latest__fd9433": 0.3333333333333333
+      }
+    },
+    "common_member_occ_var": {
+      "residual_fusion_ppo": {
+        "values": [
+          0.0625,
+          0.0625,
+          0.07017543859649122
+        ],
+        "spread": 0.007675438596491224,
+        "mean": 0.06505847953216375
+      },
+      "tg__bc_best__1be674": {
+        "values": [
+          0.109375,
+          0.109375,
+          0.14035087719298245
+        ],
+        "spread": 0.03097587719298245,
+        "mean": 0.11970029239766082
+      },
+      "tg__bc_best__2de87c": {
+        "values": [
+          0.046875,
+          0.0625,
+          0.05263157894736842
+        ],
+        "spread": 0.015625,
+        "mean": 0.05400219298245614
+      },
+      "tg__bc_best__42fc25": {
+        "values": [
+          0.25,
+          0.234375,
+          0.22807017543859648
+        ],
+        "spread": 0.02192982456140352,
+        "mean": 0.23748172514619884
+      },
+      "tg__bc_best__76dea2": {
+        "values": [
+          0.265625,
+          0.234375,
+          0.24561403508771928
+        ],
+        "spread": 0.03125,
+        "mean": 0.24853801169590642
+      },
+      "tg__bc_best__8422ab": {
+        "values": [
+          0.046875,
+          0.046875,
+          0.03508771929824561
+        ],
+        "spread": 0.011787280701754388,
+        "mean": 0.04294590643274854
+      },
+      "tg__bc_best__c02271": {
+        "values": [
+          0.046875,
+          0.0625,
+          0.05263157894736842
+        ],
+        "spread": 0.015625,
+        "mean": 0.05400219298245614
+      },
+      "tg__bc_best__c20e4b": {
+        "values": [
+          0.09375,
+          0.0625,
+          0.07017543859649122
+        ],
+        "spread": 0.03125,
+        "mean": 0.0754751461988304
+      },
+      "tg__bc_best__d1f269": {
+        "values": [
+          0.0625,
+          0.0625,
+          0.07017543859649122
+        ],
+        "spread": 0.007675438596491224,
+        "mean": 0.06505847953216375
+      },
+      "tg__bc_best__d22d8f": {
+        "values": [
+          0.1875,
+          0.171875,
+          0.17543859649122806
+        ],
+        "spread": 0.015625,
+        "mean": 0.17827119883040934
+      },
+      "tg__bc_best__e79ef4": {
+        "values": [
+          0.015625,
+          0.015625,
+          0.017543859649122806
+        ],
+        "spread": 0.001918859649122806,
+        "mean": 0.016264619883040937
+      },
+      "tg__bc_best__f65bc9": {
+        "values": [
+          0.109375,
+          0.109375,
+          0.08771929824561403
+        ],
+        "spread": 0.02165570175438597,
+        "mean": 0.10215643274853801
+      },
+      "tg__engagement_align_strong": {
+        "values": [
+          0.0625,
+          0.0625,
+          0.07017543859649122
+        ],
+        "spread": 0.007675438596491224,
+        "mean": 0.06505847953216375
+      },
+      "tg__iso_sniper_only_assault": {
+        "values": [
+          0.015625,
+          0.015625,
+          0.03508771929824561
+        ],
+        "spread": 0.019462719298245612,
+        "mean": 0.022112573099415205
+      },
+      "tg__koth_probe_fragile": {
+        "values": [
+          0.046875,
+          0.046875,
+          0.05263157894736842
+        ],
+        "spread": 0.005756578947368418,
+        "mean": 0.048793859649122806
+      },
+      "tg__koth_probe_gr3": {
+        "values": [
+          0.140625,
+          0.125,
+          0.12280701754385964
+        ],
+        "spread": 0.017817982456140358,
+        "mean": 0.12947733918128654
+      },
+      "tg__koth_probe_gr5": {
+        "values": [
+          0.25,
+          0.21875,
+          0.15789473684210525
+        ],
+        "spread": 0.09210526315789475,
+        "mean": 0.20888157894736845
+      },
+      "tg__koth_probe_lock3": {
+        "values": [
+          0.328125,
+          0.359375,
+          0.40350877192982454
+        ],
+        "spread": 0.07538377192982454,
+        "mean": 0.3636695906432748
+      },
+      "tg__koth_probe_o5l3": {
+        "values": [
+          0.140625,
+          0.15625,
+          0.15789473684210525
+        ],
+        "spread": 0.017269736842105254,
+        "mean": 0.15158991228070176
+      },
+      "tg__koth_probe_orbit5": {
+        "values": [
+          0.28125,
+          0.25,
+          0.17543859649122806
+        ],
+        "spread": 0.10581140350877194,
+        "mean": 0.23556286549707603
+      },
+      "tg__latest__01fd0e": {
+        "values": [
+          0.09375,
+          0.09375,
+          0.10526315789473684
+        ],
+        "spread": 0.011513157894736836,
+        "mean": 0.09758771929824561
+      },
+      "tg__t4_A_prod": {
+        "values": [
+          0.046875,
+          0.046875,
+          0.08771929824561403
+        ],
+        "spread": 0.04084429824561403,
+        "mean": 0.06048976608187134
+      },
+      "tg__t4_B_ag_off": {
+        "values": [
+          0.0625,
+          0.0625,
+          0.10526315789473684
+        ],
+        "spread": 0.042763157894736836,
+        "mean": 0.07675438596491228
+      },
+      "tg__t4_C_ag_off_sg_on": {
+        "values": [
+          0.078125,
+          0.078125,
+          0.12280701754385964
+        ],
+        "spread": 0.04468201754385964,
+        "mean": 0.09301900584795321
+      },
+      "tg__t4_F_ag_off_noband": {
+        "values": [
+          0.109375,
+          0.109375,
+          0.12280701754385964
+        ],
+        "spread": 0.013432017543859642,
+        "mean": 0.11385233918128655
+      },
+      "tg__t5_E_both_noband": {
+        "values": [
+          0.109375,
+          0.109375,
+          0.12280701754385964
+        ],
+        "spread": 0.013432017543859642,
+        "mean": 0.11385233918128655
+      },
+      "tg__t6_C_assault_only": {
+        "values": [
+          0.109375,
+          0.109375,
+          0.14035087719298245
+        ],
+        "spread": 0.03097587719298245,
+        "mean": 0.11970029239766082
+      },
+      "tg__t7_E_threat_bothstrict": {
+        "values": [
+          0.109375,
+          0.109375,
+          0.14035087719298245
+        ],
+        "spread": 0.03097587719298245,
+        "mean": 0.11970029239766082
+      },
+      "tg__t7_F_assault_bothstrict": {
+        "values": [
+          0.140625,
+          0.140625,
+          0.19298245614035087
+        ],
+        "spread": 0.052357456140350866,
+        "mean": 0.15807748538011696
+      },
+      "tg__t8_D_w260": {
+        "values": [
+          0.0625,
+          0.0625,
+          0.08771929824561403
+        ],
+        "spread": 0.02521929824561403,
+        "mean": 0.07090643274853801
+      },
+      "tg__t_0d6bcb26_conformer_u200_ppo": {
+        "values": [
+          0.078125,
+          0.078125,
+          0.08771929824561403
+        ],
+        "spread": 0.00959429824561403,
+        "mean": 0.08132309941520467
+      },
+      "tg__tc_D_valuegate_w260": {
+        "values": [
+          0.078125,
+          0.078125,
+          0.10526315789473684
+        ],
+        "spread": 0.027138157894736836,
+        "mean": 0.08717105263157894
+      },
+      "tg__teacher_home_camp": {
+        "values": [
+          0.046875,
+          0.046875,
+          0.05263157894736842
+        ],
+        "spread": 0.005756578947368418,
+        "mean": 0.048793859649122806
+      },
+      "tg__u1000": {
+        "values": [
+          0.203125,
+          0.203125,
+          0.22807017543859648
+        ],
+        "spread": 0.02494517543859648,
+        "mean": 0.21144005847953218
+      },
+      "tg__u1100": {
+        "values": [
+          0.21875,
+          0.203125,
+          0.22807017543859648
+        ],
+        "spread": 0.02494517543859648,
+        "mean": 0.21664839181286552
+      },
+      "tg__u1200": {
+        "values": [
+          0.296875,
+          0.296875,
+          0.3157894736842105
+        ],
+        "spread": 0.01891447368421051,
+        "mean": 0.3031798245614035
+      },
+      "tg__u1300": {
+        "values": [
+          0.296875,
+          0.296875,
+          0.3333333333333333
+        ],
+        "spread": 0.036458333333333315,
+        "mean": 0.30902777777777773
+      },
+      "tg__u1400": {
+        "values": [
+          0.328125,
+          0.3125,
+          0.3508771929824561
+        ],
+        "spread": 0.03837719298245612,
+        "mean": 0.33050073099415206
+      },
+      "tg__u1500": {
+        "values": [
+          0.34375,
+          0.34375,
+          0.38596491228070173
+        ],
+        "spread": 0.04221491228070173,
+        "mean": 0.35782163742690054
+      },
+      "tg__u300": {
+        "values": [
+          0.21875,
+          0.21875,
+          0.24561403508771928
+        ],
+        "spread": 0.026864035087719285,
+        "mean": 0.2277046783625731
+      },
+      "tg__u400": {
+        "values": [
+          0.203125,
+          0.203125,
+          0.21052631578947367
+        ],
+        "spread": 0.0074013157894736725,
+        "mean": 0.20559210526315788
+      },
+      "tg__u500": {
+        "values": [
+          0.234375,
+          0.25,
+          0.2631578947368421
+        ],
+        "spread": 0.02878289473684209,
+        "mean": 0.24917763157894735
+      },
+      "tg__u600": {
+        "values": [
+          0.21875,
+          0.203125,
+          0.24561403508771928
+        ],
+        "spread": 0.042489035087719285,
+        "mean": 0.22249634502923976
+      },
+      "tg__u700": {
+        "values": [
+          0.25,
+          0.25,
+          0.2631578947368421
+        ],
+        "spread": 0.01315789473684209,
+        "mean": 0.25438596491228066
+      },
+      "tg__u800": {
+        "values": [
+          0.265625,
+          0.234375,
+          0.24561403508771928
+        ],
+        "spread": 0.03125,
+        "mean": 0.24853801169590642
+      },
+      "tg__u900": {
+        "values": [
+          0.296875,
+          0.296875,
+          0.3157894736842105
+        ],
+        "spread": 0.01891447368421051,
+        "mean": 0.3031798245614035
+      },
+      "tg__v8l3-1_trinity_merge": {
+        "values": [
+          0.328125,
+          0.375,
+          0.40350877192982454
+        ],
+        "spread": 0.07538377192982454,
+        "mean": 0.3688779239766082
+      },
+      "tg__v8l3-2_distill_sniperhold": {
+        "values": [
+          0.015625,
+          0.03125,
+          0.05263157894736842
+        ],
+        "spread": 0.03700657894736842,
+        "mean": 0.033168859649122806
+      },
+      "tg__v9l1-1_puct_ppo": {
+        "values": [
+          0.171875,
+          0.171875,
+          0.17543859649122806
+        ],
+        "spread": 0.0035635964912280604,
+        "mean": 0.17306286549707603
+      },
+      "yolo2__best": {
+        "values": [
+          0.375,
+          0.375,
+          0.45614035087719296
+        ],
+        "spread": 0.08114035087719296,
+        "mean": 0.40204678362573104
+      },
+      "yolo2__best__680d48": {
+        "values": [
+          0.0625,
+          0.0625,
+          0.07017543859649122
+        ],
+        "spread": 0.007675438596491224,
+        "mean": 0.06505847953216375
+      },
+      "yolo__bc_best": {
+        "values": [
+          0.09375,
+          0.09375,
+          0.08771929824561403
+        ],
+        "spread": 0.00603070175438597,
+        "mean": 0.09173976608187134
+      },
+      "yolo__best": {
+        "values": [
+          0.453125,
+          0.4375,
+          0.49122807017543857
+        ],
+        "spread": 0.05372807017543857,
+        "mean": 0.4606176900584795
+      },
+      "yolo__best__912164": {
+        "values": [
+          0.484375,
+          0.5,
+          0.543859649122807
+        ],
+        "spread": 0.05948464912280704,
+        "mean": 0.5094115497076023
+      },
+      "yolo__best__f4f675": {
+        "values": [
+          0.0625,
+          0.03125,
+          0.05263157894736842
+        ],
+        "spread": 0.03125,
+        "mean": 0.048793859649122806
+      },
+      "yolo__best__f54124": {
+        "values": [
+          0.203125,
+          0.234375,
+          0.21052631578947367
+        ],
+        "spread": 0.03125,
+        "mean": 0.21600877192982457
+      },
+      "yolo__latest__afa8c7": {
+        "values": [
+          0.4375,
+          0.4375,
+          0.49122807017543857
+        ],
+        "spread": 0.05372807017543857,
+        "mean": 0.4554093567251462
+      },
+      "yolo__latest__fd9433": {
+        "values": [
+          0.328125,
+          0.328125,
+          0.3333333333333333
+        ],
+        "spread": 0.005208333333333315,
+        "mean": 0.3298611111111111
+      }
+    }
+  }
+}

@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F5F7">
+  <title>TankGo · AI 坦克对抗赛场</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/vendor/three/three.module.js",
+        "three/addons/": "/vendor/three/addons/"
+      }
+    }
+  </script>
+</head>
+<body data-env="student">
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#top" id="brand-home" aria-label="TankGo 首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="3"/><path d="M9 12h6M12 3v3M7 18v2M17 18v2"/></svg>
+          </span>
+          <span class="brand-text">
+            <strong class="brand-title">TankGo</strong>
+            <span class="brand-subtitle" id="brand-subtitle">AI 坦克对抗赛场</span>
+          </span>
+        </a>
+
+        <nav class="segmented-control" aria-label="环境切换">
+          <button type="button" class="segment-btn is-active" id="env-student-btn" data-env-target="student">学生赛场</button>
+          <button type="button" class="segment-btn" id="env-teacher-btn" data-env-target="teacher">教师工作台</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button type="button" class="icon-btn" id="open-spec-btn" title="ONNX 模型规范" aria-label="查看 ONNX 模型规范">
+            <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2"/><path d="M10 9.2v4.3M10 6.5h.01"/></svg>
+          </button>
+
+          <div class="account-chip" id="topbar-student-chip" hidden>
+            <span class="team-avatar" id="topbar-student-avatar">T</span>
+            <span class="account-chip-name" id="topbar-student-name">队伍名称</span>
+            <span class="account-chip-elo tabular" id="topbar-student-meta">1200</span>
+            <button type="button" class="btn btn-ghost btn-sm" id="topbar-student-logout">退出</button>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-sm" id="topbar-student-auth-btn">登录 / 注册</button>
+
+          <button type="button" class="btn btn-secondary btn-sm" id="topbar-teacher-logout-btn" hidden>退出教师</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-container" id="top">
+      <!-- ==================== 学生比赛环境 (默认视图) ==================== -->
+      <div id="student-view" class="view-section">
+        <section class="page-header">
+          <div class="page-header-copy">
+            <h1 class="page-title">学生竞赛赛场</h1>
+            <p class="page-subtitle">上传 ONNX 深度学习策略模型，自由切换多场 3D 实时对决并角逐天梯排名。</p>
+          </div>
+          <div class="header-actions">
+            <button type="button" class="btn btn-secondary" id="hero-upload-btn">
+              <svg viewBox="0 0 20 20"><path d="M10 13V4m0 0-3 3m3-3 3 3M4 13v3h12v-3"/></svg>
+              <span>上传 ONNX 模型</span>
+            </button>
+            <button type="button" class="btn btn-primary" id="hero-challenge-btn">
+              <svg viewBox="0 0 20 20"><path d="m7 4 9 6-9 6z"/></svg>
+              <span>发起实时对决</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="stats-grid" aria-label="赛场概览">
+          <article class="stat-card">
+            <div class="stat-label">
+              <span>实时对决</span>
+              <i class="live-dot is-idle" id="stat-live-dot"></i>
+            </div>
+            <div class="stat-value tabular" id="stat-live-matches">0</div>
+            <div class="stat-meta" id="stat-live-note">支持多场并发观战</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-label"><span>就绪队伍</span></div>
+            <div class="stat-value tabular" id="stat-ready-teams">0</div>
+            <div class="stat-meta" id="stat-teams-note">共 0 支参赛队伍</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-label"><span>已结算对局</span></div>
+            <div class="stat-value tabular" id="stat-completed-matches">0</div>
+            <div class="stat-meta" id="stat-completed-sub">Glicko-2 天梯自动结算</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-label"><span>当前赛季</span></div>
+            <div class="stat-value tabular" id="stat-season">S1</div>
+            <div class="stat-meta" id="stat-queue-note">ONNX 推理引擎在线</div>
+          </article>
+        </section>
+
+        <!-- 实时对决切换条 (并发后台对局 + 自由选择观战) -->
+        <section class="live-strip" aria-label="实时对决列表">
+          <div class="live-strip-header">
+            <div class="live-strip-title">
+              <span>实时对决</span>
+              <span class="badge badge-neutral" id="live-count-badge">0 场进行中</span>
+            </div>
+            <span class="card-subtitle">点击任意场次即可切换至 3D 主视角观战，未选中的场次将在后台持续推进并自动结算。</span>
+          </div>
+
+          <div class="replay-banner" id="replay-banner" hidden>
+            <span id="replay-banner-text">正在回放历史对局</span>
+            <button type="button" class="btn btn-secondary btn-sm" id="exit-replay-btn">返回实时观战</button>
+          </div>
+
+          <div class="live-match-list" id="live-match-list"></div>
+
+          <div class="card empty-state empty-state-compact" id="live-strip-empty">
+            <strong>当前暂无进行中的实时对局</strong>
+            <p>登录学生队伍并上传 ONNX 模型后，即可向教师小队或任意已就绪对手发起实时挑战。</p>
+          </div>
+        </section>
+
+        <!-- 3D 实时战术舞台 + 阵容/战报 -->
+        <section class="arena-grid" id="arena-section" aria-label="3D 实时赛场">
+          <div class="arena-stage-card">
+            <div class="arena-stage" id="game-board" role="application" aria-label="TankGo 3D 实时战场">
+              <canvas id="arena-canvas" aria-label="3D 坦克对战画面"></canvas>
+
+              <div class="arena-hud-top">
+                <div class="match-status-row">
+                  <div class="match-status-left">
+                    <span class="hud-live-pill" id="live-pill">待开赛</span>
+                    <span class="mono" id="match-id">MATCH —</span>
+                  </div>
+                  <div class="match-status-right tabular">
+                    <span id="match-seed">SEED —</span>
+                    <span id="match-clock">00:00</span>
+                  </div>
+                </div>
+
+                <div class="scoreboard">
+                  <div class="score-team team-green" id="home-score-block">
+                    <span class="team-dot"></span>
+                    <div class="score-team-info">
+                      <strong id="home-team-name">绿方待命</strong>
+                      <small id="home-team-model">等待对局启动</small>
+                    </div>
+                  </div>
+
+                  <div class="score-center tabular">
+                    <div class="score-numbers">
+                      <strong id="home-score">0</strong>
+                      <span>:</span>
+                      <strong id="away-score">0</strong>
+                    </div>
+                    <small class="score-turn">回合 <b id="tick-counter">00</b> / <span id="tick-total">120</span></small>
+                  </div>
+
+                  <div class="score-team team-orange" id="away-score-block">
+                    <div class="score-team-info">
+                      <strong id="away-team-name">橙方待命</strong>
+                      <small id="away-team-model">等待对局启动</small>
+                    </div>
+                    <span class="team-dot"></span>
+                  </div>
+                </div>
+
+                <div class="arena-v2-strip" id="arena-v2-status" hidden>
+                  <span class="v2-hud-pill" id="hud-koth-pill" hidden></span>
+                  <span class="v2-hud-pill is-danger" id="hud-hazard-pill" hidden></span>
+                  <span class="v2-hud-pill is-warning" id="hud-hq-pill" hidden></span>
+                </div>
+              </div>
+
+              <div class="kill-banner" id="kill-banner" role="status" aria-live="polite" hidden></div>
+
+              <div class="scene-toolbar">
+                <button type="button" class="scene-tool-btn" id="toggle-tactical-overlay" aria-pressed="false" title="切换 3D 战术射程与危险射界叠层">
+                  <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="6.5"/><path d="M10 2v3M10 15v3M2 10h3M15 10h3"/></svg>
+                  <span>战术叠层: 射程/射界</span>
+                </button>
+                <button type="button" class="scene-reset" id="reset-camera" title="复位 3D 视角" aria-label="复位 3D 视角">
+                  <svg viewBox="0 0 20 20"><path d="M4.5 8.5a6 6 0 1 1 1.7 5.7M4.5 4.5v4h4"/></svg>
+                </button>
+              </div>
+
+              <div class="scene-loading" id="scene-loading">
+                <span class="loading-spinner"></span>
+                <span>正在加载 3D 战场</span>
+              </div>
+
+              <div class="scene-fallback" id="scene-fallback" hidden>
+                当前浏览器不支持 WebGL 3D 渲染
+              </div>
+
+              <div class="arena-hud-bottom">
+                <div class="board-legend">
+                  <span class="legend-item"><i class="legend-swatch is-green"></i>绿方</span>
+                  <span class="legend-item"><i class="legend-swatch is-orange"></i>橙方</span>
+                  <span class="legend-item"><i class="legend-swatch is-wall"></i>钢墙</span>
+                  <span class="legend-item"><i class="legend-swatch is-brick"></i>砖墙</span>
+                  <span class="legend-item"><i class="legend-swatch is-water"></i>水域</span>
+                </div>
+
+                <div class="replay-controls" id="replay-controls" hidden>
+                  <button type="button" class="btn btn-sm tabular" id="replay-prev-btn" title="后退 1 回合 (←)">-1T</button>
+                  <button type="button" class="btn btn-sm" id="replay-play-btn" title="播放 / 暂停 (Space)">暂停</button>
+                  <button type="button" class="btn btn-sm tabular" id="replay-next-btn" title="前进 1 回合 (→)">+1T</button>
+                  <div class="replay-scrubber-wrap">
+                    <div class="replay-markers" id="replay-markers" aria-hidden="true"></div>
+                    <input type="range" class="replay-scrubber" id="replay-scrubber" min="0" max="0" value="0" aria-label="回放进度">
+                  </div>
+                  <button type="button" class="btn btn-sm tabular" id="replay-speed-btn" title="切换回放倍速 (0.5x / 1x / 2x / 4x)">1x</button>
+                </div>
+
+                <span class="tick-readout tabular" id="tick-readout">等待对局开始</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="arena-aside-card">
+            <div class="aside-section-head">
+              <h3>本场阵容</h3>
+              <span class="mono" id="aside-round">STANDBY</span>
+            </div>
+            <div class="roster-list" id="roster">
+              <div class="empty-state empty-state-compact">
+                <small>选择或发起对局后显示双方单位状态</small>
+              </div>
+            </div>
+
+            <div class="aside-divider"></div>
+
+            <div class="aside-section-head">
+              <h3>实时战报</h3>
+              <span class="tabular" id="event-count">0 条</span>
+            </div>
+            <div class="event-feed" id="event-list">
+              <div class="empty-state empty-state-compact">
+                <small>开赛后实时记录击毁与得分事件</small>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <!-- 赛后战术复盘与模型诊断 (V2.0 Telemetry Card) -->
+        <section class="card breakdown-card" id="tactical-breakdown-card" aria-label="赛后战术复盘与模型诊断" hidden>
+          <div class="card-header">
+            <div class="card-header-copy">
+              <h2 class="card-title">赛后战术复盘与模型诊断</h2>
+              <p class="card-subtitle" id="breakdown-subtitle">双方双兵种战斗输出、行为健康度与 ONNX 推理延迟分析</p>
+            </div>
+            <div class="card-actions">
+              <span class="badge badge-neutral tabular" id="breakdown-meta-badge">V2.0 遥测</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="close-breakdown-btn">收起</button>
+            </div>
+          </div>
+          <div id="breakdown-body" class="breakdown-body"></div>
+        </section>
+
+        <!-- 天梯排行榜 + 学生队伍与 ONNX 上传 -->
+        <section class="workspace-grid">
+          <div class="card" id="leaderboard">
+            <div class="card-header">
+              <div class="card-header-copy">
+                <h2 class="card-title">天梯排行榜</h2>
+                <p class="card-subtitle">基于 Glicko-2 天梯算法实时更新（含 RD 不确定度），区分正式天梯榜与待定级队伍。</p>
+              </div>
+              <div class="card-actions">
+                <span class="badge badge-neutral tabular" id="leaderboard-count">0 支队伍</span>
+                <button type="button" class="icon-btn" id="refresh-button" title="刷新排行榜" aria-label="刷新数据">
+                  <svg viewBox="0 0 20 20"><path d="M16 8a6 6 0 0 0-10-3L4 7m0-4v4h4m-4 5a6 6 0 0 0 10 3l2-2m0 4v-4h-4"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>排名</th>
+                    <th>队伍</th>
+                    <th>天梯分</th>
+                    <th>胜 / 平 / 负</th>
+                    <th>胜率</th>
+                    <th>近期 / 连胜</th>
+                    <th>模型</th>
+                    <th>操作</th>
+                  </tr>
+                </thead>
+                <tbody id="leaderboard-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card" id="student-panel">
+            <div class="card-header">
+              <div class="card-header-copy">
+                <h2 class="card-title">我的队伍与 ONNX 模型</h2>
+                <p class="card-subtitle">对局启动时自动加载双方最新上传的 .onnx 模型。</p>
+              </div>
+              <div class="model-badges" id="student-panel-badge"><span class="badge badge-neutral">未登录</span></div>
+            </div>
+
+            <!-- 未登录状态 -->
+            <div class="empty-state" id="student-guest-box">
+              <div class="empty-state-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+              </div>
+              <strong>登录或注册学生队伍</strong>
+              <p>注册你的真实参赛队伍并上传 .onnx 策略模型，即可挑战教师小队与其他学生队伍。</p>
+              <div class="header-actions">
+                <button type="button" class="btn btn-primary" id="panel-login-btn">登录队伍</button>
+                <button type="button" class="btn btn-secondary" id="panel-register-btn">注册新队伍</button>
+              </div>
+            </div>
+
+            <!-- 已登录状态 -->
+            <div id="student-authed-box" class="form-stack" hidden>
+              <div class="team-summary-row">
+                <div class="team-cell">
+                  <span class="team-avatar" id="my-team-avatar">T</span>
+                  <div class="team-cell-meta">
+                    <span class="team-cell-name" id="my-team-name">—</span>
+                    <span class="team-cell-sub tabular" id="my-team-record">0胜 0平 0负</span>
+                  </div>
+                </div>
+                <div class="team-summary-stats">
+                  <div class="team-mini-stat">
+                    <strong id="my-team-rank">—</strong>
+                    <small>排名</small>
+                  </div>
+                  <div class="team-mini-stat">
+                    <strong id="my-team-elo">1200</strong>
+                    <small>天梯分</small>
+                  </div>
+                </div>
+              </div>
+
+              <section class="model-panel" id="student-model-panel" aria-label="学生队伍双兵种模型配置"></section>
+
+              <div class="challenge-box">
+                <div class="challenge-box-head">
+                  <div class="challenge-box-title">发起实时对决</div>
+                </div>
+                <div class="segmented-control challenge-mode-toggle" id="quick-mode-toggle" role="group" aria-label="对局计分模式">
+                  <button type="button" class="segment-btn is-active" data-ranked="true" aria-pressed="true">排位赛 (Bo2 双图换边)</button>
+                  <button type="button" class="segment-btn" data-ranked="false" aria-pressed="false">练习赛 (不计分)</button>
+                </div>
+                <div class="form-field" id="quick-practice-seed-field" hidden>
+                  <label class="form-label" for="quick-practice-seed">自定义地图 Seed（可选）</label>
+                  <input type="number" class="input input-sm tabular" id="quick-practice-seed" placeholder="留空则随机生成对称地图" min="0" step="1">
+                </div>
+                <div class="form-field">
+                  <select class="select" id="quick-opponent-select" aria-label="选择挑战对手">
+                    <option value="">选择已就绪的对手队伍</option>
+                  </select>
+                </div>
+                <div class="challenge-action-group">
+                  <button type="button" class="btn btn-primary btn-block" id="quick-challenge-btn">立即发起实时对决</button>
+                  <button type="button" class="btn btn-tinted btn-block" id="quick-matchmake-btn">自动匹配相近对手</button>
+                </div>
+                <p class="form-hint" id="quick-challenge-hint">排位赛由服务器生成两张独立随机地图并先后手换边，以 Bo2 双图换边总分结算 Glicko-2 天梯分。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 最近对局与回放 -->
+        <section class="card" id="history">
+          <div class="card-header">
+            <div class="card-header-copy">
+              <h2 class="card-title">对局记录与回放</h2>
+              <p class="card-subtitle">排位赛与锦标赛自动结算 Glicko-2 天梯分，所有对局均保留 3D 回放与战后复盘。</p>
+            </div>
+            <div class="card-actions history-header-actions">
+              <div class="segmented-control" id="history-mode-filter" role="group" aria-label="对局类型">
+                <button type="button" class="segment-btn is-active" data-mode="ranked" aria-pressed="true" aria-controls="history-results">排位赛</button>
+                <button type="button" class="segment-btn" data-mode="practice" aria-pressed="false" aria-controls="history-results">
+                  练习赛 <span class="history-practice-count badge badge-neutral tabular" id="history-practice-count" hidden></span>
+                </button>
+                <button type="button" class="segment-btn" data-mode="all" aria-pressed="false" aria-controls="history-results">全部</button>
+              </div>
+              <span class="badge badge-neutral tabular" id="archive-count">0 场</span>
+            </div>
+          </div>
+
+          <div class="table-wrap" id="history-results">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>完成时间</th>
+                  <th>对阵双方</th>
+                  <th>类型</th>
+                  <th>比分</th>
+                  <th>结果</th>
+                  <th>天梯分变动</th>
+                  <th>回合数</th>
+                  <th>回放</th>
+                </tr>
+              </thead>
+              <tbody id="history-body"></tbody>
+            </table>
+          </div>
+
+          <div class="empty-state empty-state-compact" id="history-empty">
+            <strong>暂无排位对局</strong>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== 教师工作台 (管理员独立视图) ==================== -->
+      <div id="teacher-view" class="view-section" hidden>
+        <section class="workbench-banner">
+          <div class="workbench-banner-left">
+            <span class="workbench-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 4 7v6c0 5 3.5 7.5 8 9 4.5-1.5 8-4 8-9V7l-8-4Z"/><path d="m9.5 12.2 1.8 1.8 3.5-3.8"/></svg>
+            </span>
+            <div class="workbench-banner-copy">
+              <div class="workbench-banner-title">教师工作台 · 竞赛管理与调度中心</div>
+              <div class="workbench-banner-desc" id="teacher-account-label">维护教师小队基准 ONNX 模型、管理注册学生队伍，并调度多场并发实时对局。</div>
+            </div>
+          </div>
+          <div class="workbench-banner-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="teacher-back-student-btn">返回学生赛场</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="teacher-logout-btn">退出教师账号</button>
+          </div>
+        </section>
+
+        <section class="stats-grid" aria-label="工作台指标">
+          <article class="stat-card">
+            <div class="stat-label"><span>运行中对局</span></div>
+            <div class="stat-value tabular" id="tw-stat-live">0</div>
+            <div class="stat-meta" id="tw-stat-queued">队列待开赛 0 场</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-label"><span>注册学生队伍</span></div>
+            <div class="stat-value tabular" id="tw-stat-students">0</div>
+            <div class="stat-meta" id="tw-stat-ready">模型就绪 0 支</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-label"><span>教师小队天梯分</span></div>
+            <div class="stat-value tabular" id="tw-stat-teacher-elo">1200</div>
+            <div class="stat-meta" id="tw-stat-teacher-rank">排名 —</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-label"><span>累计结算对局</span></div>
+            <div class="stat-value tabular" id="tw-stat-matches">0</div>
+            <div class="stat-meta" id="tw-stat-season">赛季 S1</div>
+          </article>
+        </section>
+
+        <section class="teacher-grid">
+          <!-- 教师小队管理 -->
+          <div class="card teacher-squad-card">
+            <div class="card-header">
+              <div class="card-header-copy">
+                <h2 class="card-title">教师小队管理</h2>
+                <p class="card-subtitle">官方常驻基准队伍，仅教师可更新其 ONNX 模型或调整开放状态。</p>
+              </div>
+              <div class="model-badges" id="tw-squad-model-badge"><span class="badge badge-indigo">检查中</span></div>
+            </div>
+
+            <div class="team-summary-row">
+              <div class="team-cell">
+                <span class="team-avatar is-teacher">教</span>
+                <div class="team-cell-meta">
+                  <span class="team-cell-name" id="tw-squad-name">教师小队</span>
+                  <span class="team-cell-sub tabular" id="tw-squad-record">排名 — · 1200 分 · 0胜 0平 0负</span>
+                </div>
+              </div>
+              <label class="apple-switch" for="tw-squad-enabled">
+                <span>开放挑战</span>
+                <input type="checkbox" id="tw-squad-enabled" checked>
+              </label>
+            </div>
+
+            <section class="model-panel" id="teacher-model-panel" aria-label="教师小队双兵种模型配置"></section>
+          </div>
+
+          <!-- 对局与赛季调度 -->
+          <div class="card scheduler-card">
+            <div class="card-header">
+              <div class="card-header-copy">
+                <h2 class="card-title">对局与赛季调度</h2>
+                <p class="card-subtitle">支持发起多场并发后台对局，并随时跳转 3D 实时观战。</p>
+              </div>
+              <span class="badge badge-neutral" id="tw-live-badge">0 场运行中</span>
+            </div>
+
+            <div class="scheduler-block">
+              <div class="scheduler-block-title">
+                <span>单场指定对局</span>
+                <span class="form-hint">可连续点击开启多场并发</span>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label class="form-label" for="tw-home-select">主队（先手）</label>
+                  <select class="select" id="tw-home-select"></select>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="tw-away-select">客队（后手）</label>
+                  <select class="select" id="tw-away-select"></select>
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary" id="tw-start-match-btn">启动实时对局</button>
+            </div>
+
+            <div class="scheduler-block">
+              <div class="scheduler-block-title">
+                <span>批量并发循环赛</span>
+                <span class="form-hint">自动排期双边换场</span>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label class="form-label" for="tw-rounds-select">循环轮数</label>
+                  <select class="select" id="tw-rounds-select">
+                    <option value="1">1 轮双边循环</option>
+                    <option value="2">2 轮双边循环</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="tw-concurrency-select">最大并发场数</label>
+                  <select class="select" id="tw-concurrency-select">
+                    <option value="2">最多 2 场并发</option>
+                    <option value="3" selected>最多 3 场并发</option>
+                    <option value="4">最多 4 场并发</option>
+                  </select>
+                </div>
+              </div>
+              <button type="button" class="btn btn-tinted" id="tw-start-tournament-btn">启动并发循环赛</button>
+            </div>
+
+            <div class="scheduler-block">
+              <div class="scheduler-block-title">
+                <span>运行中对局监控</span>
+                <span class="form-hint tabular" id="tw-monitor-count">0 场</span>
+              </div>
+              <div class="teacher-live-list" id="teacher-live-list">
+                <div class="empty-state empty-state-compact"><small>当前暂无运行中的对局</small></div>
+              </div>
+            </div>
+
+            <div class="danger-zone">
+              <div class="danger-zone-copy">
+                <strong>赛季与数据维护</strong>
+                <small>重置天梯保留队伍与模型；重置系统将清空所有学生队伍与历史对局。</small>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="tw-reset-ladder-btn">重置天梯</button>
+                <button type="button" class="btn btn-danger btn-sm" id="tw-reset-system-btn">重置系统</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 学生队伍管理 -->
+          <div class="card span-full">
+            <div class="card-header">
+              <div class="card-header-copy">
+                <h2 class="card-title">学生队伍管理</h2>
+                <p class="card-subtitle">查看所有已注册学生队伍的 ONNX 模型状态、上传时间、天梯分与战绩。</p>
+              </div>
+              <div class="card-actions">
+                <span class="badge badge-neutral tabular" id="tw-teams-count">0 支学生队伍</span>
+                <button type="button" class="icon-btn" id="tw-refresh-btn" title="刷新工作台" aria-label="刷新工作台">
+                  <svg viewBox="0 0 20 20"><path d="M16 8a6 6 0 0 0-10-3L4 7m0-4v4h4m-4 5a6 6 0 0 0 10 3l2-2m0 4v-4h-4"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>队伍名称</th>
+                    <th>ONNX 模型</th>
+                    <th>上传时间</th>
+                    <th>天梯分</th>
+                    <th>胜 / 平 / 负</th>
+                    <th>注册时间</th>
+                    <th>管理</th>
+                  </tr>
+                </thead>
+                <tbody id="tw-teams-body"></tbody>
+              </table>
+            </div>
+
+            <div class="empty-state empty-state-compact" id="tw-teams-empty">
+              <strong>暂无已注册的学生队伍</strong>
+              <p>学生在竞赛赛场注册账号后，其队伍信息与 ONNX 模型状态将显示在这里。</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span>TankGo V2.0 · AI 坦克 2v2 对抗赛场</span>
+      <span>ONNX 实时推理 · Glicko-2 天梯排行 · Bo2 双图换边</span>
+    </footer>
+  </div>
+
+  <!-- ==================== 弹窗：学生登录 / 注册 ==================== -->
+  <div class="modal-backdrop" id="student-auth-modal" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="student-auth-title">
+      <div class="modal-header">
+        <h3 id="student-auth-title">学生队伍账号</h3>
+        <button type="button" class="modal-close" data-close-modal="student-auth-modal" aria-label="关闭">
+          <svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></svg>
+        </button>
+      </div>
+
+      <form id="student-auth-form">
+        <div class="modal-body">
+          <div class="segmented-control" role="tablist">
+            <button type="button" class="segment-btn is-active" id="auth-tab-login" data-auth-mode="login">登录</button>
+            <button type="button" class="segment-btn" id="auth-tab-register" data-auth-mode="register">注册新队伍</button>
+          </div>
+
+          <div class="form-stack">
+            <div class="form-field" id="auth-team-name-field" hidden>
+              <label class="form-label" for="auth-team-name">队伍名称</label>
+              <input type="text" class="input" id="auth-team-name" placeholder="例如：星海铁骑" maxlength="32" autocomplete="organization">
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="auth-username">账号（用户名）</label>
+              <input type="text" class="input" id="auth-username" placeholder="输入用户名或队伍代号" required maxlength="32" autocomplete="username">
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="auth-password">密码</label>
+              <input type="password" class="input" id="auth-password" placeholder="至少 4 位密码" required minlength="4" autocomplete="current-password">
+            </div>
+          </div>
+
+          <div class="inline-alert is-error" id="student-auth-error" hidden></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-close-modal="student-auth-modal">取消</button>
+          <button type="submit" class="btn btn-primary" id="student-auth-submit">登录</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== 弹窗：教师工作台登录 ==================== -->
+  <div class="modal-backdrop" id="teacher-auth-modal" hidden>
+    <div class="modal-sheet is-compact" role="dialog" aria-modal="true" aria-labelledby="teacher-auth-title">
+      <div class="modal-header">
+        <h3 id="teacher-auth-title">登录教师工作台</h3>
+        <button type="button" class="modal-close" data-close-modal="teacher-auth-modal" aria-label="关闭">
+          <svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></svg>
+        </button>
+      </div>
+
+      <form id="teacher-auth-form">
+        <div class="modal-body">
+          <div class="form-stack">
+            <div class="form-field">
+              <label class="form-label" for="teacher-username">教师账号</label>
+              <input type="text" class="input" id="teacher-username" value="teacher" required autocomplete="username">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="teacher-password">管理员密码</label>
+              <input type="password" class="input" id="teacher-password" placeholder="请输入教师密码" required autocomplete="current-password">
+            </div>
+          </div>
+          <div class="inline-alert is-error" id="teacher-auth-error" hidden></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-close-modal="teacher-auth-modal">取消</button>
+          <button type="submit" class="btn btn-primary" id="teacher-auth-submit">进入工作台</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== 弹窗：发起挑战 ==================== -->
+  <div class="modal-backdrop" id="challenge-modal" hidden>
+    <div class="modal-sheet is-compact" role="dialog" aria-modal="true" aria-labelledby="challenge-modal-title">
+      <div class="modal-header">
+        <h3 id="challenge-modal-title">发起实时对决</h3>
+        <button type="button" class="modal-close" data-close-modal="challenge-modal" aria-label="关闭">
+          <svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></svg>
+        </button>
+      </div>
+
+      <form id="challenge-form">
+        <div class="modal-body">
+          <div class="form-stack">
+            <div class="form-field">
+              <h4 class="form-label">我方队伍与模型</h4>
+              <div class="model-slot-grid" id="challenge-self-summary"></div>
+            </div>
+
+            <div class="form-field">
+              <span class="form-label">对局模式</span>
+              <div class="segmented-control challenge-mode-toggle" id="challenge-mode-toggle" role="group" aria-label="弹窗对局计分模式">
+                <button type="button" class="segment-btn is-active" data-ranked="true" aria-pressed="true">排位赛 (Bo2 双图换边)</button>
+                <button type="button" class="segment-btn" data-ranked="false" aria-pressed="false">练习赛 (不计分)</button>
+              </div>
+            </div>
+
+            <div class="form-field" id="challenge-practice-seed-field" hidden>
+              <label class="form-label" for="challenge-practice-seed">自定义地图 Seed（可选）</label>
+              <input type="number" class="input input-sm tabular" id="challenge-practice-seed" placeholder="留空则随机生成对称地图" min="0" step="1">
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="challenge-opponent-select">选择对手</label>
+              <select class="select" id="challenge-opponent-select" required></select>
+            </div>
+          </div>
+
+          <div class="inline-alert is-error" id="challenge-error" hidden></div>
+        </div>
+
+        <div class="modal-footer modal-footer-split">
+          <button type="button" class="btn btn-tinted btn-sm" id="challenge-matchmake-btn">自动匹配相近对手</button>
+          <div class="modal-footer-right">
+            <button type="button" class="btn btn-secondary" data-close-modal="challenge-modal">取消</button>
+            <button type="submit" class="btn btn-primary" id="challenge-submit-btn">立即开赛</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <template id="model-panel-template">
+    <h3 class="model-panel-title">双兵种模型配置</h3>
+    <p class="inline-alert is-warning model-panel-notice" role="status" hidden></p>
+    <div class="model-slot-grid"></div>
+    <section class="model-shared-upload" data-model-slot="both">
+      <div>
+        <h4>一键上传双兵种通用模型</h4>
+        <p class="form-hint">上传后将替换两个兵种的现有配置。</p>
+      </div>
+    </section>
+    <p class="form-hint">支持拖拽 .onnx 文件，最大 10 MB。支持单输入 Grid [B, 14/18/22, 15, 15]、Vector [B, 20/36]（输出 6 或 7 动作），以及 4 输入 Light-HADT 联合双控（joint_hadt：grid_obs [B, 18, 15, 15] + vec_obs [B, 4, 14] + action_mask_a/b [B, 7]）。</p>
+  </template>
+
+  <template id="model-upload-template">
+    <form class="model-upload">
+      <input type="file" name="file" accept=".onnx" hidden>
+      <div class="model-upload-actions">
+        <button type="button" class="btn btn-secondary btn-sm" data-model-pick>选择文件</button>
+        <button type="submit" class="btn btn-tinted btn-sm" disabled>上传</button>
+      </div>
+      <p class="model-upload-filename" role="status"></p>
+      <p class="inline-alert" role="status" hidden></p>
+    </form>
+  </template>
+
+  <!-- ==================== 弹窗：ONNX 模型格式说明 ==================== -->
+  <div class="modal-backdrop" id="spec-modal" hidden>
+    <div class="modal-sheet is-wide" role="dialog" aria-modal="true" aria-labelledby="spec-modal-title">
+      <div class="modal-header">
+        <h3 id="spec-modal-title">TankGo V2.0 · ONNX 策略模型规范</h3>
+        <button type="button" class="modal-close" data-close-modal="spec-modal" aria-label="关闭">
+          <svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="spec-meta-grid">
+          <div class="spec-class-card">
+            <div class="spec-class-head">
+              <strong>15×15 战术多地形战场 (V2.0)</strong>
+              <span class="badge badge-neutral tabular">120 回合</span>
+            </div>
+            <p class="form-hint">180° 对称连通生成钢墙、可破坏砖墙(HP 2)、水域半掩体(不挡视线)；统一计分 = 击毁×20 + 剩余血量（占领中心 3×3 据点 25T 或敌方基地 3T 额外 +40 直胜）。T25/T55 刷补给箱，T≥60 启动缩圈毒圈。</p>
+          </div>
+          <div class="spec-class-card">
+            <div class="spec-class-head">
+              <strong>双兵种均衡编队 + 护盾机制</strong>
+              <span class="badge badge-blue">2v2</span>
+            </div>
+            <p class="form-hint tabular">
+              <span class="tank-class-tag is-assault">重甲</span> 01 重甲突击：HP 6 · 射程 5 · 装填 1T · 可破砖墙<br>
+              <span class="tank-class-tag is-sniper">狙击</span> 02 远程狙击：HP 3 · 射程 9 · 装填 2T · ≥6格 2伤暴击<br>
+              护盾 <span class="mono">guard</span>：减伤 -1 + 装填 -1T（冷却 1T）；坦克可挡弹。
+            </p>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <span class="form-label">1. 输出动作空间（支持 V2.0 7-Action 与旧版 6-Action）</span>
+          <p class="form-hint">单输入模式输出 1 个 float32 张量，推荐 V2.0 <span class="mono">[B, 7]</span> 显式选靶，同时 100% 兼容旧版 <span class="mono">[B, 6]</span>（联合双控模式输出 4 张量见第 4 节）：</p>
+          <pre class="spec-code">V2.0 (7-Action): ["up", "down", "left", "right", "shoot_assault", "shoot_sniper", "guard"]
+Legacy (6-Action): ["up", "down", "left", "right", "shoot", "guard"]</pre>
+        </div>
+
+        <div class="form-field">
+          <span class="form-label">2. 输入模式 A：Grid 网格张量（推荐 v3 22ch 规范化视角）</span>
+          <p class="form-hint">支持 v3 <span class="mono">[B, 22, 15, 15]</span>（橙方自动 180° 旋转消除先后手偏差）、v2 <span class="mono">[B, 18, 15, 15]</span> 与 v1 <span class="mono">[B, 14, 15, 15]</span>：</p>
+          <pre class="spec-code">v1 (0..13): [wall, self_tank, ally_tank, enemy_tank, cooldown, line_of_fire, shootable_enemy,
+             own_base, enemy_base, coord_x, coord_y, turn_progress, self_range_plane, self_class_plane]
+v2 (+14..17): [ammo_ready, tank_range_map, ally_line_of_fire, enemy_danger_map]
+v3 (+18..21): [brick_wall(hp/2), water_tile, hazard_zone, objective_map(KOTH/补给/护盾)]</pre>
+        </div>
+
+        <div class="form-field">
+          <span class="form-label">3. 输入模式 B：Vector 特征向量（MLP 兼容）</span>
+          <p class="form-hint">输入 1 个 float32 张量，支持 v1 <span class="mono">[B, 20]</span> 与 v2 <span class="mono">[B, 36]</span>（亦兼容无 Batch 维）：</p>
+          <pre class="spec-code">v1 (0..19): [enemy_dx, enemy_dy, abs_dx, abs_dy, distance, ally_dx, ally_dy, self_hp, self_cooldown,
+             can_shoot, can_up, can_down, can_left, can_right, enemy_hp, turn_progress,
+             self_max_hp, self_fire_range, self_fire_cooldown, enemy_fire_range]
+v2 (+20..35): [self_x, self_y, wall_ray_up/down/left/right, ally_alive/hp/ammo_ready/range,
+               enemy_ammo_ready, enemy2_alive/dx/dy/hp, score_diff_clipped]</pre>
+        </div>
+
+        <div class="form-field">
+          <span class="form-label">4. 输入模式 C：Light-HADT 联合双控（<span class="mono">joint_hadt</span>，自回归协同决策）</span>
+          <p class="form-hint">4 输入 / 4 输出联合策略（自动 180° 规范化视角对齐，以「双兵种通用模型」上传即可生效）：</p>
+          <pre class="spec-code">Inputs (4):  grid_obs [B, 18, 15, 15] (float32), vec_obs [B, 4, 14] (float32),
+             action_mask_a [B, 7] (bool), action_mask_b [B, 7] (bool)
+Outputs (4): probs_a [B, 7] (float32), probs_b [B, 7] (float32),
+             act_a [B] (int64), act_b [B] (int64)</pre>
+        </div>
+
+        <p class="form-hint">仅接受符合 15×15 规范的标准 .onnx 模型文件（最大 10 MB），上传时自动执行结构校验、试跑与 Glicko-2 RD 校准。完整导出示例请参阅 <span class="mono">MODEL_FORMAT.md</span>。</p>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-close-modal="spec-modal">我知道了</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 弹窗：危险操作二次确认 ==================== -->
+  <div class="modal-backdrop" id="confirm-modal" hidden>
+    <div class="modal-sheet is-compact" role="alertdialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+      <div class="modal-header">
+        <h3 id="confirm-modal-title">确认操作</h3>
+        <button type="button" class="modal-close" data-close-modal="confirm-modal" aria-label="关闭">
+          <svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-modal-message">确定要执行此操作吗？</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-close-modal="confirm-modal">取消</button>
+        <button type="button" class="btn btn-danger-solid" id="confirm-modal-ok">确认执行</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.offline.js"></script>
+</body>
+</html>

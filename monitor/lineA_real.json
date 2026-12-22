@@ -1,0 +1,57 @@
+[
+ {
+  "mid": "m_7fbacac053c3",
+  "my": 6,
+  "opp": 65,
+  "win": false,
+  "reason": "base_capture",
+  "ticks": 25,
+  "shots": 4,
+  "hits": 4,
+  "guard": 0.69
+ },
+ {
+  "mid": "m_3262d7df8592",
+  "my": 9,
+  "opp": 49,
+  "win": false,
+  "reason": "base_capture",
+  "ticks": 21,
+  "shots": 1,
+  "hits": 0,
+  "guard": 0.81
+ },
+ {
+  "mid": "m_62e0bcdf7da0",
+  "my": 7,
+  "opp": 47,
+  "win": false,
+  "reason": "base_capture",
+  "ticks": 22,
+  "shots": 2,
+  "hits": 2,
+  "guard": 0.841
+ },
+ {
+  "mid": "m_3162e726db68",
+  "my": 7,
+  "opp": 47,
+  "win": false,
+  "reason": "base_capture",
+  "ticks": 20,
+  "shots": 2,
+  "hits": 2,
+  "guard": 0.775
+ },
+ {
+  "mid": "m_4e7962ccc82c",
+  "my": 8,
+  "opp": 48,
+  "win": false,
+  "reason": "base_capture",
+  "ticks": 18,
+  "shots": 1,
+  "hits": 1,
+  "guard": 0.306
+ }
+]

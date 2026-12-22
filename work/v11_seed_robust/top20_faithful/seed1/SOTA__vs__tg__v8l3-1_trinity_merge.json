@@ -1,0 +1,17 @@
+{
+  "a": "SOTA",
+  "b": "tg__v8l3-1_trinity_merge",
+  "a_sha12": "9d99f6de3024",
+  "b_sha12": "1d8068eb97ce",
+  "wins_a": 11,
+  "wins_b": 8,
+  "draws": 1,
+  "n": 20,
+  "wr_a": 0.55,
+  "wilson_lo": 0.3420820083075997,
+  "wilson_hi": 0.7418049791429071,
+  "distinct_maps": 20,
+  "seed": 1,
+  "max_ticks": 120,
+  "wall_sec": 1.074
+}
